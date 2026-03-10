@@ -1,0 +1,1541 @@
+2026-03-09 11:40:57 [INFO] REQUEST type=CT number=JASC2600747 sealine=- url=https://tracking.searates.com/route?api_key=***&number=JASC2600747&type=CT&route=true&ais=true
+2026-03-09 11:40:58 [INFO] RESPONSE type=CT number=JASC2600747 status=200 content_type=application/json size=57
+2026-03-09 11:40:58 [INFO] API_ERROR type=CT number=JASC2600747 message=WRONG_PARAMETERS
+2026-03-09 11:40:58 [INFO] REQUEST type=CT number=HMMU9053110 sealine=- url=https://tracking.searates.com/route?api_key=***&number=HMMU9053110&type=CT&route=true&ais=true
+2026-03-09 11:40:58 [INFO] RESPONSE type=CT number=HMMU9053110 status=200 content_type=application/json size=57
+2026-03-09 11:40:58 [INFO] API_ERROR type=CT number=HMMU9053110 message=WRONG_PARAMETERS
+2026-03-09 11:40:58 [INFO] REQUEST type=CT number=JASC2600747 sealine=- url=https://tracking.searates.com/route?api_key=***&number=JASC2600747&type=CT&route=true&ais=true
+2026-03-09 11:40:58 [INFO] RESPONSE type=CT number=JASC2600747 status=200 content_type=application/json size=57
+2026-03-09 11:40:58 [INFO] API_ERROR type=CT number=JASC2600747 message=WRONG_PARAMETERS
+2026-03-09 11:41:00 [INFO] REQUEST type=CT number=SKLU1647190 sealine=SKLU url=https://tracking.searates.com/route?api_key=***&number=SKLU1647190&type=CT&route=true&ais=true&sealine=SKLU
+2026-03-09 11:41:00 [INFO] RESPONSE type=CT number=SKLU1647190 status=200 content_type=application/json size=53
+2026-03-09 11:41:00 [INFO] API_ERROR type=CT number=SKLU1647190 message=DONT_TRACKED
+2026-03-09 11:41:00 [INFO] REQUEST type=CT number=ZJEA2600942 sealine=- url=https://tracking.searates.com/route?api_key=***&number=ZJEA2600942&type=CT&route=true&ais=true
+2026-03-09 11:41:00 [INFO] RESPONSE type=CT number=ZJEA2600942 status=200 content_type=application/json size=57
+2026-03-09 11:41:00 [INFO] API_ERROR type=CT number=ZJEA2600942 message=WRONG_PARAMETERS
+2026-03-09 11:41:00 [INFO] REQUEST type=BL number=HSZJEA2600942 sealine=- url=https://tracking.searates.com/route?api_key=***&number=HSZJEA2600942&type=BL&route=true&ais=true
+2026-03-09 11:41:01 [INFO] RESPONSE type=BL number=HSZJEA2600942 status=200 content_type=application/json size=57
+2026-03-09 11:41:01 [INFO] API_ERROR type=BL number=HSZJEA2600942 message=WRONG_PARAMETERS
+2026-03-09 11:41:02 [INFO] REQUEST type=CT number=TCNU7349704 sealine=ONEY url=https://tracking.searates.com/route?api_key=***&number=TCNU7349704&type=CT&route=true&ais=true&sealine=ONEY
+2026-03-09 11:41:03 [INFO] RESPONSE type=CT number=TCNU7349704 status=200 content_type=application/json size=53
+2026-03-09 11:41:03 [INFO] API_ERROR type=CT number=TCNU7349704 message=DONT_TRACKED
+2026-03-09 11:41:03 [INFO] REQUEST type=CT number=RJEA6130104 sealine=- url=https://tracking.searates.com/route?api_key=***&number=RJEA6130104&type=CT&route=true&ais=true
+2026-03-09 11:41:03 [INFO] RESPONSE type=CT number=RJEA6130104 status=200 content_type=application/json size=57
+2026-03-09 11:41:03 [INFO] API_ERROR type=CT number=RJEA6130104 message=WRONG_PARAMETERS
+2026-03-09 11:41:03 [INFO] REQUEST type=BL number=NOANRJEA6130104V sealine=- url=https://tracking.searates.com/route?api_key=***&number=NOANRJEA6130104V&type=BL&route=true&ais=true
+2026-03-09 11:41:04 [INFO] RESPONSE type=BL number=NOANRJEA6130104V status=200 content_type=application/json size=57
+2026-03-09 11:41:04 [INFO] API_ERROR type=BL number=NOANRJEA6130104V message=WRONG_PARAMETERS
+2026-03-09 11:41:06 [INFO] REQUEST type=CT number=HLHU8388692 sealine=HLCU url=https://tracking.searates.com/route?api_key=***&number=HLHU8388692&type=CT&route=true&ais=true&sealine=HLCU
+2026-03-09 11:41:06 [INFO] RESPONSE type=CT number=HLHU8388692 status=200 content_type=application/json size=53
+2026-03-09 11:41:06 [INFO] API_ERROR type=CT number=HLHU8388692 message=DONT_TRACKED
+2026-03-09 11:41:06 [INFO] REQUEST type=CT number=URFL2611580 sealine=MAEU url=https://tracking.searates.com/route?api_key=***&number=URFL2611580&type=CT&route=true&ais=true&sealine=MAEU
+2026-03-09 11:41:06 [INFO] RESPONSE type=CT number=URFL2611580 status=200 content_type=application/json size=53
+2026-03-09 11:41:06 [INFO] API_ERROR type=CT number=URFL2611580 message=DONT_TRACKED
+2026-03-09 11:41:06 [INFO] REQUEST type=BL number=5809JEA sealine=- url=https://tracking.searates.com/route?api_key=***&number=5809JEA&type=BL&route=true&ais=true
+2026-03-09 11:41:06 [INFO] RESPONSE type=BL number=5809JEA status=200 content_type=application/json size=57
+2026-03-09 11:41:06 [INFO] API_ERROR type=BL number=5809JEA message=WRONG_PARAMETERS
+2026-03-09 11:41:11 [INFO] REQUEST type=CT number=FANU5042052 sealine=CMDU url=https://tracking.searates.com/route?api_key=***&number=FANU5042052&type=CT&route=true&ais=true&sealine=CMDU
+2026-03-09 11:41:11 [INFO] RESPONSE type=CT number=FANU5042052 status=200 content_type=application/json size=53
+2026-03-09 11:41:11 [INFO] API_ERROR type=CT number=FANU5042052 message=DONT_TRACKED
+2026-03-09 11:41:11 [INFO] REQUEST type=BL number=WHS2601460 sealine=- url=https://tracking.searates.com/route?api_key=***&number=WHS2601460&type=BL&route=true&ais=true
+2026-03-09 11:41:11 [INFO] RESPONSE type=BL number=WHS2601460 status=200 content_type=application/json size=57
+2026-03-09 11:41:11 [INFO] API_ERROR type=BL number=WHS2601460 message=WRONG_PARAMETERS
+2026-03-09 11:41:13 [INFO] REQUEST type=CT number=HYSF2601266 sealine=- url=https://tracking.searates.com/route?api_key=***&number=HYSF2601266&type=CT&route=true&ais=true
+2026-03-09 11:41:13 [INFO] RESPONSE type=CT number=HYSF2601266 status=200 content_type=application/json size=57
+2026-03-09 11:41:13 [INFO] API_ERROR type=CT number=HYSF2601266 message=WRONG_PARAMETERS
+2026-03-09 11:41:13 [INFO] REQUEST type=CT number=YMMU6404537 sealine=YMLU url=https://tracking.searates.com/route?api_key=***&number=YMMU6404537&type=CT&route=true&ais=true&sealine=YMLU
+2026-03-09 11:41:13 [INFO] RESPONSE type=CT number=YMMU6404537 status=200 content_type=application/json size=53
+2026-03-09 11:41:13 [INFO] API_ERROR type=CT number=YMMU6404537 message=DONT_TRACKED
+2026-03-09 11:41:18 [INFO] REQUEST type=CT number=YMMU6636152 sealine=YMLU url=https://tracking.searates.com/route?api_key=***&number=YMMU6636152&type=CT&route=true&ais=true&sealine=YMLU
+2026-03-09 11:41:18 [INFO] RESPONSE type=CT number=YMMU6636152 status=200 content_type=application/json size=53
+2026-03-09 11:41:18 [INFO] API_ERROR type=CT number=YMMU6636152 message=DONT_TRACKED
+2026-03-09 11:41:18 [INFO] REQUEST type=BL number=BNC26010837 sealine=- url=https://tracking.searates.com/route?api_key=***&number=BNC26010837&type=BL&route=true&ais=true
+2026-03-09 11:41:18 [INFO] RESPONSE type=BL number=BNC26010837 status=200 content_type=application/json size=57
+2026-03-09 11:41:18 [INFO] API_ERROR type=BL number=BNC26010837 message=WRONG_PARAMETERS
+2026-03-09 11:41:20 [INFO] REQUEST type=CT number=DPWU2107514 sealine=DPWU url=https://tracking.searates.com/route?api_key=***&number=DPWU2107514&type=CT&route=true&ais=true&sealine=DPWU
+2026-03-09 11:41:20 [INFO] RESPONSE type=CT number=DPWU2107514 status=200 content_type=application/json size=62
+2026-03-09 11:41:20 [INFO] API_ERROR type=CT number=DPWU2107514 message=SEALINE_NOT_SUPPORTED
+2026-03-09 11:41:20 [INFO] REQUEST type=CT number=HSOH2600978 sealine=- url=https://tracking.searates.com/route?api_key=***&number=HSOH2600978&type=CT&route=true&ais=true
+2026-03-09 11:41:20 [INFO] RESPONSE type=CT number=HSOH2600978 status=200 content_type=application/json size=57
+2026-03-09 11:41:20 [INFO] API_ERROR type=CT number=HSOH2600978 message=WRONG_PARAMETERS
+2026-03-09 11:41:20 [INFO] REQUEST type=BL number=HSHSOH2600978 sealine=- url=https://tracking.searates.com/route?api_key=***&number=HSHSOH2600978&type=BL&route=true&ais=true
+2026-03-09 11:41:20 [INFO] RESPONSE type=BL number=HSHSOH2600978 status=200 content_type=application/json size=57
+2026-03-09 11:41:20 [INFO] API_ERROR type=BL number=HSHSOH2600978 message=WRONG_PARAMETERS
+2026-03-09 11:41:22 [INFO] REQUEST type=CT number=BSIU2785081 sealine=MSCU url=https://tracking.searates.com/route?api_key=***&number=BSIU2785081&type=CT&route=true&ais=true&sealine=MSCU
+2026-03-09 11:41:22 [INFO] RESPONSE type=CT number=BSIU2785081 status=200 content_type=application/json size=53
+2026-03-09 11:41:22 [INFO] API_ERROR type=CT number=BSIU2785081 message=DONT_TRACKED
+2026-03-09 11:41:24 [INFO] REQUEST type=CT number=SGSN2602018 sealine=- url=https://tracking.searates.com/route?api_key=***&number=SGSN2602018&type=CT&route=true&ais=true
+2026-03-09 11:41:24 [INFO] RESPONSE type=CT number=SGSN2602018 status=200 content_type=application/json size=57
+2026-03-09 11:41:24 [INFO] API_ERROR type=CT number=SGSN2602018 message=WRONG_PARAMETERS
+2026-03-09 11:41:24 [INFO] REQUEST type=CT number=BMOU6051521 sealine=MSCU url=https://tracking.searates.com/route?api_key=***&number=BMOU6051521&type=CT&route=true&ais=true&sealine=MSCU
+2026-03-09 11:41:24 [INFO] RESPONSE type=CT number=BMOU6051521 status=200 content_type=application/json size=53
+2026-03-09 11:41:24 [INFO] API_ERROR type=CT number=BMOU6051521 message=DONT_TRACKED
+2026-03-09 11:41:26 [INFO] REQUEST type=CT number=SKUW2601045 sealine=- url=https://tracking.searates.com/route?api_key=***&number=SKUW2601045&type=CT&route=true&ais=true
+2026-03-09 11:41:26 [INFO] RESPONSE type=CT number=SKUW2601045 status=200 content_type=application/json size=57
+2026-03-09 11:41:26 [INFO] API_ERROR type=CT number=SKUW2601045 message=WRONG_PARAMETERS
+2026-03-09 11:41:27 [INFO] REQUEST type=CT number=MSNU5181540 sealine=MSCU url=https://tracking.searates.com/route?api_key=***&number=MSNU5181540&type=CT&route=true&ais=true&sealine=MSCU
+2026-03-09 11:41:28 [INFO] RESPONSE type=CT number=MSNU5181540 status=200 content_type=application/json size=53
+2026-03-09 11:41:28 [INFO] API_ERROR type=CT number=MSNU5181540 message=DONT_TRACKED
+2026-03-09 11:41:28 [INFO] REQUEST type=BL number=WHS2601636 sealine=- url=https://tracking.searates.com/route?api_key=***&number=WHS2601636&type=BL&route=true&ais=true
+2026-03-09 11:41:28 [INFO] RESPONSE type=BL number=WHS2601636 status=200 content_type=application/json size=57
+2026-03-09 11:41:28 [INFO] API_ERROR type=BL number=WHS2601636 message=WRONG_PARAMETERS
+2026-03-09 11:41:30 [INFO] REQUEST type=CT number=DHBL2600027 sealine=- url=https://tracking.searates.com/route?api_key=***&number=DHBL2600027&type=CT&route=true&ais=true
+2026-03-09 11:41:30 [INFO] RESPONSE type=CT number=DHBL2600027 status=200 content_type=application/json size=57
+2026-03-09 11:41:30 [INFO] API_ERROR type=CT number=DHBL2600027 message=WRONG_PARAMETERS
+2026-03-09 11:41:30 [INFO] REQUEST type=CT number=CAAU5444183 sealine=CMDU url=https://tracking.searates.com/route?api_key=***&number=CAAU5444183&type=CT&route=true&ais=true&sealine=CMDU
+2026-03-09 11:41:30 [INFO] RESPONSE type=CT number=CAAU5444183 status=200 content_type=application/json size=53
+2026-03-09 11:41:30 [INFO] API_ERROR type=CT number=CAAU5444183 message=DONT_TRACKED
+2026-03-09 11:41:30 [INFO] REQUEST type=BL number=HDHBL2600027 sealine=- url=https://tracking.searates.com/route?api_key=***&number=HDHBL2600027&type=BL&route=true&ais=true
+2026-03-09 11:41:31 [INFO] RESPONSE type=BL number=HDHBL2600027 status=200 content_type=application/json size=57
+2026-03-09 11:41:31 [INFO] API_ERROR type=BL number=HDHBL2600027 message=WRONG_PARAMETERS
+2026-03-09 11:41:32 [INFO] REQUEST type=CT number=TGCU2433668 sealine=CMDU url=https://tracking.searates.com/route?api_key=***&number=TGCU2433668&type=CT&route=true&ais=true&sealine=CMDU
+2026-03-09 11:41:32 [INFO] RESPONSE type=CT number=TGCU2433668 status=200 content_type=application/json size=53
+2026-03-09 11:41:32 [INFO] API_ERROR type=CT number=TGCU2433668 message=DONT_TRACKED
+2026-03-09 11:41:34 [INFO] REQUEST type=CT number=TLLU7663090 sealine=MAEU url=https://tracking.searates.com/route?api_key=***&number=TLLU7663090&type=CT&route=true&ais=true&sealine=MAEU
+2026-03-09 11:41:34 [INFO] RESPONSE type=CT number=TLLU7663090 status=200 content_type=application/json size=53
+2026-03-09 11:41:34 [INFO] API_ERROR type=CT number=TLLU7663090 message=DONT_TRACKED
+2026-03-09 11:41:34 [INFO] REQUEST type=CT number=DJEA2600582 sealine=- url=https://tracking.searates.com/route?api_key=***&number=DJEA2600582&type=CT&route=true&ais=true
+2026-03-09 11:41:34 [INFO] RESPONSE type=CT number=DJEA2600582 status=200 content_type=application/json size=57
+2026-03-09 11:41:34 [INFO] API_ERROR type=CT number=DJEA2600582 message=WRONG_PARAMETERS
+2026-03-09 11:41:34 [INFO] REQUEST type=BL number=HQDJEA2600582 sealine=- url=https://tracking.searates.com/route?api_key=***&number=HQDJEA2600582&type=BL&route=true&ais=true
+2026-03-09 11:41:35 [INFO] RESPONSE type=BL number=HQDJEA2600582 status=200 content_type=application/json size=57
+2026-03-09 11:41:35 [INFO] API_ERROR type=BL number=HQDJEA2600582 message=WRONG_PARAMETERS
+2026-03-09 11:41:36 [INFO] REQUEST type=CT number=DJEA2600815 sealine=- url=https://tracking.searates.com/route?api_key=***&number=DJEA2600815&type=CT&route=true&ais=true
+2026-03-09 11:41:36 [INFO] RESPONSE type=CT number=DJEA2600815 status=200 content_type=application/json size=57
+2026-03-09 11:41:36 [INFO] API_ERROR type=CT number=DJEA2600815 message=WRONG_PARAMETERS
+2026-03-09 11:41:36 [INFO] REQUEST type=CT number=BXAU4536912 sealine=HLCU url=https://tracking.searates.com/route?api_key=***&number=BXAU4536912&type=CT&route=true&ais=true&sealine=HLCU
+2026-03-09 11:41:37 [INFO] RESPONSE type=CT number=BXAU4536912 status=200 content_type=application/json size=53
+2026-03-09 11:41:37 [INFO] API_ERROR type=CT number=BXAU4536912 message=DONT_TRACKED
+2026-03-09 11:41:37 [INFO] REQUEST type=BL number=HQDJEA2600815 sealine=- url=https://tracking.searates.com/route?api_key=***&number=HQDJEA2600815&type=BL&route=true&ais=true
+2026-03-09 11:41:37 [INFO] RESPONSE type=BL number=HQDJEA2600815 status=200 content_type=application/json size=57
+2026-03-09 11:41:37 [INFO] API_ERROR type=BL number=HQDJEA2600815 message=WRONG_PARAMETERS
+2026-03-09 11:41:38 [INFO] REQUEST type=CT number=YMLU8569337 sealine=YMLU url=https://tracking.searates.com/route?api_key=***&number=YMLU8569337&type=CT&route=true&ais=true&sealine=YMLU
+2026-03-09 11:41:39 [INFO] RESPONSE type=CT number=YMLU8569337 status=200 content_type=application/json size=53
+2026-03-09 11:41:39 [INFO] API_ERROR type=CT number=YMLU8569337 message=DONT_TRACKED
+2026-03-09 11:41:39 [INFO] REQUEST type=CT number=HYSF2601236 sealine=- url=https://tracking.searates.com/route?api_key=***&number=HYSF2601236&type=CT&route=true&ais=true
+2026-03-09 11:41:39 [INFO] RESPONSE type=CT number=HYSF2601236 status=200 content_type=application/json size=57
+2026-03-09 11:41:39 [INFO] API_ERROR type=CT number=HYSF2601236 message=WRONG_PARAMETERS
+2026-03-09 11:41:40 [INFO] REQUEST type=CT number=HYSF2601247 sealine=- url=https://tracking.searates.com/route?api_key=***&number=HYSF2601247&type=CT&route=true&ais=true
+2026-03-09 11:41:41 [INFO] RESPONSE type=CT number=HYSF2601247 status=200 content_type=application/json size=57
+2026-03-09 11:41:41 [INFO] API_ERROR type=CT number=HYSF2601247 message=WRONG_PARAMETERS
+2026-03-09 11:41:41 [INFO] REQUEST type=CT number=TDRU0187634 sealine=CMDU url=https://tracking.searates.com/route?api_key=***&number=TDRU0187634&type=CT&route=true&ais=true&sealine=CMDU
+2026-03-09 11:41:41 [INFO] RESPONSE type=CT number=TDRU0187634 status=200 content_type=application/json size=53
+2026-03-09 11:41:41 [INFO] API_ERROR type=CT number=TDRU0187634 message=DONT_TRACKED
+2026-03-09 11:41:42 [INFO] REQUEST type=CT number=HYSF2602128 sealine=- url=https://tracking.searates.com/route?api_key=***&number=HYSF2602128&type=CT&route=true&ais=true
+2026-03-09 11:41:43 [INFO] RESPONSE type=CT number=HYSF2602128 status=200 content_type=application/json size=57
+2026-03-09 11:41:43 [INFO] API_ERROR type=CT number=HYSF2602128 message=WRONG_PARAMETERS
+2026-03-09 11:41:43 [INFO] REQUEST type=CT number=NYKU4990404 sealine=ONEY url=https://tracking.searates.com/route?api_key=***&number=NYKU4990404&type=CT&route=true&ais=true&sealine=ONEY
+2026-03-09 11:41:43 [INFO] RESPONSE type=CT number=NYKU4990404 status=200 content_type=application/json size=53
+2026-03-09 11:41:43 [INFO] API_ERROR type=CT number=NYKU4990404 message=DONT_TRACKED
+2026-03-09 11:41:44 [INFO] REQUEST type=CT number=TDTU4051155 sealine=CMDU url=https://tracking.searates.com/route?api_key=***&number=TDTU4051155&type=CT&route=true&ais=true&sealine=CMDU
+2026-03-09 11:41:45 [INFO] RESPONSE type=CT number=TDTU4051155 status=200 content_type=application/json size=53
+2026-03-09 11:41:45 [INFO] API_ERROR type=CT number=TDTU4051155 message=DONT_TRACKED
+2026-03-09 11:41:45 [INFO] REQUEST type=CT number=JASC2600589 sealine=- url=https://tracking.searates.com/route?api_key=***&number=JASC2600589&type=CT&route=true&ais=true
+2026-03-09 11:41:45 [INFO] RESPONSE type=CT number=JASC2600589 status=200 content_type=application/json size=57
+2026-03-09 11:41:45 [INFO] API_ERROR type=CT number=JASC2600589 message=WRONG_PARAMETERS
+2026-03-09 11:41:45 [INFO] REQUEST type=CT number=JASC2600589 sealine=- url=https://tracking.searates.com/route?api_key=***&number=JASC2600589&type=CT&route=true&ais=true
+2026-03-09 11:41:45 [INFO] RESPONSE type=CT number=JASC2600589 status=200 content_type=application/json size=57
+2026-03-09 11:41:45 [INFO] API_ERROR type=CT number=JASC2600589 message=WRONG_PARAMETERS
+2026-03-09 11:41:47 [INFO] REQUEST type=CT number=BXAU4516665 sealine=HLCU url=https://tracking.searates.com/route?api_key=***&number=BXAU4516665&type=CT&route=true&ais=true&sealine=HLCU
+2026-03-09 11:41:47 [INFO] RESPONSE type=CT number=BXAU4516665 status=200 content_type=application/json size=53
+2026-03-09 11:41:47 [INFO] API_ERROR type=CT number=BXAU4516665 message=DONT_TRACKED
+2026-03-09 11:41:47 [INFO] REQUEST type=CT number=JASC2600590 sealine=- url=https://tracking.searates.com/route?api_key=***&number=JASC2600590&type=CT&route=true&ais=true
+2026-03-09 11:41:47 [INFO] RESPONSE type=CT number=JASC2600590 status=200 content_type=application/json size=57
+2026-03-09 11:41:47 [INFO] API_ERROR type=CT number=JASC2600590 message=WRONG_PARAMETERS
+2026-03-09 11:41:47 [INFO] REQUEST type=CT number=JASC2600590 sealine=- url=https://tracking.searates.com/route?api_key=***&number=JASC2600590&type=CT&route=true&ais=true
+2026-03-09 11:41:48 [INFO] RESPONSE type=CT number=JASC2600590 status=200 content_type=application/json size=57
+2026-03-09 11:41:48 [INFO] API_ERROR type=CT number=JASC2600590 message=WRONG_PARAMETERS
+2026-03-09 11:41:49 [INFO] REQUEST type=CT number=JASC2600747 sealine=- url=https://tracking.searates.com/route?api_key=***&number=JASC2600747&type=CT&route=true&ais=true
+2026-03-09 11:41:49 [INFO] RESPONSE type=CT number=JASC2600747 status=200 content_type=application/json size=57
+2026-03-09 11:41:49 [INFO] API_ERROR type=CT number=JASC2600747 message=WRONG_PARAMETERS
+2026-03-09 11:41:49 [INFO] REQUEST type=CT number=HMMU9053110 sealine=- url=https://tracking.searates.com/route?api_key=***&number=HMMU9053110&type=CT&route=true&ais=true
+2026-03-09 11:41:50 [INFO] RESPONSE type=CT number=HMMU9053110 status=200 content_type=application/json size=57
+2026-03-09 11:41:50 [INFO] API_ERROR type=CT number=HMMU9053110 message=WRONG_PARAMETERS
+2026-03-09 11:41:50 [INFO] REQUEST type=CT number=JASC2600747 sealine=- url=https://tracking.searates.com/route?api_key=***&number=JASC2600747&type=CT&route=true&ais=true
+2026-03-09 11:41:50 [INFO] RESPONSE type=CT number=JASC2600747 status=200 content_type=application/json size=57
+2026-03-09 11:41:50 [INFO] API_ERROR type=CT number=JASC2600747 message=WRONG_PARAMETERS
+2026-03-09 11:41:51 [INFO] REQUEST type=CT number=ESDU4055322 sealine=ESLG url=https://tracking.searates.com/route?api_key=***&number=ESDU4055322&type=CT&route=true&ais=true&sealine=ESLG
+2026-03-09 11:41:52 [INFO] RESPONSE type=CT number=ESDU4055322 status=200 content_type=application/json size=62
+2026-03-09 11:41:52 [INFO] API_ERROR type=CT number=ESDU4055322 message=SEALINE_NOT_SUPPORTED
+2026-03-09 11:41:53 [INFO] REQUEST type=CT number=AJEA2602010 sealine=- url=https://tracking.searates.com/route?api_key=***&number=AJEA2602010&type=CT&route=true&ais=true
+2026-03-09 11:41:53 [INFO] RESPONSE type=CT number=AJEA2602010 status=200 content_type=application/json size=57
+2026-03-09 11:41:53 [INFO] API_ERROR type=CT number=AJEA2602010 message=WRONG_PARAMETERS
+2026-03-09 11:41:53 [INFO] REQUEST type=CT number=DPWU9078758 sealine=DPWU url=https://tracking.searates.com/route?api_key=***&number=DPWU9078758&type=CT&route=true&ais=true&sealine=DPWU
+2026-03-09 11:41:54 [INFO] RESPONSE type=CT number=DPWU9078758 status=200 content_type=application/json size=62
+2026-03-09 11:41:54 [INFO] API_ERROR type=CT number=DPWU9078758 message=SEALINE_NOT_SUPPORTED
+2026-03-09 11:41:55 [INFO] REQUEST type=CT number=ZKUW2601312 sealine=- url=https://tracking.searates.com/route?api_key=***&number=ZKUW2601312&type=CT&route=true&ais=true
+2026-03-09 11:41:56 [INFO] RESPONSE type=CT number=ZKUW2601312 status=200 content_type=application/json size=57
+2026-03-09 11:41:56 [INFO] API_ERROR type=CT number=ZKUW2601312 message=WRONG_PARAMETERS
+2026-03-09 11:41:57 [INFO] REQUEST type=CT number=HKUW2600444 sealine=- url=https://tracking.searates.com/route?api_key=***&number=HKUW2600444&type=CT&route=true&ais=true
+2026-03-09 11:41:57 [INFO] RESPONSE type=CT number=HKUW2600444 status=200 content_type=application/json size=57
+2026-03-09 11:41:57 [INFO] API_ERROR type=CT number=HKUW2600444 message=WRONG_PARAMETERS
+2026-03-09 11:41:57 [INFO] REQUEST type=CT number=FFAU6349203 sealine=CMDU url=https://tracking.searates.com/route?api_key=***&number=FFAU6349203&type=CT&route=true&ais=true&sealine=CMDU
+2026-03-09 11:41:58 [INFO] RESPONSE type=CT number=FFAU6349203 status=200 content_type=application/json size=53
+2026-03-09 11:41:58 [INFO] API_ERROR type=CT number=FFAU6349203 message=DONT_TRACKED
+2026-03-09 11:41:59 [INFO] REQUEST type=CT number=SJEA2602003 sealine=- url=https://tracking.searates.com/route?api_key=***&number=SJEA2602003&type=CT&route=true&ais=true
+2026-03-09 11:41:59 [INFO] RESPONSE type=CT number=SJEA2602003 status=200 content_type=application/json size=57
+2026-03-09 11:41:59 [INFO] API_ERROR type=CT number=SJEA2602003 message=WRONG_PARAMETERS
+2026-03-09 11:41:59 [INFO] REQUEST type=BL number=SJEA26020038 sealine=- url=https://tracking.searates.com/route?api_key=***&number=SJEA26020038&type=BL&route=true&ais=true
+2026-03-09 11:42:00 [INFO] RESPONSE type=BL number=SJEA26020038 status=200 content_type=application/json size=57
+2026-03-09 11:42:00 [INFO] API_ERROR type=BL number=SJEA26020038 message=WRONG_PARAMETERS
+2026-03-09 11:42:01 [INFO] REQUEST type=CT number=WHSU2085765 sealine=WHLC url=https://tracking.searates.com/route?api_key=***&number=WHSU2085765&type=CT&route=true&ais=true&sealine=WHLC
+2026-03-09 11:42:01 [INFO] RESPONSE type=CT number=WHSU2085765 status=200 content_type=application/json size=53
+2026-03-09 11:42:01 [INFO] API_ERROR type=CT number=WHSU2085765 message=DONT_TRACKED
+2026-03-09 11:42:03 [INFO] REQUEST type=CT number=HLHU8327589 sealine=HLCU url=https://tracking.searates.com/route?api_key=***&number=HLHU8327589&type=CT&route=true&ais=true&sealine=HLCU
+2026-03-09 11:42:03 [INFO] RESPONSE type=CT number=HLHU8327589 status=200 content_type=application/json size=53
+2026-03-09 11:42:03 [INFO] API_ERROR type=CT number=HLHU8327589 message=DONT_TRACKED
+2026-03-09 11:42:05 [INFO] REQUEST type=CT number=TXGU7350755 sealine=TWCS url=https://tracking.searates.com/route?api_key=***&number=TXGU7350755&type=CT&route=true&ais=true&sealine=TWCS
+2026-03-09 11:42:05 [INFO] RESPONSE type=CT number=TXGU7350755 status=200 content_type=application/json size=62
+2026-03-09 11:42:05 [INFO] API_ERROR type=CT number=TXGU7350755 message=SEALINE_NOT_SUPPORTED
+2026-03-09 11:42:05 [INFO] REQUEST type=CT number=HAMU3497261 sealine=HLCU url=https://tracking.searates.com/route?api_key=***&number=HAMU3497261&type=CT&route=true&ais=true&sealine=HLCU
+2026-03-09 11:42:05 [INFO] RESPONSE type=CT number=HAMU3497261 status=200 content_type=application/json size=53
+2026-03-09 11:42:05 [INFO] API_ERROR type=CT number=HAMU3497261 message=DONT_TRACKED
+2026-03-09 11:42:05 [INFO] REQUEST type=BL number=WHS2601464 sealine=- url=https://tracking.searates.com/route?api_key=***&number=WHS2601464&type=BL&route=true&ais=true
+2026-03-09 11:42:06 [INFO] RESPONSE type=BL number=WHS2601464 status=200 content_type=application/json size=57
+2026-03-09 11:42:06 [INFO] API_ERROR type=BL number=WHS2601464 message=WRONG_PARAMETERS
+2026-03-09 11:42:07 [INFO] REQUEST type=BL number=8GLV001600049875 sealine=- url=https://tracking.searates.com/route?api_key=***&number=8GLV001600049875&type=BL&route=true&ais=true
+2026-03-09 11:42:07 [INFO] RESPONSE type=BL number=8GLV001600049875 status=200 content_type=application/json size=57
+2026-03-09 11:42:07 [INFO] API_ERROR type=BL number=8GLV001600049875 message=WRONG_PARAMETERS
+2026-03-09 11:42:09 [INFO] REQUEST type=CT number=GSZX2602111 sealine=- url=https://tracking.searates.com/route?api_key=***&number=GSZX2602111&type=CT&route=true&ais=true
+2026-03-09 11:42:09 [INFO] RESPONSE type=CT number=GSZX2602111 status=200 content_type=application/json size=57
+2026-03-09 11:42:09 [INFO] API_ERROR type=CT number=GSZX2602111 message=WRONG_PARAMETERS
+2026-03-09 11:42:09 [INFO] REQUEST type=CT number=TGCU2306365 sealine=CMDU url=https://tracking.searates.com/route?api_key=***&number=TGCU2306365&type=CT&route=true&ais=true&sealine=CMDU
+2026-03-09 11:42:09 [INFO] RESPONSE type=CT number=TGCU2306365 status=200 content_type=application/json size=53
+2026-03-09 11:42:09 [INFO] API_ERROR type=CT number=TGCU2306365 message=DONT_TRACKED
+2026-03-09 11:42:11 [INFO] REQUEST type=CT number=FYCU1096903 sealine=- url=https://tracking.searates.com/route?api_key=***&number=FYCU1096903&type=CT&route=true&ais=true
+2026-03-09 11:42:11 [INFO] RESPONSE type=CT number=FYCU1096903 status=200 content_type=application/json size=57
+2026-03-09 11:42:11 [INFO] API_ERROR type=CT number=FYCU1096903 message=WRONG_PARAMETERS
+2026-03-09 11:42:13 [INFO] REQUEST type=CT number=MRKU9910793 sealine=MAEU url=https://tracking.searates.com/route?api_key=***&number=MRKU9910793&type=CT&route=true&ais=true&sealine=MAEU
+2026-03-09 11:42:13 [INFO] RESPONSE type=CT number=MRKU9910793 status=200 content_type=application/json size=53
+2026-03-09 11:42:13 [INFO] API_ERROR type=CT number=MRKU9910793 message=DONT_TRACKED
+2026-03-09 11:42:13 [INFO] REQUEST type=BL number=265184436 sealine=- url=https://tracking.searates.com/route?api_key=***&number=265184436&type=BL&route=true&ais=true
+2026-03-09 11:42:13 [INFO] RESPONSE type=BL number=265184436 status=200 content_type=application/json size=57
+2026-03-09 11:42:13 [INFO] API_ERROR type=BL number=265184436 message=WRONG_PARAMETERS
+2026-03-09 11:42:15 [INFO] REQUEST type=CT number=SUDU7662604 sealine=- url=https://tracking.searates.com/route?api_key=***&number=SUDU7662604&type=CT&route=true&ais=true
+2026-03-09 11:42:15 [INFO] RESPONSE type=CT number=SUDU7662604 status=200 content_type=application/json size=57
+2026-03-09 11:42:15 [INFO] API_ERROR type=CT number=SUDU7662604 message=WRONG_PARAMETERS
+2026-03-09 11:42:15 [INFO] REQUEST type=BL number=265685902 sealine=- url=https://tracking.searates.com/route?api_key=***&number=265685902&type=BL&route=true&ais=true
+2026-03-09 11:42:15 [INFO] RESPONSE type=BL number=265685902 status=200 content_type=application/json size=57
+2026-03-09 11:42:15 [INFO] API_ERROR type=BL number=265685902 message=WRONG_PARAMETERS
+2026-03-09 11:42:17 [INFO] REQUEST type=CT number=CSNU5810658 sealine=- url=https://tracking.searates.com/route?api_key=***&number=CSNU5810658&type=CT&route=true&ais=true
+2026-03-09 11:42:17 [INFO] RESPONSE type=CT number=CSNU5810658 status=200 content_type=application/json size=57
+2026-03-09 11:42:17 [INFO] API_ERROR type=CT number=CSNU5810658 message=WRONG_PARAMETERS
+2026-03-09 11:42:17 [INFO] REQUEST type=CT number=UREL2910590 sealine=- url=https://tracking.searates.com/route?api_key=***&number=UREL2910590&type=CT&route=true&ais=true
+2026-03-09 11:42:17 [INFO] RESPONSE type=CT number=UREL2910590 status=200 content_type=application/json size=57
+2026-03-09 11:42:17 [INFO] API_ERROR type=CT number=UREL2910590 message=WRONG_PARAMETERS
+2026-03-09 11:42:19 [INFO] REQUEST type=CT number=CUJK1260110 sealine=- url=https://tracking.searates.com/route?api_key=***&number=CUJK1260110&type=CT&route=true&ais=true
+2026-03-09 11:42:19 [INFO] RESPONSE type=CT number=CUJK1260110 status=200 content_type=application/json size=57
+2026-03-09 11:42:19 [INFO] API_ERROR type=CT number=CUJK1260110 message=WRONG_PARAMETERS
+2026-03-09 11:42:21 [INFO] REQUEST type=CT number=CUJK1260123 sealine=- url=https://tracking.searates.com/route?api_key=***&number=CUJK1260123&type=CT&route=true&ais=true
+2026-03-09 11:42:21 [INFO] RESPONSE type=CT number=CUJK1260123 status=200 content_type=application/json size=57
+2026-03-09 11:42:21 [INFO] API_ERROR type=CT number=CUJK1260123 message=WRONG_PARAMETERS
+2026-03-09 11:42:21 [INFO] REQUEST type=CT number=CUIK1260123 sealine=- url=https://tracking.searates.com/route?api_key=***&number=CUIK1260123&type=CT&route=true&ais=true
+2026-03-09 11:42:21 [INFO] RESPONSE type=CT number=CUIK1260123 status=200 content_type=application/json size=57
+2026-03-09 11:42:21 [INFO] API_ERROR type=CT number=CUIK1260123 message=WRONG_PARAMETERS
+2026-03-09 11:42:23 [INFO] REQUEST type=CT number=RKUG6424484 sealine=- url=https://tracking.searates.com/route?api_key=***&number=RKUG6424484&type=CT&route=true&ais=true
+2026-03-09 11:42:23 [INFO] RESPONSE type=CT number=RKUG6424484 status=200 content_type=application/json size=57
+2026-03-09 11:42:23 [INFO] API_ERROR type=CT number=RKUG6424484 message=WRONG_PARAMETERS
+2026-03-09 11:42:23 [INFO] REQUEST type=BL number=266319365 sealine=- url=https://tracking.searates.com/route?api_key=***&number=266319365&type=BL&route=true&ais=true
+2026-03-09 11:42:23 [INFO] RESPONSE type=BL number=266319365 status=200 content_type=application/json size=57
+2026-03-09 11:42:23 [INFO] API_ERROR type=BL number=266319365 message=WRONG_PARAMETERS
+2026-03-09 11:42:25 [INFO] REQUEST type=CT number=TGBU7911241 sealine=- url=https://tracking.searates.com/route?api_key=***&number=TGBU7911241&type=CT&route=true&ais=true
+2026-03-09 11:42:25 [INFO] RESPONSE type=CT number=TGBU7911241 status=200 content_type=application/json size=57
+2026-03-09 11:42:25 [INFO] API_ERROR type=CT number=TGBU7911241 message=WRONG_PARAMETERS
+2026-03-09 11:42:26 [INFO] REQUEST type=CT number=UETU6739685 sealine=- url=https://tracking.searates.com/route?api_key=***&number=UETU6739685&type=CT&route=true&ais=true
+2026-03-09 11:42:27 [INFO] RESPONSE type=CT number=UETU6739685 status=200 content_type=application/json size=57
+2026-03-09 11:42:27 [INFO] API_ERROR type=CT number=UETU6739685 message=WRONG_PARAMETERS
+2026-03-09 11:42:28 [INFO] REQUEST type=CT number=JKTA3570160 sealine=- url=https://tracking.searates.com/route?api_key=***&number=JKTA3570160&type=CT&route=true&ais=true
+2026-03-09 11:42:28 [INFO] RESPONSE type=CT number=JKTA3570160 status=200 content_type=application/json size=57
+2026-03-09 11:42:28 [INFO] API_ERROR type=CT number=JKTA3570160 message=WRONG_PARAMETERS
+2026-03-09 11:42:28 [INFO] REQUEST type=CT number=TLLU2158202 sealine=MAEU url=https://tracking.searates.com/route?api_key=***&number=TLLU2158202&type=CT&route=true&ais=true&sealine=MAEU
+2026-03-09 11:42:29 [INFO] RESPONSE type=CT number=TLLU2158202 status=200 content_type=application/json size=53
+2026-03-09 11:42:29 [INFO] API_ERROR type=CT number=TLLU2158202 message=DONT_TRACKED
+2026-03-09 11:42:30 [INFO] REQUEST type=CT number=JKTA2709130 sealine=- url=https://tracking.searates.com/route?api_key=***&number=JKTA2709130&type=CT&route=true&ais=true
+2026-03-09 11:42:31 [INFO] RESPONSE type=CT number=JKTA2709130 status=200 content_type=application/json size=57
+2026-03-09 11:42:31 [INFO] API_ERROR type=CT number=JKTA2709130 message=WRONG_PARAMETERS
+2026-03-09 11:42:32 [INFO] REQUEST type=CT number=BSTU9128582 sealine=- url=https://tracking.searates.com/route?api_key=***&number=BSTU9128582&type=CT&route=true&ais=true
+2026-03-09 11:42:32 [INFO] RESPONSE type=CT number=BSTU9128582 status=200 content_type=application/json size=57
+2026-03-09 11:42:32 [INFO] API_ERROR type=CT number=BSTU9128582 message=WRONG_PARAMETERS
+2026-03-09 11:42:34 [INFO] REQUEST type=CT number=RFSU2003747 sealine=- url=https://tracking.searates.com/route?api_key=***&number=RFSU2003747&type=CT&route=true&ais=true
+2026-03-09 11:42:34 [INFO] RESPONSE type=CT number=RFSU2003747 status=200 content_type=application/json size=57
+2026-03-09 11:42:34 [INFO] API_ERROR type=CT number=RFSU2003747 message=WRONG_PARAMETERS
+2026-03-09 11:42:34 [INFO] REQUEST type=CT number=ENOS0193508 sealine=- url=https://tracking.searates.com/route?api_key=***&number=ENOS0193508&type=CT&route=true&ais=true
+2026-03-09 11:42:34 [INFO] RESPONSE type=CT number=ENOS0193508 status=200 content_type=application/json size=57
+2026-03-09 11:42:34 [INFO] API_ERROR type=CT number=ENOS0193508 message=WRONG_PARAMETERS
+2026-03-09 11:42:34 [INFO] REQUEST type=BL number=DCLMUNJEA260004 sealine=- url=https://tracking.searates.com/route?api_key=***&number=DCLMUNJEA260004&type=BL&route=true&ais=true
+2026-03-09 11:42:34 [INFO] RESPONSE type=BL number=DCLMUNJEA260004 status=200 content_type=application/json size=57
+2026-03-09 11:42:34 [INFO] API_ERROR type=BL number=DCLMUNJEA260004 message=WRONG_PARAMETERS
+2026-03-09 11:42:36 [INFO] REQUEST type=CT number=TGBU7911241 sealine=- url=https://tracking.searates.com/route?api_key=***&number=TGBU7911241&type=CT&route=true&ais=true
+2026-03-09 11:42:36 [INFO] RESPONSE type=CT number=TGBU7911241 status=200 content_type=application/json size=57
+2026-03-09 11:42:36 [INFO] API_ERROR type=CT number=TGBU7911241 message=WRONG_PARAMETERS
+2026-03-09 11:42:38 [INFO] REQUEST type=CT number=NSYU0132437 sealine=- url=https://tracking.searates.com/route?api_key=***&number=NSYU0132437&type=CT&route=true&ais=true
+2026-03-09 11:42:38 [INFO] RESPONSE type=CT number=NSYU0132437 status=200 content_type=application/json size=57
+2026-03-09 11:42:38 [INFO] API_ERROR type=CT number=NSYU0132437 message=WRONG_PARAMETERS
+2026-03-09 11:42:38 [INFO] REQUEST type=CT number=INOS3460863 sealine=- url=https://tracking.searates.com/route?api_key=***&number=INOS3460863&type=CT&route=true&ais=true
+2026-03-09 11:42:38 [INFO] RESPONSE type=CT number=INOS3460863 status=200 content_type=application/json size=57
+2026-03-09 11:42:38 [INFO] API_ERROR type=CT number=INOS3460863 message=WRONG_PARAMETERS
+2026-03-09 11:42:40 [INFO] REQUEST type=BL number=MEDUWI139645 sealine=- url=https://tracking.searates.com/route?api_key=***&number=MEDUWI139645&type=BL&route=true&ais=true
+2026-03-09 11:42:40 [INFO] RESPONSE type=BL number=MEDUWI139645 status=200 content_type=application/json size=57
+2026-03-09 11:42:40 [INFO] API_ERROR type=BL number=MEDUWI139645 message=WRONG_PARAMETERS
+2026-03-09 11:42:41 [INFO] REQUEST type=CT number=EITU0141511 sealine=- url=https://tracking.searates.com/route?api_key=***&number=EITU0141511&type=CT&route=true&ais=true
+2026-03-09 11:42:42 [INFO] RESPONSE type=CT number=EITU0141511 status=200 content_type=application/json size=57
+2026-03-09 11:42:42 [INFO] API_ERROR type=CT number=EITU0141511 message=WRONG_PARAMETERS
+2026-03-09 11:42:42 [INFO] REQUEST type=CT number=EGHU3742916 sealine=EGLV url=https://tracking.searates.com/route?api_key=***&number=EGHU3742916&type=CT&route=true&ais=true&sealine=EGLV
+2026-03-09 11:42:42 [INFO] RESPONSE type=CT number=EGHU3742916 status=200 content_type=application/json size=53
+2026-03-09 11:42:42 [INFO] API_ERROR type=CT number=EGHU3742916 message=DONT_TRACKED
+2026-03-09 11:42:42 [INFO] REQUEST type=CT number=DFSU1029851 sealine=- url=https://tracking.searates.com/route?api_key=***&number=DFSU1029851&type=CT&route=true&ais=true
+2026-03-09 11:42:42 [INFO] RESPONSE type=CT number=DFSU1029851 status=200 content_type=application/json size=57
+2026-03-09 11:42:42 [INFO] API_ERROR type=CT number=DFSU1029851 message=WRONG_PARAMETERS
+2026-03-09 11:42:42 [INFO] REQUEST type=CT number=EITU3095791 sealine=- url=https://tracking.searates.com/route?api_key=***&number=EITU3095791&type=CT&route=true&ais=true
+2026-03-09 11:42:42 [INFO] RESPONSE type=CT number=EITU3095791 status=200 content_type=application/json size=57
+2026-03-09 11:42:42 [INFO] API_ERROR type=CT number=EITU3095791 message=WRONG_PARAMETERS
+2026-03-09 11:42:42 [INFO] REQUEST type=CT number=EGHU3566000 sealine=EGLV url=https://tracking.searates.com/route?api_key=***&number=EGHU3566000&type=CT&route=true&ais=true&sealine=EGLV
+2026-03-09 11:42:43 [INFO] RESPONSE type=CT number=EGHU3566000 status=200 content_type=application/json size=53
+2026-03-09 11:42:43 [INFO] API_ERROR type=CT number=EGHU3566000 message=DONT_TRACKED
+2026-03-09 11:42:43 [INFO] REQUEST type=BL number=NBM6010574 sealine=- url=https://tracking.searates.com/route?api_key=***&number=NBM6010574&type=BL&route=true&ais=true
+2026-03-09 11:42:43 [INFO] RESPONSE type=BL number=NBM6010574 status=200 content_type=application/json size=57
+2026-03-09 11:42:43 [INFO] API_ERROR type=BL number=NBM6010574 message=WRONG_PARAMETERS
+2026-03-09 11:42:44 [INFO] REQUEST type=CT number=TCLU3870023 sealine=- url=https://tracking.searates.com/route?api_key=***&number=TCLU3870023&type=CT&route=true&ais=true
+2026-03-09 11:42:44 [INFO] RESPONSE type=CT number=TCLU3870023 status=200 content_type=application/json size=57
+2026-03-09 11:42:44 [INFO] API_ERROR type=CT number=TCLU3870023 message=WRONG_PARAMETERS
+2026-03-09 11:42:44 [INFO] REQUEST type=CT number=USHA2602152 sealine=- url=https://tracking.searates.com/route?api_key=***&number=USHA2602152&type=CT&route=true&ais=true
+2026-03-09 11:42:45 [INFO] RESPONSE type=CT number=USHA2602152 status=200 content_type=application/json size=57
+2026-03-09 11:42:45 [INFO] API_ERROR type=CT number=USHA2602152 message=WRONG_PARAMETERS
+2026-03-09 11:42:46 [INFO] REQUEST type=CT number=HAMU1977750 sealine=HLCU url=https://tracking.searates.com/route?api_key=***&number=HAMU1977750&type=CT&route=true&ais=true&sealine=HLCU
+2026-03-09 11:42:47 [INFO] RESPONSE type=CT number=HAMU1977750 status=200 content_type=application/json size=53
+2026-03-09 11:42:47 [INFO] API_ERROR type=CT number=HAMU1977750 message=DONT_TRACKED
+2026-03-09 11:42:47 [INFO] REQUEST type=CT number=FCIU7562130 sealine=- url=https://tracking.searates.com/route?api_key=***&number=FCIU7562130&type=CT&route=true&ais=true
+2026-03-09 11:42:47 [INFO] RESPONSE type=CT number=FCIU7562130 status=200 content_type=application/json size=57
+2026-03-09 11:42:47 [INFO] API_ERROR type=CT number=FCIU7562130 message=WRONG_PARAMETERS
+2026-03-09 11:42:48 [INFO] REQUEST type=CT number=CXDU2122457 sealine=- url=https://tracking.searates.com/route?api_key=***&number=CXDU2122457&type=CT&route=true&ais=true
+2026-03-09 11:42:49 [INFO] RESPONSE type=CT number=CXDU2122457 status=200 content_type=application/json size=57
+2026-03-09 11:42:49 [INFO] API_ERROR type=CT number=CXDU2122457 message=WRONG_PARAMETERS
+2026-03-09 11:42:50 [INFO] REQUEST type=CT number=CAIU9130563 sealine=- url=https://tracking.searates.com/route?api_key=***&number=CAIU9130563&type=CT&route=true&ais=true
+2026-03-09 11:42:50 [INFO] RESPONSE type=CT number=CAIU9130563 status=200 content_type=application/json size=57
+2026-03-09 11:42:50 [INFO] API_ERROR type=CT number=CAIU9130563 message=WRONG_PARAMETERS
+2026-03-09 11:42:52 [INFO] REQUEST type=CT number=CAIU3311420 sealine=- url=https://tracking.searates.com/route?api_key=***&number=CAIU3311420&type=CT&route=true&ais=true
+2026-03-09 11:42:52 [INFO] RESPONSE type=CT number=CAIU3311420 status=200 content_type=application/json size=57
+2026-03-09 11:42:52 [INFO] API_ERROR type=CT number=CAIU3311420 message=WRONG_PARAMETERS
+2026-03-09 11:42:53 [INFO] REQUEST type=CT number=CAIU2685359 sealine=- url=https://tracking.searates.com/route?api_key=***&number=CAIU2685359&type=CT&route=true&ais=true
+2026-03-09 11:42:54 [INFO] RESPONSE type=CT number=CAIU2685359 status=200 content_type=application/json size=57
+2026-03-09 11:42:54 [INFO] API_ERROR type=CT number=CAIU2685359 message=WRONG_PARAMETERS
+2026-03-09 11:42:54 [INFO] REQUEST type=BL number=wcs0204537 sealine=- url=https://tracking.searates.com/route?api_key=***&number=wcs0204537&type=BL&route=true&ais=true
+2026-03-09 11:42:54 [INFO] RESPONSE type=BL number=wcs0204537 status=200 content_type=application/json size=57
+2026-03-09 11:42:54 [INFO] API_ERROR type=BL number=wcs0204537 message=WRONG_PARAMETERS
+2026-03-09 11:42:55 [INFO] REQUEST type=CT number=TGBU2284067 sealine=- url=https://tracking.searates.com/route?api_key=***&number=TGBU2284067&type=CT&route=true&ais=true
+2026-03-09 11:42:56 [INFO] RESPONSE type=CT number=TGBU2284067 status=200 content_type=application/json size=57
+2026-03-09 11:42:56 [INFO] API_ERROR type=CT number=TGBU2284067 message=WRONG_PARAMETERS
+2026-03-09 11:42:56 [INFO] REQUEST type=CT number=COSU6444901 sealine=COSU url=https://tracking.searates.com/route?api_key=***&number=COSU6444901&type=CT&route=true&ais=true&sealine=COSU
+2026-03-09 11:42:56 [INFO] RESPONSE type=CT number=COSU6444901 status=200 content_type=application/json size=53
+2026-03-09 11:42:56 [INFO] API_ERROR type=CT number=COSU6444901 message=DONT_TRACKED
+2026-03-09 11:42:57 [INFO] REQUEST type=CT number=EGLV0016000 sealine=- url=https://tracking.searates.com/route?api_key=***&number=EGLV0016000&type=CT&route=true&ais=true
+2026-03-09 11:42:58 [INFO] RESPONSE type=CT number=EGLV0016000 status=200 content_type=application/json size=57
+2026-03-09 11:42:58 [INFO] API_ERROR type=CT number=EGLV0016000 message=WRONG_PARAMETERS
+2026-03-09 11:42:58 [INFO] REQUEST type=CT number=EITU0380202 sealine=- url=https://tracking.searates.com/route?api_key=***&number=EITU0380202&type=CT&route=true&ais=true
+2026-03-09 11:42:58 [INFO] RESPONSE type=CT number=EITU0380202 status=200 content_type=application/json size=57
+2026-03-09 11:42:58 [INFO] API_ERROR type=CT number=EITU0380202 message=WRONG_PARAMETERS
+2026-03-09 11:42:58 [INFO] REQUEST type=BL number=EGLV001600049964 sealine=- url=https://tracking.searates.com/route?api_key=***&number=EGLV001600049964&type=BL&route=true&ais=true
+2026-03-09 11:42:58 [INFO] RESPONSE type=BL number=EGLV001600049964 status=200 content_type=application/json size=57
+2026-03-09 11:42:58 [INFO] API_ERROR type=BL number=EGLV001600049964 message=WRONG_PARAMETERS
+2026-03-09 11:42:59 [INFO] REQUEST type=CT number=TEMU0210532 sealine=- url=https://tracking.searates.com/route?api_key=***&number=TEMU0210532&type=CT&route=true&ais=true
+2026-03-09 11:43:00 [INFO] RESPONSE type=CT number=TEMU0210532 status=200 content_type=application/json size=57
+2026-03-09 11:43:00 [INFO] API_ERROR type=CT number=TEMU0210532 message=WRONG_PARAMETERS
+2026-03-09 11:43:00 [INFO] REQUEST type=CT number=MJAZ2090235 sealine=- url=https://tracking.searates.com/route?api_key=***&number=MJAZ2090235&type=CT&route=true&ais=true
+2026-03-09 11:43:00 [INFO] RESPONSE type=CT number=MJAZ2090235 status=200 content_type=application/json size=57
+2026-03-09 11:43:00 [INFO] API_ERROR type=CT number=MJAZ2090235 message=WRONG_PARAMETERS
+2026-03-09 11:43:01 [INFO] REQUEST type=CT number=FFAU5642388 sealine=CMDU url=https://tracking.searates.com/route?api_key=***&number=FFAU5642388&type=CT&route=true&ais=true&sealine=CMDU
+2026-03-09 11:43:02 [INFO] RESPONSE type=CT number=FFAU5642388 status=200 content_type=application/json size=53
+2026-03-09 11:43:02 [INFO] API_ERROR type=CT number=FFAU5642388 message=DONT_TRACKED
+2026-03-09 11:43:02 [INFO] REQUEST type=CT number=NBYU8295281 sealine=ONEY url=https://tracking.searates.com/route?api_key=***&number=NBYU8295281&type=CT&route=true&ais=true&sealine=ONEY
+2026-03-09 11:43:02 [INFO] RESPONSE type=CT number=NBYU8295281 status=200 content_type=application/json size=53
+2026-03-09 11:43:02 [INFO] API_ERROR type=CT number=NBYU8295281 message=DONT_TRACKED
+2026-03-09 11:43:02 [INFO] REQUEST type=CT number=HJEA2600783 sealine=- url=https://tracking.searates.com/route?api_key=***&number=HJEA2600783&type=CT&route=true&ais=true
+2026-03-09 11:43:02 [INFO] RESPONSE type=CT number=HJEA2600783 status=200 content_type=application/json size=57
+2026-03-09 11:43:02 [INFO] API_ERROR type=CT number=HJEA2600783 message=WRONG_PARAMETERS
+2026-03-09 11:43:02 [INFO] REQUEST type=BL number=HSHJEA2600783 sealine=- url=https://tracking.searates.com/route?api_key=***&number=HSHJEA2600783&type=BL&route=true&ais=true
+2026-03-09 11:43:02 [INFO] RESPONSE type=BL number=HSHJEA2600783 status=200 content_type=application/json size=57
+2026-03-09 11:43:02 [INFO] API_ERROR type=BL number=HSHJEA2600783 message=WRONG_PARAMETERS
+2026-03-09 12:05:01 [INFO] REQUEST type=CT number=JASC2600747 sealine=- url=https://tracking.searates.com/container?api_key=***&number=JASC2600747&route=false&ais=false&force_update=false
+2026-03-09 12:05:02 [INFO] RESPONSE type=CT number=JASC2600747 status=200 content_type=application/json size=53
+2026-03-09 12:05:02 [INFO] API_ERROR type=CT number=JASC2600747 message=WRONG_NUMBER
+2026-03-09 12:05:02 [INFO] REQUEST type=CT number=HMMU9053110 sealine=- url=https://tracking.searates.com/container?api_key=***&number=HMMU9053110&route=false&ais=false&force_update=false
+2026-03-09 12:05:07 [INFO] RESPONSE type=CT number=HMMU9053110 status=200 content_type=application/json size=2564
+2026-03-09 12:05:07 [INFO] SUCCESS type=CT number=HMMU9053110 api_status=IN_TRANSIT
+2026-03-09 12:05:08 [INFO] REQUEST type=CT number=SKLU1647190 sealine=SKLU url=https://tracking.searates.com/container?api_key=***&number=SKLU1647190&route=false&ais=false&force_update=false&sealine=sklu
+2026-03-09 12:05:12 [INFO] RESPONSE type=CT number=SKLU1647190 status=200 content_type=application/json size=3279
+2026-03-09 12:05:12 [INFO] SUCCESS type=CT number=SKLU1647190 api_status=IN_TRANSIT
+2026-03-09 12:05:14 [INFO] REQUEST type=CT number=TCNU7349704 sealine=ONEY url=https://tracking.searates.com/container?api_key=***&number=TCNU7349704&route=false&ais=false&force_update=false&sealine=oney
+2026-03-09 12:05:15 [INFO] RESPONSE type=CT number=TCNU7349704 status=200 content_type=application/json size=426
+2026-03-09 12:05:15 [INFO] SUCCESS type=CT number=TCNU7349704 api_status=UNKNOWN
+2026-03-09 12:05:16 [INFO] REQUEST type=CT number=HLHU8388692 sealine=HLCU url=https://tracking.searates.com/container?api_key=***&number=HLHU8388692&route=false&ais=false&force_update=false&sealine=hlcu
+2026-03-09 12:05:17 [INFO] RESPONSE type=CT number=HLHU8388692 status=200 content_type=application/json size=410
+2026-03-09 12:05:17 [INFO] SUCCESS type=CT number=HLHU8388692 api_status=UNKNOWN
+2026-03-09 12:05:21 [INFO] REQUEST type=CT number=FANU5042052 sealine=CMDU url=https://tracking.searates.com/container?api_key=***&number=FANU5042052&route=false&ais=false&force_update=false&sealine=cmdu
+2026-03-09 12:05:30 [INFO] RESPONSE type=CT number=FANU5042052 status=200 content_type=application/json size=406
+2026-03-09 12:05:30 [INFO] SUCCESS type=CT number=FANU5042052 api_status=UNKNOWN
+2026-03-09 12:05:32 [INFO] REQUEST type=CT number=HYSF2601266 sealine=- url=https://tracking.searates.com/container?api_key=***&number=HYSF2601266&route=false&ais=false&force_update=false
+2026-03-09 12:05:32 [INFO] RESPONSE type=CT number=HYSF2601266 status=200 content_type=application/json size=53
+2026-03-09 12:05:32 [INFO] API_ERROR type=CT number=HYSF2601266 message=WRONG_NUMBER
+2026-03-09 12:05:32 [INFO] REQUEST type=CT number=YMMU6404537 sealine=YMLU url=https://tracking.searates.com/container?api_key=***&number=YMMU6404537&route=false&ais=false&force_update=false&sealine=ymlu
+2026-03-09 12:05:35 [INFO] RESPONSE type=CT number=YMMU6404537 status=200 content_type=application/json size=2748
+2026-03-09 12:05:35 [INFO] SUCCESS type=CT number=YMMU6404537 api_status=DELIVERED
+2026-03-09 12:05:39 [INFO] REQUEST type=CT number=YMMU6636152 sealine=YMLU url=https://tracking.searates.com/container?api_key=***&number=YMMU6636152&route=false&ais=false&force_update=false&sealine=ymlu
+2026-03-09 12:05:41 [INFO] RESPONSE type=CT number=YMMU6636152 status=200 content_type=application/json size=2609
+2026-03-09 12:05:41 [INFO] SUCCESS type=CT number=YMMU6636152 api_status=IN_TRANSIT
+2026-03-09 12:05:42 [INFO] REQUEST type=CT number=DPWU2107514 sealine=DPWU url=https://tracking.searates.com/container?api_key=***&number=DPWU2107514&route=false&ais=false&force_update=false&sealine=dpwu
+2026-03-09 12:05:43 [INFO] RESPONSE type=CT number=DPWU2107514 status=200 content_type=application/json size=62
+2026-03-09 12:05:43 [INFO] API_ERROR type=CT number=DPWU2107514 message=SEALINE_NOT_SUPPORTED
+2026-03-09 12:05:43 [INFO] REQUEST type=CT number=HSOH2600978 sealine=- url=https://tracking.searates.com/container?api_key=***&number=HSOH2600978&route=false&ais=false&force_update=false
+2026-03-09 12:05:43 [INFO] RESPONSE type=CT number=HSOH2600978 status=200 content_type=application/json size=53
+2026-03-09 12:05:43 [INFO] API_ERROR type=CT number=HSOH2600978 message=WRONG_NUMBER
+2026-03-09 12:05:43 [INFO] REQUEST type=BL number=HSHSOH2600978 sealine=maeu url=https://tracking.searates.com/reference?api_key=***&number=HSHSOH2600978&route=false&ais=false&force_update=false&type=BL&sealine=maeu
+2026-03-09 12:05:43 [INFO] RESPONSE type=BL number=HSHSOH2600978 status=200 content_type=application/json size=267
+2026-03-09 12:05:43 [INFO] API_ERROR type=BL number=HSHSOH2600978 message=WRONG_NUMBER
+2026-03-09 12:05:45 [INFO] REQUEST type=CT number=BSIU2785081 sealine=MSCU url=https://tracking.searates.com/container?api_key=***&number=BSIU2785081&route=false&ais=false&force_update=false&sealine=mscu
+2026-03-09 12:05:46 [INFO] RESPONSE type=CT number=BSIU2785081 status=200 content_type=application/json size=435
+2026-03-09 12:05:46 [INFO] SUCCESS type=CT number=BSIU2785081 api_status=UNKNOWN
+2026-03-09 12:05:47 [INFO] REQUEST type=CT number=SGSN2602018 sealine=- url=https://tracking.searates.com/container?api_key=***&number=SGSN2602018&route=false&ais=false&force_update=false
+2026-03-09 12:05:47 [INFO] RESPONSE type=CT number=SGSN2602018 status=200 content_type=application/json size=53
+2026-03-09 12:05:47 [INFO] API_ERROR type=CT number=SGSN2602018 message=WRONG_NUMBER
+2026-03-09 12:05:47 [INFO] REQUEST type=CT number=BMOU6051521 sealine=MSCU url=https://tracking.searates.com/container?api_key=***&number=BMOU6051521&route=false&ais=false&force_update=false&sealine=mscu
+2026-03-09 12:05:49 [INFO] RESPONSE type=CT number=BMOU6051521 status=200 content_type=application/json size=435
+2026-03-09 12:05:49 [INFO] SUCCESS type=CT number=BMOU6051521 api_status=UNKNOWN
+2026-03-09 12:05:51 [INFO] REQUEST type=CT number=SKUW2601045 sealine=- url=https://tracking.searates.com/container?api_key=***&number=SKUW2601045&route=false&ais=false&force_update=false
+2026-03-09 12:05:51 [INFO] RESPONSE type=CT number=SKUW2601045 status=200 content_type=application/json size=53
+2026-03-09 12:05:51 [INFO] API_ERROR type=CT number=SKUW2601045 message=WRONG_NUMBER
+2026-03-09 12:05:52 [INFO] REQUEST type=CT number=MSNU5181540 sealine=MSCU url=https://tracking.searates.com/container?api_key=***&number=MSNU5181540&route=false&ais=false&force_update=false&sealine=mscu
+2026-03-09 12:05:55 [INFO] RESPONSE type=CT number=MSNU5181540 status=200 content_type=application/json size=3771
+2026-03-09 12:05:55 [INFO] SUCCESS type=CT number=MSNU5181540 api_status=IN_TRANSIT
+2026-03-09 15:18:41 [INFO] REQUEST type=CT number=JASC2600747 sealine=- url=https://tracking.searates.com/container?api_key=***&number=JASC2600747&route=false&ais=false&force_update=false
+2026-03-09 15:18:41 [INFO] RESPONSE type=CT number=JASC2600747 status=200 content_type=application/json size=53
+2026-03-09 15:18:41 [INFO] API_ERROR type=CT number=JASC2600747 message=WRONG_NUMBER
+2026-03-09 15:18:41 [INFO] REQUEST type=CT number=HMMU9053110 sealine=- url=https://tracking.searates.com/container?api_key=***&number=HMMU9053110&route=false&ais=false&force_update=false
+2026-03-09 15:18:41 [INFO] RESPONSE type=CT number=HMMU9053110 status=200 content_type=application/json size=2563
+2026-03-09 15:18:41 [INFO] SUCCESS type=CT number=HMMU9053110 api_status=IN_TRANSIT
+2026-03-09 15:18:43 [INFO] REQUEST type=CT number=SKLU1647190 sealine=SKLU url=https://tracking.searates.com/container?api_key=***&number=SKLU1647190&route=false&ais=false&force_update=false&sealine=sklu
+2026-03-09 15:18:43 [INFO] RESPONSE type=CT number=SKLU1647190 status=200 content_type=application/json size=3280
+2026-03-09 15:18:43 [INFO] SUCCESS type=CT number=SKLU1647190 api_status=IN_TRANSIT
+2026-03-09 15:18:45 [INFO] REQUEST type=CT number=TCNU7349704 sealine=ONEY url=https://tracking.searates.com/container?api_key=***&number=TCNU7349704&route=false&ais=false&force_update=false&sealine=oney
+2026-03-09 15:18:45 [INFO] RESPONSE type=CT number=TCNU7349704 status=200 content_type=application/json size=425
+2026-03-09 15:18:45 [INFO] SUCCESS type=CT number=TCNU7349704 api_status=UNKNOWN
+2026-03-09 15:18:46 [INFO] REQUEST type=CT number=HLHU8388692 sealine=HLCU url=https://tracking.searates.com/container?api_key=***&number=HLHU8388692&route=false&ais=false&force_update=false&sealine=hlcu
+2026-03-09 15:18:47 [INFO] RESPONSE type=CT number=HLHU8388692 status=200 content_type=application/json size=409
+2026-03-09 15:18:47 [INFO] SUCCESS type=CT number=HLHU8388692 api_status=UNKNOWN
+2026-03-09 15:18:51 [INFO] REQUEST type=CT number=FANU5042052 sealine=CMDU url=https://tracking.searates.com/container?api_key=***&number=FANU5042052&route=false&ais=false&force_update=false&sealine=cmdu
+2026-03-09 15:18:51 [INFO] RESPONSE type=CT number=FANU5042052 status=200 content_type=application/json size=405
+2026-03-09 15:18:51 [INFO] SUCCESS type=CT number=FANU5042052 api_status=UNKNOWN
+2026-03-09 15:18:56 [INFO] REQUEST type=CT number=YMMU6636152 sealine=YMLU url=https://tracking.searates.com/container?api_key=***&number=YMMU6636152&route=false&ais=false&force_update=false&sealine=ymlu
+2026-03-09 15:18:56 [INFO] RESPONSE type=CT number=YMMU6636152 status=200 content_type=application/json size=2608
+2026-03-09 15:18:56 [INFO] SUCCESS type=CT number=YMMU6636152 api_status=IN_TRANSIT
+2026-03-09 15:18:58 [INFO] REQUEST type=CT number=DPWU2107514 sealine=DPWU url=https://tracking.searates.com/container?api_key=***&number=DPWU2107514&route=false&ais=false&force_update=false&sealine=dpwu
+2026-03-09 15:18:58 [INFO] RESPONSE type=CT number=DPWU2107514 status=200 content_type=application/json size=62
+2026-03-09 15:18:58 [INFO] API_ERROR type=CT number=DPWU2107514 message=SEALINE_NOT_SUPPORTED
+2026-03-09 15:18:58 [INFO] REQUEST type=CT number=HSOH2600978 sealine=- url=https://tracking.searates.com/container?api_key=***&number=HSOH2600978&route=false&ais=false&force_update=false
+2026-03-09 15:18:58 [INFO] RESPONSE type=CT number=HSOH2600978 status=200 content_type=application/json size=53
+2026-03-09 15:18:58 [INFO] API_ERROR type=CT number=HSOH2600978 message=WRONG_NUMBER
+2026-03-09 15:18:58 [INFO] REQUEST type=BL number=HSHSOH2600978 sealine=maeu url=https://tracking.searates.com/reference?api_key=***&number=HSHSOH2600978&route=false&ais=false&force_update=false&type=BL&sealine=maeu
+2026-03-09 15:18:58 [INFO] RESPONSE type=BL number=HSHSOH2600978 status=200 content_type=application/json size=267
+2026-03-09 15:18:58 [INFO] API_ERROR type=BL number=HSHSOH2600978 message=WRONG_NUMBER
+2026-03-09 15:19:00 [INFO] REQUEST type=CT number=BSIU2785081 sealine=MSCU url=https://tracking.searates.com/container?api_key=***&number=BSIU2785081&route=false&ais=false&force_update=false&sealine=mscu
+2026-03-09 15:19:00 [INFO] RESPONSE type=CT number=BSIU2785081 status=200 content_type=application/json size=434
+2026-03-09 15:19:00 [INFO] SUCCESS type=CT number=BSIU2785081 api_status=UNKNOWN
+2026-03-09 15:19:02 [INFO] REQUEST type=CT number=SGSN2602018 sealine=- url=https://tracking.searates.com/container?api_key=***&number=SGSN2602018&route=false&ais=false&force_update=false
+2026-03-09 15:19:02 [INFO] RESPONSE type=CT number=SGSN2602018 status=200 content_type=application/json size=53
+2026-03-09 15:19:02 [INFO] API_ERROR type=CT number=SGSN2602018 message=WRONG_NUMBER
+2026-03-09 15:19:02 [INFO] REQUEST type=CT number=BMOU6051521 sealine=MSCU url=https://tracking.searates.com/container?api_key=***&number=BMOU6051521&route=false&ais=false&force_update=false&sealine=mscu
+2026-03-09 15:19:03 [INFO] RESPONSE type=CT number=BMOU6051521 status=200 content_type=application/json size=434
+2026-03-09 15:19:03 [INFO] SUCCESS type=CT number=BMOU6051521 api_status=UNKNOWN
+2026-03-09 15:19:04 [INFO] REQUEST type=CT number=SKUW2601045 sealine=- url=https://tracking.searates.com/container?api_key=***&number=SKUW2601045&route=false&ais=false&force_update=false
+2026-03-09 15:19:04 [INFO] RESPONSE type=CT number=SKUW2601045 status=200 content_type=application/json size=53
+2026-03-09 15:19:04 [INFO] API_ERROR type=CT number=SKUW2601045 message=WRONG_NUMBER
+2026-03-09 15:19:06 [INFO] REQUEST type=CT number=MSNU5181540 sealine=MSCU url=https://tracking.searates.com/container?api_key=***&number=MSNU5181540&route=false&ais=false&force_update=false&sealine=mscu
+2026-03-09 15:19:07 [INFO] RESPONSE type=CT number=MSNU5181540 status=200 content_type=application/json size=3770
+2026-03-09 15:19:07 [INFO] SUCCESS type=CT number=MSNU5181540 api_status=IN_TRANSIT
+2026-03-09 15:19:08 [INFO] REQUEST type=CT number=DHBL2600027 sealine=- url=https://tracking.searates.com/container?api_key=***&number=DHBL2600027&route=false&ais=false&force_update=false
+2026-03-09 15:19:09 [INFO] RESPONSE type=CT number=DHBL2600027 status=200 content_type=application/json size=53
+2026-03-09 15:19:09 [INFO] API_ERROR type=CT number=DHBL2600027 message=WRONG_NUMBER
+2026-03-09 15:19:09 [INFO] REQUEST type=CT number=CAAU5444183 sealine=CMDU url=https://tracking.searates.com/container?api_key=***&number=CAAU5444183&route=false&ais=false&force_update=false&sealine=cmdu
+2026-03-09 15:19:39 [WARNING] TIMEOUT type=CT number=CAAU5444183
+2026-03-09 15:19:39 [INFO] REQUEST type=BL number=HDHBL2600027 sealine=maeu url=https://tracking.searates.com/reference?api_key=***&number=HDHBL2600027&route=false&ais=false&force_update=false&type=BL&sealine=maeu
+2026-03-09 15:19:39 [INFO] RESPONSE type=BL number=HDHBL2600027 status=200 content_type=application/json size=266
+2026-03-09 15:19:39 [INFO] API_ERROR type=BL number=HDHBL2600027 message=WRONG_NUMBER
+2026-03-09 15:19:41 [INFO] REQUEST type=CT number=TGCU2433668 sealine=CMDU url=https://tracking.searates.com/container?api_key=***&number=TGCU2433668&route=false&ais=false&force_update=false&sealine=cmdu
+2026-03-09 15:19:44 [INFO] RESPONSE type=CT number=TGCU2433668 status=200 content_type=application/json size=406
+2026-03-09 15:19:44 [INFO] SUCCESS type=CT number=TGCU2433668 api_status=UNKNOWN
+2026-03-09 15:49:29 [INFO] REQUEST type=CT number=JASC2600747 sealine=- url=https://tracking.searates.com/container?api_key=***&number=JASC2600747&route=false&ais=false&force_update=false
+2026-03-09 15:49:29 [INFO] RESPONSE type=CT number=JASC2600747 status=200 content_type=application/json size=53
+2026-03-09 15:49:29 [INFO] API_ERROR type=CT number=JASC2600747 message=WRONG_NUMBER
+2026-03-09 15:49:29 [INFO] REQUEST type=CT number=HMMU9053110 sealine=- url=https://tracking.searates.com/container?api_key=***&number=HMMU9053110&route=false&ais=false&force_update=false
+2026-03-09 15:49:29 [INFO] RESPONSE type=CT number=HMMU9053110 status=200 content_type=application/json size=2563
+2026-03-09 15:49:29 [INFO] SUCCESS type=CT number=HMMU9053110 api_status=IN_TRANSIT
+2026-03-09 15:49:31 [INFO] REQUEST type=CT number=SKLU1647190 sealine=SKLU url=https://tracking.searates.com/container?api_key=***&number=SKLU1647190&route=false&ais=false&force_update=false&sealine=sklu
+2026-03-09 15:49:31 [INFO] RESPONSE type=CT number=SKLU1647190 status=200 content_type=application/json size=3280
+2026-03-09 15:49:31 [INFO] SUCCESS type=CT number=SKLU1647190 api_status=IN_TRANSIT
+2026-03-09 15:49:33 [INFO] REQUEST type=CT number=TCNU7349704 sealine=ONEY url=https://tracking.searates.com/container?api_key=***&number=TCNU7349704&route=false&ais=false&force_update=false&sealine=oney
+2026-03-09 15:49:33 [INFO] RESPONSE type=CT number=TCNU7349704 status=200 content_type=application/json size=425
+2026-03-09 15:49:33 [INFO] SUCCESS type=CT number=TCNU7349704 api_status=UNKNOWN
+2026-03-09 15:49:34 [INFO] REQUEST type=CT number=HLHU8388692 sealine=HLCU url=https://tracking.searates.com/container?api_key=***&number=HLHU8388692&route=false&ais=false&force_update=false&sealine=hlcu
+2026-03-09 15:49:35 [INFO] RESPONSE type=CT number=HLHU8388692 status=200 content_type=application/json size=409
+2026-03-09 15:49:35 [INFO] SUCCESS type=CT number=HLHU8388692 api_status=UNKNOWN
+2026-03-09 15:49:39 [INFO] REQUEST type=CT number=FANU5042052 sealine=CMDU url=https://tracking.searates.com/container?api_key=***&number=FANU5042052&route=false&ais=false&force_update=false&sealine=cmdu
+2026-03-09 15:49:40 [INFO] RESPONSE type=CT number=FANU5042052 status=200 content_type=application/json size=405
+2026-03-09 15:49:40 [INFO] SUCCESS type=CT number=FANU5042052 api_status=UNKNOWN
+2026-03-09 15:49:44 [INFO] REQUEST type=CT number=YMMU6636152 sealine=YMLU url=https://tracking.searates.com/container?api_key=***&number=YMMU6636152&route=false&ais=false&force_update=false&sealine=ymlu
+2026-03-09 15:49:44 [INFO] RESPONSE type=CT number=YMMU6636152 status=200 content_type=application/json size=2608
+2026-03-09 15:49:44 [INFO] SUCCESS type=CT number=YMMU6636152 api_status=IN_TRANSIT
+2026-03-09 15:49:46 [INFO] REQUEST type=CT number=DPWU2107514 sealine=DPWU url=https://tracking.searates.com/container?api_key=***&number=DPWU2107514&route=false&ais=false&force_update=false&sealine=dpwu
+2026-03-09 15:49:46 [INFO] RESPONSE type=CT number=DPWU2107514 status=200 content_type=application/json size=62
+2026-03-09 15:49:46 [INFO] API_ERROR type=CT number=DPWU2107514 message=SEALINE_NOT_SUPPORTED
+2026-03-09 15:49:46 [INFO] REQUEST type=CT number=HSOH2600978 sealine=- url=https://tracking.searates.com/container?api_key=***&number=HSOH2600978&route=false&ais=false&force_update=false
+2026-03-09 15:49:46 [INFO] RESPONSE type=CT number=HSOH2600978 status=200 content_type=application/json size=53
+2026-03-09 15:49:46 [INFO] API_ERROR type=CT number=HSOH2600978 message=WRONG_NUMBER
+2026-03-09 15:49:46 [INFO] REQUEST type=BL number=HSHSOH2600978 sealine=maeu url=https://tracking.searates.com/reference?api_key=***&number=HSHSOH2600978&route=false&ais=false&force_update=false&type=BL&sealine=maeu
+2026-03-09 15:49:47 [INFO] RESPONSE type=BL number=HSHSOH2600978 status=200 content_type=application/json size=267
+2026-03-09 15:49:47 [INFO] API_ERROR type=BL number=HSHSOH2600978 message=WRONG_NUMBER
+2026-03-09 15:49:48 [INFO] REQUEST type=CT number=BSIU2785081 sealine=MSCU url=https://tracking.searates.com/container?api_key=***&number=BSIU2785081&route=false&ais=false&force_update=false&sealine=mscu
+2026-03-09 15:49:49 [INFO] RESPONSE type=CT number=BSIU2785081 status=200 content_type=application/json size=434
+2026-03-09 15:49:49 [INFO] SUCCESS type=CT number=BSIU2785081 api_status=UNKNOWN
+2026-03-09 15:49:50 [INFO] REQUEST type=CT number=SGSN2602018 sealine=- url=https://tracking.searates.com/container?api_key=***&number=SGSN2602018&route=false&ais=false&force_update=false
+2026-03-09 15:49:50 [INFO] RESPONSE type=CT number=SGSN2602018 status=200 content_type=application/json size=53
+2026-03-09 15:49:50 [INFO] API_ERROR type=CT number=SGSN2602018 message=WRONG_NUMBER
+2026-03-09 15:49:50 [INFO] REQUEST type=CT number=BMOU6051521 sealine=MSCU url=https://tracking.searates.com/container?api_key=***&number=BMOU6051521&route=false&ais=false&force_update=false&sealine=mscu
+2026-03-09 15:49:51 [INFO] RESPONSE type=CT number=BMOU6051521 status=200 content_type=application/json size=434
+2026-03-09 15:49:51 [INFO] SUCCESS type=CT number=BMOU6051521 api_status=UNKNOWN
+2026-03-09 15:49:52 [INFO] REQUEST type=CT number=SKUW2601045 sealine=- url=https://tracking.searates.com/container?api_key=***&number=SKUW2601045&route=false&ais=false&force_update=false
+2026-03-09 15:49:52 [INFO] RESPONSE type=CT number=SKUW2601045 status=200 content_type=application/json size=53
+2026-03-09 15:49:52 [INFO] API_ERROR type=CT number=SKUW2601045 message=WRONG_NUMBER
+2026-03-09 15:49:54 [INFO] REQUEST type=CT number=MSNU5181540 sealine=MSCU url=https://tracking.searates.com/container?api_key=***&number=MSNU5181540&route=false&ais=false&force_update=false&sealine=mscu
+2026-03-09 15:49:54 [INFO] RESPONSE type=CT number=MSNU5181540 status=200 content_type=application/json size=3770
+2026-03-09 15:49:54 [INFO] SUCCESS type=CT number=MSNU5181540 api_status=IN_TRANSIT
+2026-03-09 15:49:56 [INFO] REQUEST type=CT number=DHBL2600027 sealine=- url=https://tracking.searates.com/container?api_key=***&number=DHBL2600027&route=false&ais=false&force_update=false
+2026-03-09 15:49:56 [INFO] RESPONSE type=CT number=DHBL2600027 status=200 content_type=application/json size=53
+2026-03-09 15:49:56 [INFO] API_ERROR type=CT number=DHBL2600027 message=WRONG_NUMBER
+2026-03-09 15:49:56 [INFO] REQUEST type=CT number=CAAU5444183 sealine=CMDU url=https://tracking.searates.com/container?api_key=***&number=CAAU5444183&route=false&ais=false&force_update=false&sealine=cmdu
+2026-03-09 15:49:57 [INFO] RESPONSE type=CT number=CAAU5444183 status=200 content_type=application/json size=405
+2026-03-09 15:49:57 [INFO] SUCCESS type=CT number=CAAU5444183 api_status=UNKNOWN
+2026-03-09 18:26:27 [INFO] REQUEST type=CT number=JASC2600747 sealine=- url=https://tracking.searates.com/container?api_key=***&number=JASC2600747&route=false&ais=false&force_update=false
+2026-03-09 18:26:28 [INFO] RESPONSE type=CT number=JASC2600747 status=200 content_type=application/json size=53
+2026-03-09 18:26:28 [INFO] API_ERROR type=CT number=JASC2600747 message=WRONG_NUMBER
+2026-03-09 18:26:28 [INFO] REQUEST type=CT number=HMMU9053110 sealine=- url=https://tracking.searates.com/container?api_key=***&number=HMMU9053110&route=false&ais=false&force_update=false
+2026-03-09 18:26:33 [INFO] RESPONSE type=CT number=HMMU9053110 status=200 content_type=application/json size=2564
+2026-03-09 18:26:33 [INFO] SUCCESS type=CT number=HMMU9053110 api_status=IN_TRANSIT
+2026-03-09 18:26:34 [INFO] REQUEST type=CT number=SKLU1647190 sealine=SKLU url=https://tracking.searates.com/container?api_key=***&number=SKLU1647190&route=false&ais=false&force_update=false&sealine=sklu
+2026-03-09 18:26:40 [INFO] RESPONSE type=CT number=SKLU1647190 status=200 content_type=application/json size=3279
+2026-03-09 18:26:40 [INFO] SUCCESS type=CT number=SKLU1647190 api_status=IN_TRANSIT
+2026-03-09 18:26:41 [INFO] REQUEST type=CT number=TCNU7349704 sealine=ONEY url=https://tracking.searates.com/container?api_key=***&number=TCNU7349704&route=false&ais=false&force_update=false&sealine=oney
+2026-03-09 18:26:42 [INFO] RESPONSE type=CT number=TCNU7349704 status=200 content_type=application/json size=425
+2026-03-09 18:26:42 [INFO] SUCCESS type=CT number=TCNU7349704 api_status=UNKNOWN
+2026-03-09 18:26:43 [INFO] REQUEST type=CT number=HLHU8388692 sealine=HLCU url=https://tracking.searates.com/container?api_key=***&number=HLHU8388692&route=false&ais=false&force_update=false&sealine=hlcu
+2026-03-09 18:26:44 [INFO] RESPONSE type=CT number=HLHU8388692 status=200 content_type=application/json size=409
+2026-03-09 18:26:44 [INFO] SUCCESS type=CT number=HLHU8388692 api_status=UNKNOWN
+2026-03-09 18:26:48 [INFO] REQUEST type=CT number=FANU5042052 sealine=CMDU url=https://tracking.searates.com/container?api_key=***&number=FANU5042052&route=false&ais=false&force_update=false&sealine=cmdu
+2026-03-09 18:26:49 [INFO] RESPONSE type=CT number=FANU5042052 status=200 content_type=application/json size=405
+2026-03-09 18:26:49 [INFO] SUCCESS type=CT number=FANU5042052 api_status=UNKNOWN
+2026-03-09 18:26:53 [INFO] REQUEST type=CT number=YMMU6636152 sealine=YMLU url=https://tracking.searates.com/container?api_key=***&number=YMMU6636152&route=false&ais=false&force_update=false&sealine=ymlu
+2026-03-09 18:26:55 [INFO] RESPONSE type=CT number=YMMU6636152 status=200 content_type=application/json size=2609
+2026-03-09 18:26:55 [INFO] SUCCESS type=CT number=YMMU6636152 api_status=IN_TRANSIT
+2026-03-09 18:26:56 [INFO] REQUEST type=CT number=DPWU2107514 sealine=DPWU url=https://tracking.searates.com/container?api_key=***&number=DPWU2107514&route=false&ais=false&force_update=false&sealine=dpwu
+2026-03-09 18:26:57 [INFO] RESPONSE type=CT number=DPWU2107514 status=200 content_type=application/json size=62
+2026-03-09 18:26:57 [INFO] API_ERROR type=CT number=DPWU2107514 message=SEALINE_NOT_SUPPORTED
+2026-03-09 18:26:57 [INFO] REQUEST type=CT number=HSOH2600978 sealine=- url=https://tracking.searates.com/container?api_key=***&number=HSOH2600978&route=false&ais=false&force_update=false
+2026-03-09 18:26:57 [INFO] RESPONSE type=CT number=HSOH2600978 status=200 content_type=application/json size=53
+2026-03-09 18:26:57 [INFO] API_ERROR type=CT number=HSOH2600978 message=WRONG_NUMBER
+2026-03-09 18:26:57 [INFO] REQUEST type=BL number=HSHSOH2600978 sealine=maeu url=https://tracking.searates.com/reference?api_key=***&number=HSHSOH2600978&route=false&ais=false&force_update=false&type=BL&sealine=maeu
+2026-03-09 18:26:57 [INFO] RESPONSE type=BL number=HSHSOH2600978 status=200 content_type=application/json size=267
+2026-03-09 18:26:57 [INFO] API_ERROR type=BL number=HSHSOH2600978 message=WRONG_NUMBER
+2026-03-09 18:26:59 [INFO] REQUEST type=CT number=BSIU2785081 sealine=MSCU url=https://tracking.searates.com/container?api_key=***&number=BSIU2785081&route=false&ais=false&force_update=false&sealine=mscu
+2026-03-09 18:27:00 [INFO] RESPONSE type=CT number=BSIU2785081 status=200 content_type=application/json size=434
+2026-03-09 18:27:00 [INFO] SUCCESS type=CT number=BSIU2785081 api_status=UNKNOWN
+2026-03-09 18:27:01 [INFO] REQUEST type=CT number=SGSN2602018 sealine=- url=https://tracking.searates.com/container?api_key=***&number=SGSN2602018&route=false&ais=false&force_update=false
+2026-03-09 18:27:01 [INFO] RESPONSE type=CT number=SGSN2602018 status=200 content_type=application/json size=53
+2026-03-09 18:27:01 [INFO] API_ERROR type=CT number=SGSN2602018 message=WRONG_NUMBER
+2026-03-09 18:27:02 [INFO] REQUEST type=CT number=BMOU6051521 sealine=MSCU url=https://tracking.searates.com/container?api_key=***&number=BMOU6051521&route=false&ais=false&force_update=false&sealine=mscu
+2026-03-09 18:27:02 [INFO] RESPONSE type=CT number=BMOU6051521 status=200 content_type=application/json size=434
+2026-03-09 18:27:02 [INFO] SUCCESS type=CT number=BMOU6051521 api_status=UNKNOWN
+2026-03-09 18:27:04 [INFO] REQUEST type=CT number=SKUW2601045 sealine=- url=https://tracking.searates.com/container?api_key=***&number=SKUW2601045&route=false&ais=false&force_update=false
+2026-03-09 18:27:04 [INFO] RESPONSE type=CT number=SKUW2601045 status=200 content_type=application/json size=53
+2026-03-09 18:27:04 [INFO] API_ERROR type=CT number=SKUW2601045 message=WRONG_NUMBER
+2026-03-09 18:27:05 [INFO] REQUEST type=CT number=MSNU5181540 sealine=MSCU url=https://tracking.searates.com/container?api_key=***&number=MSNU5181540&route=false&ais=false&force_update=false&sealine=mscu
+2026-03-09 18:27:08 [INFO] RESPONSE type=CT number=MSNU5181540 status=200 content_type=application/json size=3553
+2026-03-09 18:27:08 [INFO] SUCCESS type=CT number=MSNU5181540 api_status=IN_TRANSIT
+2026-03-09 18:27:10 [INFO] REQUEST type=CT number=DHBL2600027 sealine=- url=https://tracking.searates.com/container?api_key=***&number=DHBL2600027&route=false&ais=false&force_update=false
+2026-03-09 18:27:10 [INFO] RESPONSE type=CT number=DHBL2600027 status=200 content_type=application/json size=53
+2026-03-09 18:27:10 [INFO] API_ERROR type=CT number=DHBL2600027 message=WRONG_NUMBER
+2026-03-09 18:27:10 [INFO] REQUEST type=CT number=CAAU5444183 sealine=CMDU url=https://tracking.searates.com/container?api_key=***&number=CAAU5444183&route=false&ais=false&force_update=false&sealine=cmdu
+2026-03-09 18:27:11 [INFO] RESPONSE type=CT number=CAAU5444183 status=200 content_type=application/json size=405
+2026-03-09 18:27:11 [INFO] SUCCESS type=CT number=CAAU5444183 api_status=UNKNOWN
+2026-03-09 19:02:07 [INFO] REQUEST type=CT number=JASC2600747 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=JASC2600747&sealine=auto&api_key=***
+2026-03-09 19:02:08 [INFO] RESPONSE type=CT number=JASC2600747 status=200 content_type=application/json size=53
+2026-03-09 19:02:08 [INFO] API_ERROR type=CT number=JASC2600747 message=WRONG_NUMBER
+2026-03-09 19:02:08 [INFO] REQUEST type=CT number=HMMU9053110 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=HMMU9053110&sealine=auto&api_key=***
+2026-03-09 19:02:08 [INFO] RESPONSE type=CT number=HMMU9053110 status=200 content_type=application/json size=2566
+2026-03-09 19:02:08 [INFO] SUCCESS type=CT number=HMMU9053110 api_status=IN_TRANSIT
+2026-03-09 19:02:10 [INFO] REQUEST type=CT number=ZJEA2600942 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=ZJEA2600942&sealine=auto&api_key=***
+2026-03-09 19:02:10 [INFO] RESPONSE type=CT number=ZJEA2600942 status=200 content_type=application/json size=53
+2026-03-09 19:02:10 [INFO] API_ERROR type=CT number=ZJEA2600942 message=WRONG_NUMBER
+2026-03-09 19:02:10 [INFO] REQUEST type=CT number=SKLU1647190 sealine=sklu url=https://tracking.searates.com/tracking?type=CT&number=SKLU1647190&sealine=sklu&api_key=***
+2026-03-09 19:02:11 [INFO] RESPONSE type=CT number=SKLU1647190 status=200 content_type=application/json size=3283
+2026-03-09 19:02:11 [INFO] SUCCESS type=CT number=SKLU1647190 api_status=IN_TRANSIT
+2026-03-09 19:02:12 [INFO] REQUEST type=CT number=TCNU7349704 sealine=oney url=https://tracking.searates.com/tracking?type=CT&number=TCNU7349704&sealine=oney&api_key=***
+2026-03-09 19:02:13 [INFO] RESPONSE type=CT number=TCNU7349704 status=200 content_type=application/json size=425
+2026-03-09 19:02:13 [INFO] SUCCESS type=CT number=TCNU7349704 api_status=UNKNOWN
+2026-03-09 19:02:14 [INFO] REQUEST type=CT number=HLHU8388692 sealine=hlcu url=https://tracking.searates.com/tracking?type=CT&number=HLHU8388692&sealine=hlcu&api_key=***
+2026-03-09 19:02:15 [INFO] RESPONSE type=CT number=HLHU8388692 status=200 content_type=application/json size=409
+2026-03-09 19:02:15 [INFO] SUCCESS type=CT number=HLHU8388692 api_status=UNKNOWN
+2026-03-09 19:02:19 [INFO] REQUEST type=CT number=FANU5042052 sealine=cmdu url=https://tracking.searates.com/tracking?type=CT&number=FANU5042052&sealine=cmdu&api_key=***
+2026-03-09 19:02:20 [INFO] RESPONSE type=CT number=FANU5042052 status=200 content_type=application/json size=405
+2026-03-09 19:02:20 [INFO] SUCCESS type=CT number=FANU5042052 api_status=UNKNOWN
+2026-03-09 19:02:24 [INFO] REQUEST type=CT number=YMMU6636152 sealine=ymlu url=https://tracking.searates.com/tracking?type=CT&number=YMMU6636152&sealine=ymlu&api_key=***
+2026-03-09 19:02:25 [INFO] RESPONSE type=CT number=YMMU6636152 status=200 content_type=application/json size=2611
+2026-03-09 19:02:25 [INFO] SUCCESS type=CT number=YMMU6636152 api_status=IN_TRANSIT
+2026-03-09 19:02:26 [INFO] REQUEST type=CT number=DPWU2107514 sealine=dpwu url=https://tracking.searates.com/tracking?type=CT&number=DPWU2107514&sealine=dpwu&api_key=***
+2026-03-09 19:02:27 [INFO] RESPONSE type=CT number=DPWU2107514 status=200 content_type=application/json size=62
+2026-03-09 19:02:27 [INFO] API_ERROR type=CT number=DPWU2107514 message=SEALINE_NOT_SUPPORTED
+2026-03-09 19:02:27 [INFO] REQUEST type=CT number=HSOH2600978 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=HSOH2600978&sealine=auto&api_key=***
+2026-03-09 19:02:27 [INFO] RESPONSE type=CT number=HSOH2600978 status=200 content_type=application/json size=53
+2026-03-09 19:02:27 [INFO] API_ERROR type=CT number=HSOH2600978 message=WRONG_NUMBER
+2026-03-09 19:02:27 [INFO] REQUEST type=BL number=HSHSOH2600978 sealine=auto url=https://tracking.searates.com/tracking?type=BL&number=HSHSOH2600978&sealine=auto&api_key=***
+2026-03-09 19:02:28 [INFO] RESPONSE type=BL number=HSHSOH2600978 status=200 content_type=application/json size=65
+2026-03-09 19:02:28 [INFO] API_ERROR type=BL number=HSHSOH2600978 message=AUTO_CANT_DETECT_SEALINE
+2026-03-09 19:02:30 [INFO] REQUEST type=CT number=BSIU2785081 sealine=mscu url=https://tracking.searates.com/tracking?type=CT&number=BSIU2785081&sealine=mscu&api_key=***
+2026-03-09 19:02:30 [INFO] RESPONSE type=CT number=BSIU2785081 status=200 content_type=application/json size=434
+2026-03-09 19:02:30 [INFO] SUCCESS type=CT number=BSIU2785081 api_status=UNKNOWN
+2026-03-09 19:02:32 [INFO] REQUEST type=CT number=SGSN2602018 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=SGSN2602018&sealine=auto&api_key=***
+2026-03-09 19:02:32 [INFO] RESPONSE type=CT number=SGSN2602018 status=200 content_type=application/json size=53
+2026-03-09 19:02:32 [INFO] API_ERROR type=CT number=SGSN2602018 message=WRONG_NUMBER
+2026-03-09 19:02:32 [INFO] REQUEST type=CT number=BMOU6051521 sealine=mscu url=https://tracking.searates.com/tracking?type=CT&number=BMOU6051521&sealine=mscu&api_key=***
+2026-03-09 19:02:32 [INFO] RESPONSE type=CT number=BMOU6051521 status=200 content_type=application/json size=434
+2026-03-09 19:02:32 [INFO] SUCCESS type=CT number=BMOU6051521 api_status=UNKNOWN
+2026-03-09 19:02:34 [INFO] REQUEST type=CT number=SKUW2601045 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=SKUW2601045&sealine=auto&api_key=***
+2026-03-09 19:02:34 [INFO] RESPONSE type=CT number=SKUW2601045 status=200 content_type=application/json size=53
+2026-03-09 19:02:34 [INFO] API_ERROR type=CT number=SKUW2601045 message=WRONG_NUMBER
+2026-03-09 19:02:36 [INFO] REQUEST type=CT number=MSNU5181540 sealine=mscu url=https://tracking.searates.com/tracking?type=CT&number=MSNU5181540&sealine=mscu&api_key=***
+2026-03-09 19:02:38 [INFO] RESPONSE type=CT number=MSNU5181540 status=200 content_type=application/json size=3554
+2026-03-09 19:02:38 [INFO] SUCCESS type=CT number=MSNU5181540 api_status=IN_TRANSIT
+2026-03-09 19:02:39 [INFO] REQUEST type=CT number=DHBL2600027 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=DHBL2600027&sealine=auto&api_key=***
+2026-03-09 19:02:39 [INFO] RESPONSE type=CT number=DHBL2600027 status=200 content_type=application/json size=53
+2026-03-09 19:02:39 [INFO] API_ERROR type=CT number=DHBL2600027 message=WRONG_NUMBER
+2026-03-09 19:02:39 [INFO] REQUEST type=CT number=CAAU5444183 sealine=cmdu url=https://tracking.searates.com/tracking?type=CT&number=CAAU5444183&sealine=cmdu&api_key=***
+2026-03-09 19:02:40 [INFO] RESPONSE type=CT number=CAAU5444183 status=200 content_type=application/json size=404
+2026-03-09 19:02:40 [INFO] SUCCESS type=CT number=CAAU5444183 api_status=UNKNOWN
+2026-03-09 22:19:13 [INFO] REQUEST type=CT number=JASC2600747 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=JASC2600747&sealine=auto&api_key=***
+2026-03-09 22:19:14 [INFO] RESPONSE type=CT number=JASC2600747 status=200 content_type=application/json size=53
+2026-03-09 22:19:14 [INFO] API_ERROR type=CT number=JASC2600747 message=WRONG_NUMBER
+2026-03-09 22:19:14 [INFO] REQUEST type=CT number=HMMU9053110 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=HMMU9053110&sealine=auto&api_key=***
+2026-03-09 22:19:14 [INFO] RESPONSE type=CT number=HMMU9053110 status=200 content_type=application/json size=2565
+2026-03-09 22:19:14 [INFO] SUCCESS type=CT number=HMMU9053110 api_status=IN_TRANSIT
+2026-03-09 22:19:16 [INFO] REQUEST type=CT number=SKLU1647190 sealine=sklu url=https://tracking.searates.com/tracking?type=CT&number=SKLU1647190&sealine=sklu&api_key=***
+2026-03-09 22:19:16 [INFO] RESPONSE type=CT number=SKLU1647190 status=200 content_type=application/json size=3282
+2026-03-09 22:19:16 [INFO] SUCCESS type=CT number=SKLU1647190 api_status=IN_TRANSIT
+2026-03-09 22:19:18 [INFO] REQUEST type=CT number=TCNU7349704 sealine=oney url=https://tracking.searates.com/tracking?type=CT&number=TCNU7349704&sealine=oney&api_key=***
+2026-03-09 22:19:18 [INFO] RESPONSE type=CT number=TCNU7349704 status=200 content_type=application/json size=424
+2026-03-09 22:19:18 [INFO] SUCCESS type=CT number=TCNU7349704 api_status=UNKNOWN
+2026-03-09 22:19:20 [INFO] REQUEST type=CT number=HLHU8388692 sealine=hlcu url=https://tracking.searates.com/tracking?type=CT&number=HLHU8388692&sealine=hlcu&api_key=***
+2026-03-09 22:19:21 [INFO] RESPONSE type=CT number=HLHU8388692 status=200 content_type=application/json size=408
+2026-03-09 22:19:21 [INFO] SUCCESS type=CT number=HLHU8388692 api_status=UNKNOWN
+2026-03-09 22:19:25 [INFO] REQUEST type=CT number=FANU5042052 sealine=cmdu url=https://tracking.searates.com/tracking?type=CT&number=FANU5042052&sealine=cmdu&api_key=***
+2026-03-09 22:19:26 [INFO] RESPONSE type=CT number=FANU5042052 status=200 content_type=application/json size=404
+2026-03-09 22:19:26 [INFO] SUCCESS type=CT number=FANU5042052 api_status=UNKNOWN
+2026-03-09 22:19:30 [INFO] REQUEST type=CT number=YMMU6636152 sealine=ymlu url=https://tracking.searates.com/tracking?type=CT&number=YMMU6636152&sealine=ymlu&api_key=***
+2026-03-09 22:19:31 [INFO] RESPONSE type=CT number=YMMU6636152 status=200 content_type=application/json size=2610
+2026-03-09 22:19:31 [INFO] SUCCESS type=CT number=YMMU6636152 api_status=IN_TRANSIT
+2026-03-09 22:19:33 [INFO] REQUEST type=CT number=DPWU2107514 sealine=dpwu url=https://tracking.searates.com/tracking?type=CT&number=DPWU2107514&sealine=dpwu&api_key=***
+2026-03-09 22:19:33 [INFO] RESPONSE type=CT number=DPWU2107514 status=200 content_type=application/json size=62
+2026-03-09 22:19:33 [INFO] API_ERROR type=CT number=DPWU2107514 message=SEALINE_NOT_SUPPORTED
+2026-03-09 22:19:33 [INFO] REQUEST type=CT number=HSOH2600978 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=HSOH2600978&sealine=auto&api_key=***
+2026-03-09 22:19:34 [INFO] RESPONSE type=CT number=HSOH2600978 status=200 content_type=application/json size=53
+2026-03-09 22:19:34 [INFO] API_ERROR type=CT number=HSOH2600978 message=WRONG_NUMBER
+2026-03-09 22:19:34 [INFO] REQUEST type=BL number=HSHSOH2600978 sealine=auto url=https://tracking.searates.com/tracking?type=BL&number=HSHSOH2600978&sealine=auto&api_key=***
+2026-03-09 22:19:35 [INFO] RESPONSE type=BL number=HSHSOH2600978 status=200 content_type=application/json size=65
+2026-03-09 22:19:35 [INFO] API_ERROR type=BL number=HSHSOH2600978 message=AUTO_CANT_DETECT_SEALINE
+2026-03-09 22:19:36 [INFO] REQUEST type=CT number=BSIU2785081 sealine=mscu url=https://tracking.searates.com/tracking?type=CT&number=BSIU2785081&sealine=mscu&api_key=***
+2026-03-09 22:19:37 [INFO] RESPONSE type=CT number=BSIU2785081 status=200 content_type=application/json size=433
+2026-03-09 22:19:37 [INFO] SUCCESS type=CT number=BSIU2785081 api_status=UNKNOWN
+2026-03-09 22:19:38 [INFO] REQUEST type=CT number=SGSN2602018 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=SGSN2602018&sealine=auto&api_key=***
+2026-03-09 22:19:39 [INFO] RESPONSE type=CT number=SGSN2602018 status=200 content_type=application/json size=53
+2026-03-09 22:19:39 [INFO] API_ERROR type=CT number=SGSN2602018 message=WRONG_NUMBER
+2026-03-09 22:19:39 [INFO] REQUEST type=CT number=BMOU6051521 sealine=mscu url=https://tracking.searates.com/tracking?type=CT&number=BMOU6051521&sealine=mscu&api_key=***
+2026-03-09 22:19:39 [INFO] RESPONSE type=CT number=BMOU6051521 status=200 content_type=application/json size=434
+2026-03-09 22:19:39 [INFO] SUCCESS type=CT number=BMOU6051521 api_status=UNKNOWN
+2026-03-09 22:19:41 [INFO] REQUEST type=CT number=SKUW2601045 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=SKUW2601045&sealine=auto&api_key=***
+2026-03-09 22:19:41 [INFO] RESPONSE type=CT number=SKUW2601045 status=200 content_type=application/json size=62
+2026-03-09 22:19:41 [INFO] API_ERROR type=CT number=SKUW2601045 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:19:43 [INFO] REQUEST type=CT number=MSNU5181540 sealine=mscu url=https://tracking.searates.com/tracking?type=CT&number=MSNU5181540&sealine=mscu&api_key=***
+2026-03-09 22:19:43 [INFO] RESPONSE type=CT number=MSNU5181540 status=200 content_type=application/json size=62
+2026-03-09 22:19:43 [INFO] API_ERROR type=CT number=MSNU5181540 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:19:43 [INFO] REQUEST type=BL number=WHS2601636 sealine=auto url=https://tracking.searates.com/tracking?type=BL&number=WHS2601636&sealine=auto&api_key=***
+2026-03-09 22:19:44 [INFO] RESPONSE type=BL number=WHS2601636 status=200 content_type=application/json size=65
+2026-03-09 22:19:44 [INFO] API_ERROR type=BL number=WHS2601636 message=AUTO_CANT_DETECT_SEALINE
+2026-03-09 22:19:46 [INFO] REQUEST type=CT number=DHBL2600027 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=DHBL2600027&sealine=auto&api_key=***
+2026-03-09 22:19:46 [INFO] RESPONSE type=CT number=DHBL2600027 status=200 content_type=application/json size=62
+2026-03-09 22:19:46 [INFO] API_ERROR type=CT number=DHBL2600027 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:19:46 [INFO] REQUEST type=CT number=CAAU5444183 sealine=cmdu url=https://tracking.searates.com/tracking?type=CT&number=CAAU5444183&sealine=cmdu&api_key=***
+2026-03-09 22:19:46 [INFO] RESPONSE type=CT number=CAAU5444183 status=200 content_type=application/json size=62
+2026-03-09 22:19:46 [INFO] API_ERROR type=CT number=CAAU5444183 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:19:46 [INFO] REQUEST type=BL number=HDHBL2600027 sealine=auto url=https://tracking.searates.com/tracking?type=BL&number=HDHBL2600027&sealine=auto&api_key=***
+2026-03-09 22:19:47 [INFO] RESPONSE type=BL number=HDHBL2600027 status=200 content_type=application/json size=65
+2026-03-09 22:19:47 [INFO] API_ERROR type=BL number=HDHBL2600027 message=AUTO_CANT_DETECT_SEALINE
+2026-03-09 22:19:49 [INFO] REQUEST type=CT number=TGCU2433668 sealine=cmdu url=https://tracking.searates.com/tracking?type=CT&number=TGCU2433668&sealine=cmdu&api_key=***
+2026-03-09 22:19:49 [INFO] RESPONSE type=CT number=TGCU2433668 status=200 content_type=application/json size=62
+2026-03-09 22:19:49 [INFO] API_ERROR type=CT number=TGCU2433668 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:19:51 [INFO] REQUEST type=CT number=TLLU7663090 sealine=maeu url=https://tracking.searates.com/tracking?type=CT&number=TLLU7663090&sealine=maeu&api_key=***
+2026-03-09 22:19:51 [INFO] RESPONSE type=CT number=TLLU7663090 status=200 content_type=application/json size=62
+2026-03-09 22:19:51 [INFO] API_ERROR type=CT number=TLLU7663090 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:19:51 [INFO] REQUEST type=CT number=DJEA2600582 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=DJEA2600582&sealine=auto&api_key=***
+2026-03-09 22:19:52 [INFO] RESPONSE type=CT number=DJEA2600582 status=200 content_type=application/json size=62
+2026-03-09 22:19:52 [INFO] API_ERROR type=CT number=DJEA2600582 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:19:52 [INFO] REQUEST type=BL number=HQDJEA2600582 sealine=auto url=https://tracking.searates.com/tracking?type=BL&number=HQDJEA2600582&sealine=auto&api_key=***
+2026-03-09 22:19:53 [INFO] RESPONSE type=BL number=HQDJEA2600582 status=200 content_type=application/json size=65
+2026-03-09 22:19:53 [INFO] API_ERROR type=BL number=HQDJEA2600582 message=AUTO_CANT_DETECT_SEALINE
+2026-03-09 22:19:54 [INFO] REQUEST type=CT number=DJEA2600815 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=DJEA2600815&sealine=auto&api_key=***
+2026-03-09 22:19:55 [INFO] RESPONSE type=CT number=DJEA2600815 status=200 content_type=application/json size=62
+2026-03-09 22:19:55 [INFO] API_ERROR type=CT number=DJEA2600815 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:19:55 [INFO] REQUEST type=CT number=BXAU4536912 sealine=hlcu url=https://tracking.searates.com/tracking?type=CT&number=BXAU4536912&sealine=hlcu&api_key=***
+2026-03-09 22:19:55 [INFO] RESPONSE type=CT number=BXAU4536912 status=200 content_type=application/json size=62
+2026-03-09 22:19:55 [INFO] API_ERROR type=CT number=BXAU4536912 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:19:55 [INFO] REQUEST type=BL number=HQDJEA2600815 sealine=auto url=https://tracking.searates.com/tracking?type=BL&number=HQDJEA2600815&sealine=auto&api_key=***
+2026-03-09 22:19:56 [INFO] RESPONSE type=BL number=HQDJEA2600815 status=200 content_type=application/json size=65
+2026-03-09 22:19:56 [INFO] API_ERROR type=BL number=HQDJEA2600815 message=AUTO_CANT_DETECT_SEALINE
+2026-03-09 22:19:58 [INFO] REQUEST type=CT number=YMLU8569337 sealine=ymlu url=https://tracking.searates.com/tracking?type=CT&number=YMLU8569337&sealine=ymlu&api_key=***
+2026-03-09 22:19:58 [INFO] RESPONSE type=CT number=YMLU8569337 status=200 content_type=application/json size=62
+2026-03-09 22:19:58 [INFO] API_ERROR type=CT number=YMLU8569337 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:19:58 [INFO] REQUEST type=CT number=HYSF2601236 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=HYSF2601236&sealine=auto&api_key=***
+2026-03-09 22:19:58 [INFO] RESPONSE type=CT number=HYSF2601236 status=200 content_type=application/json size=62
+2026-03-09 22:19:58 [INFO] API_ERROR type=CT number=HYSF2601236 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:20:00 [INFO] REQUEST type=CT number=HYSF2601247 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=HYSF2601247&sealine=auto&api_key=***
+2026-03-09 22:20:01 [INFO] RESPONSE type=CT number=HYSF2601247 status=200 content_type=application/json size=62
+2026-03-09 22:20:01 [INFO] API_ERROR type=CT number=HYSF2601247 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:20:01 [INFO] REQUEST type=CT number=TDRU0187634 sealine=cmdu url=https://tracking.searates.com/tracking?type=CT&number=TDRU0187634&sealine=cmdu&api_key=***
+2026-03-09 22:20:01 [INFO] RESPONSE type=CT number=TDRU0187634 status=200 content_type=application/json size=62
+2026-03-09 22:20:01 [INFO] API_ERROR type=CT number=TDRU0187634 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:20:03 [INFO] REQUEST type=CT number=HYSF2602128 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=HYSF2602128&sealine=auto&api_key=***
+2026-03-09 22:20:03 [INFO] RESPONSE type=CT number=HYSF2602128 status=200 content_type=application/json size=62
+2026-03-09 22:20:03 [INFO] API_ERROR type=CT number=HYSF2602128 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:20:03 [INFO] REQUEST type=CT number=NYKU4990404 sealine=oney url=https://tracking.searates.com/tracking?type=CT&number=NYKU4990404&sealine=oney&api_key=***
+2026-03-09 22:20:04 [INFO] RESPONSE type=CT number=NYKU4990404 status=200 content_type=application/json size=62
+2026-03-09 22:20:04 [INFO] API_ERROR type=CT number=NYKU4990404 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:20:05 [INFO] REQUEST type=CT number=TDTU4051155 sealine=cmdu url=https://tracking.searates.com/tracking?type=CT&number=TDTU4051155&sealine=cmdu&api_key=***
+2026-03-09 22:20:06 [INFO] RESPONSE type=CT number=TDTU4051155 status=200 content_type=application/json size=62
+2026-03-09 22:20:06 [INFO] API_ERROR type=CT number=TDTU4051155 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:20:06 [INFO] REQUEST type=CT number=JASC2600589 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=JASC2600589&sealine=auto&api_key=***
+2026-03-09 22:20:06 [INFO] RESPONSE type=CT number=JASC2600589 status=200 content_type=application/json size=62
+2026-03-09 22:20:06 [INFO] API_ERROR type=CT number=JASC2600589 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:20:06 [INFO] REQUEST type=CT number=JASC2600589 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=JASC2600589&sealine=auto&api_key=***
+2026-03-09 22:20:06 [INFO] RESPONSE type=CT number=JASC2600589 status=200 content_type=application/json size=62
+2026-03-09 22:20:06 [INFO] API_ERROR type=CT number=JASC2600589 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:20:08 [INFO] REQUEST type=CT number=BXAU4516665 sealine=hlcu url=https://tracking.searates.com/tracking?type=CT&number=BXAU4516665&sealine=hlcu&api_key=***
+2026-03-09 22:20:08 [INFO] RESPONSE type=CT number=BXAU4516665 status=200 content_type=application/json size=62
+2026-03-09 22:20:08 [INFO] API_ERROR type=CT number=BXAU4516665 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:20:08 [INFO] REQUEST type=CT number=JASC2600590 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=JASC2600590&sealine=auto&api_key=***
+2026-03-09 22:20:09 [INFO] RESPONSE type=CT number=JASC2600590 status=200 content_type=application/json size=62
+2026-03-09 22:20:09 [INFO] API_ERROR type=CT number=JASC2600590 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:20:09 [INFO] REQUEST type=CT number=JASC2600590 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=JASC2600590&sealine=auto&api_key=***
+2026-03-09 22:20:09 [INFO] RESPONSE type=CT number=JASC2600590 status=200 content_type=application/json size=62
+2026-03-09 22:20:09 [INFO] API_ERROR type=CT number=JASC2600590 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:20:11 [INFO] REQUEST type=CT number=JASC2600747 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=JASC2600747&sealine=auto&api_key=***
+2026-03-09 22:20:11 [INFO] RESPONSE type=CT number=JASC2600747 status=200 content_type=application/json size=62
+2026-03-09 22:20:11 [INFO] API_ERROR type=CT number=JASC2600747 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:20:11 [INFO] REQUEST type=CT number=HMMU9053110 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=HMMU9053110&sealine=auto&api_key=***
+2026-03-09 22:20:12 [INFO] RESPONSE type=CT number=HMMU9053110 status=200 content_type=application/json size=62
+2026-03-09 22:20:12 [INFO] API_ERROR type=CT number=HMMU9053110 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:20:12 [INFO] REQUEST type=CT number=JASC2600747 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=JASC2600747&sealine=auto&api_key=***
+2026-03-09 22:20:12 [INFO] RESPONSE type=CT number=JASC2600747 status=200 content_type=application/json size=62
+2026-03-09 22:20:12 [INFO] API_ERROR type=CT number=JASC2600747 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:20:14 [INFO] REQUEST type=CT number=ESDU4055322 sealine=eslg url=https://tracking.searates.com/tracking?type=CT&number=ESDU4055322&sealine=eslg&api_key=***
+2026-03-09 22:20:14 [INFO] RESPONSE type=CT number=ESDU4055322 status=200 content_type=application/json size=62
+2026-03-09 22:20:14 [INFO] API_ERROR type=CT number=ESDU4055322 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:20:16 [INFO] REQUEST type=CT number=AJEA2602010 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=AJEA2602010&sealine=auto&api_key=***
+2026-03-09 22:20:16 [INFO] RESPONSE type=CT number=AJEA2602010 status=200 content_type=application/json size=62
+2026-03-09 22:20:16 [INFO] API_ERROR type=CT number=AJEA2602010 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:20:16 [INFO] REQUEST type=CT number=DPWU9078758 sealine=dpwu url=https://tracking.searates.com/tracking?type=CT&number=DPWU9078758&sealine=dpwu&api_key=***
+2026-03-09 22:20:17 [INFO] RESPONSE type=CT number=DPWU9078758 status=200 content_type=application/json size=62
+2026-03-09 22:20:17 [INFO] API_ERROR type=CT number=DPWU9078758 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:20:18 [INFO] REQUEST type=CT number=ZKUW2601312 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=ZKUW2601312&sealine=auto&api_key=***
+2026-03-09 22:20:19 [INFO] RESPONSE type=CT number=ZKUW2601312 status=200 content_type=application/json size=62
+2026-03-09 22:20:19 [INFO] API_ERROR type=CT number=ZKUW2601312 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:20:20 [INFO] REQUEST type=CT number=HKUW2600444 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=HKUW2600444&sealine=auto&api_key=***
+2026-03-09 22:20:21 [INFO] RESPONSE type=CT number=HKUW2600444 status=200 content_type=application/json size=62
+2026-03-09 22:20:21 [INFO] API_ERROR type=CT number=HKUW2600444 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:20:21 [INFO] REQUEST type=CT number=FFAU6349203 sealine=cmdu url=https://tracking.searates.com/tracking?type=CT&number=FFAU6349203&sealine=cmdu&api_key=***
+2026-03-09 22:20:21 [INFO] RESPONSE type=CT number=FFAU6349203 status=200 content_type=application/json size=62
+2026-03-09 22:20:21 [INFO] API_ERROR type=CT number=FFAU6349203 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:20:23 [INFO] REQUEST type=CT number=SJEA2602003 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=SJEA2602003&sealine=auto&api_key=***
+2026-03-09 22:20:23 [INFO] RESPONSE type=CT number=SJEA2602003 status=200 content_type=application/json size=62
+2026-03-09 22:20:23 [INFO] API_ERROR type=CT number=SJEA2602003 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:20:23 [INFO] REQUEST type=BL number=SJEA26020038 sealine=auto url=https://tracking.searates.com/tracking?type=BL&number=SJEA26020038&sealine=auto&api_key=***
+2026-03-09 22:20:24 [INFO] RESPONSE type=BL number=SJEA26020038 status=200 content_type=application/json size=65
+2026-03-09 22:20:24 [INFO] API_ERROR type=BL number=SJEA26020038 message=AUTO_CANT_DETECT_SEALINE
+2026-03-09 22:20:25 [INFO] REQUEST type=CT number=WHSU2085765 sealine=whlc url=https://tracking.searates.com/tracking?type=CT&number=WHSU2085765&sealine=whlc&api_key=***
+2026-03-09 22:20:26 [INFO] RESPONSE type=CT number=WHSU2085765 status=200 content_type=application/json size=62
+2026-03-09 22:20:26 [INFO] API_ERROR type=CT number=WHSU2085765 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:20:28 [INFO] REQUEST type=CT number=HLHU8327589 sealine=hlcu url=https://tracking.searates.com/tracking?type=CT&number=HLHU8327589&sealine=hlcu&api_key=***
+2026-03-09 22:20:28 [INFO] RESPONSE type=CT number=HLHU8327589 status=200 content_type=application/json size=62
+2026-03-09 22:20:28 [INFO] API_ERROR type=CT number=HLHU8327589 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:20:30 [INFO] REQUEST type=CT number=TXGU7350755 sealine=twcs url=https://tracking.searates.com/tracking?type=CT&number=TXGU7350755&sealine=twcs&api_key=***
+2026-03-09 22:20:30 [INFO] RESPONSE type=CT number=TXGU7350755 status=200 content_type=application/json size=62
+2026-03-09 22:20:30 [INFO] API_ERROR type=CT number=TXGU7350755 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:20:30 [INFO] REQUEST type=CT number=HAMU3497261 sealine=hlcu url=https://tracking.searates.com/tracking?type=CT&number=HAMU3497261&sealine=hlcu&api_key=***
+2026-03-09 22:20:31 [INFO] RESPONSE type=CT number=HAMU3497261 status=200 content_type=application/json size=62
+2026-03-09 22:20:31 [INFO] API_ERROR type=CT number=HAMU3497261 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:20:31 [INFO] REQUEST type=BL number=WHS2601464 sealine=auto url=https://tracking.searates.com/tracking?type=BL&number=WHS2601464&sealine=auto&api_key=***
+2026-03-09 22:20:32 [INFO] RESPONSE type=BL number=WHS2601464 status=200 content_type=application/json size=65
+2026-03-09 22:20:32 [INFO] API_ERROR type=BL number=WHS2601464 message=AUTO_CANT_DETECT_SEALINE
+2026-03-09 22:20:33 [INFO] REQUEST type=BL number=8GLV001600049875 sealine=auto url=https://tracking.searates.com/tracking?type=BL&number=8GLV001600049875&sealine=auto&api_key=***
+2026-03-09 22:20:34 [INFO] RESPONSE type=BL number=8GLV001600049875 status=200 content_type=application/json size=65
+2026-03-09 22:20:34 [INFO] API_ERROR type=BL number=8GLV001600049875 message=AUTO_CANT_DETECT_SEALINE
+2026-03-09 22:20:36 [INFO] REQUEST type=CT number=GSZX2602111 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=GSZX2602111&sealine=auto&api_key=***
+2026-03-09 22:20:36 [INFO] RESPONSE type=CT number=GSZX2602111 status=200 content_type=application/json size=62
+2026-03-09 22:20:36 [INFO] API_ERROR type=CT number=GSZX2602111 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:20:36 [INFO] REQUEST type=CT number=TGCU2306365 sealine=cmdu url=https://tracking.searates.com/tracking?type=CT&number=TGCU2306365&sealine=cmdu&api_key=***
+2026-03-09 22:20:37 [INFO] RESPONSE type=CT number=TGCU2306365 status=200 content_type=application/json size=62
+2026-03-09 22:20:37 [INFO] API_ERROR type=CT number=TGCU2306365 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:20:38 [INFO] REQUEST type=CT number=FYCU1096903 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=FYCU1096903&sealine=auto&api_key=***
+2026-03-09 22:20:39 [INFO] RESPONSE type=CT number=FYCU1096903 status=200 content_type=application/json size=62
+2026-03-09 22:20:39 [INFO] API_ERROR type=CT number=FYCU1096903 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:20:40 [INFO] REQUEST type=CT number=MRKU9910793 sealine=maeu url=https://tracking.searates.com/tracking?type=CT&number=MRKU9910793&sealine=maeu&api_key=***
+2026-03-09 22:20:41 [INFO] RESPONSE type=CT number=MRKU9910793 status=200 content_type=application/json size=62
+2026-03-09 22:20:41 [INFO] API_ERROR type=CT number=MRKU9910793 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:20:41 [INFO] REQUEST type=BL number=265184436 sealine=auto url=https://tracking.searates.com/tracking?type=BL&number=265184436&sealine=auto&api_key=***
+2026-03-09 22:20:41 [INFO] RESPONSE type=BL number=265184436 status=200 content_type=application/json size=62
+2026-03-09 22:20:41 [INFO] API_ERROR type=BL number=265184436 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:20:43 [INFO] REQUEST type=CT number=SUDU7662604 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=SUDU7662604&sealine=auto&api_key=***
+2026-03-09 22:20:43 [INFO] RESPONSE type=CT number=SUDU7662604 status=200 content_type=application/json size=62
+2026-03-09 22:20:43 [INFO] API_ERROR type=CT number=SUDU7662604 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:20:43 [INFO] REQUEST type=BL number=265685902 sealine=auto url=https://tracking.searates.com/tracking?type=BL&number=265685902&sealine=auto&api_key=***
+2026-03-09 22:20:44 [INFO] RESPONSE type=BL number=265685902 status=200 content_type=application/json size=62
+2026-03-09 22:20:44 [INFO] API_ERROR type=BL number=265685902 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:20:46 [INFO] REQUEST type=CT number=CSNU5810658 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=CSNU5810658&sealine=auto&api_key=***
+2026-03-09 22:20:46 [INFO] RESPONSE type=CT number=CSNU5810658 status=200 content_type=application/json size=62
+2026-03-09 22:20:47 [INFO] API_ERROR type=CT number=CSNU5810658 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:20:47 [INFO] REQUEST type=CT number=UREL2910590 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=UREL2910590&sealine=auto&api_key=***
+2026-03-09 22:20:47 [INFO] RESPONSE type=CT number=UREL2910590 status=200 content_type=application/json size=62
+2026-03-09 22:20:47 [INFO] API_ERROR type=CT number=UREL2910590 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:20:48 [INFO] REQUEST type=CT number=CUJK1260110 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=CUJK1260110&sealine=auto&api_key=***
+2026-03-09 22:20:49 [INFO] RESPONSE type=CT number=CUJK1260110 status=200 content_type=application/json size=62
+2026-03-09 22:20:49 [INFO] API_ERROR type=CT number=CUJK1260110 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:20:50 [INFO] REQUEST type=CT number=CUJK1260123 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=CUJK1260123&sealine=auto&api_key=***
+2026-03-09 22:20:51 [INFO] RESPONSE type=CT number=CUJK1260123 status=200 content_type=application/json size=62
+2026-03-09 22:20:51 [INFO] API_ERROR type=CT number=CUJK1260123 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:20:51 [INFO] REQUEST type=CT number=CUIK1260123 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=CUIK1260123&sealine=auto&api_key=***
+2026-03-09 22:20:51 [INFO] RESPONSE type=CT number=CUIK1260123 status=200 content_type=application/json size=62
+2026-03-09 22:20:51 [INFO] API_ERROR type=CT number=CUIK1260123 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:20:53 [INFO] REQUEST type=CT number=RKUG6424484 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=RKUG6424484&sealine=auto&api_key=***
+2026-03-09 22:20:54 [INFO] RESPONSE type=CT number=RKUG6424484 status=200 content_type=application/json size=62
+2026-03-09 22:20:54 [INFO] API_ERROR type=CT number=RKUG6424484 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:20:54 [INFO] REQUEST type=BL number=266319365 sealine=auto url=https://tracking.searates.com/tracking?type=BL&number=266319365&sealine=auto&api_key=***
+2026-03-09 22:20:55 [INFO] RESPONSE type=BL number=266319365 status=200 content_type=application/json size=62
+2026-03-09 22:20:55 [INFO] API_ERROR type=BL number=266319365 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:20:56 [INFO] REQUEST type=CT number=TGBU7911241 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=TGBU7911241&sealine=auto&api_key=***
+2026-03-09 22:20:57 [INFO] RESPONSE type=CT number=TGBU7911241 status=200 content_type=application/json size=62
+2026-03-09 22:20:57 [INFO] API_ERROR type=CT number=TGBU7911241 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:20:58 [INFO] REQUEST type=CT number=UETU6739685 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=UETU6739685&sealine=auto&api_key=***
+2026-03-09 22:20:59 [INFO] RESPONSE type=CT number=UETU6739685 status=200 content_type=application/json size=62
+2026-03-09 22:20:59 [INFO] API_ERROR type=CT number=UETU6739685 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:21:00 [INFO] REQUEST type=CT number=JKTA3570160 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=JKTA3570160&sealine=auto&api_key=***
+2026-03-09 22:21:01 [INFO] RESPONSE type=CT number=JKTA3570160 status=200 content_type=application/json size=62
+2026-03-09 22:21:01 [INFO] API_ERROR type=CT number=JKTA3570160 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:21:01 [INFO] REQUEST type=CT number=TLLU2158202 sealine=maeu url=https://tracking.searates.com/tracking?type=CT&number=TLLU2158202&sealine=maeu&api_key=***
+2026-03-09 22:21:01 [INFO] RESPONSE type=CT number=TLLU2158202 status=200 content_type=application/json size=62
+2026-03-09 22:21:01 [INFO] API_ERROR type=CT number=TLLU2158202 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:21:02 [INFO] REQUEST type=CT number=JKTA2709130 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=JKTA2709130&sealine=auto&api_key=***
+2026-03-09 22:21:03 [INFO] RESPONSE type=CT number=JKTA2709130 status=200 content_type=application/json size=62
+2026-03-09 22:21:03 [INFO] API_ERROR type=CT number=JKTA2709130 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:21:04 [INFO] REQUEST type=CT number=BSTU9128582 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=BSTU9128582&sealine=auto&api_key=***
+2026-03-09 22:21:05 [INFO] RESPONSE type=CT number=BSTU9128582 status=200 content_type=application/json size=62
+2026-03-09 22:21:05 [INFO] API_ERROR type=CT number=BSTU9128582 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:21:06 [INFO] REQUEST type=CT number=RFSU2003747 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=RFSU2003747&sealine=auto&api_key=***
+2026-03-09 22:21:07 [INFO] RESPONSE type=CT number=RFSU2003747 status=200 content_type=application/json size=62
+2026-03-09 22:21:07 [INFO] API_ERROR type=CT number=RFSU2003747 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:21:07 [INFO] REQUEST type=CT number=ENOS0193508 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=ENOS0193508&sealine=auto&api_key=***
+2026-03-09 22:21:07 [INFO] RESPONSE type=CT number=ENOS0193508 status=200 content_type=application/json size=62
+2026-03-09 22:21:07 [INFO] API_ERROR type=CT number=ENOS0193508 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:21:07 [INFO] REQUEST type=BL number=DCLMUNJEA260004 sealine=auto url=https://tracking.searates.com/tracking?type=BL&number=DCLMUNJEA260004&sealine=auto&api_key=***
+2026-03-09 22:21:08 [INFO] RESPONSE type=BL number=DCLMUNJEA260004 status=200 content_type=application/json size=65
+2026-03-09 22:21:08 [INFO] API_ERROR type=BL number=DCLMUNJEA260004 message=AUTO_CANT_DETECT_SEALINE
+2026-03-09 22:21:10 [INFO] REQUEST type=CT number=TGBU7911241 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=TGBU7911241&sealine=auto&api_key=***
+2026-03-09 22:21:10 [INFO] RESPONSE type=CT number=TGBU7911241 status=200 content_type=application/json size=62
+2026-03-09 22:21:10 [INFO] API_ERROR type=CT number=TGBU7911241 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:21:12 [INFO] REQUEST type=CT number=NSYU0132437 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=NSYU0132437&sealine=auto&api_key=***
+2026-03-09 22:21:12 [INFO] RESPONSE type=CT number=NSYU0132437 status=200 content_type=application/json size=62
+2026-03-09 22:21:12 [INFO] API_ERROR type=CT number=NSYU0132437 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:21:12 [INFO] REQUEST type=CT number=INOS3460863 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=INOS3460863&sealine=auto&api_key=***
+2026-03-09 22:21:13 [INFO] RESPONSE type=CT number=INOS3460863 status=200 content_type=application/json size=62
+2026-03-09 22:21:13 [INFO] API_ERROR type=CT number=INOS3460863 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:21:14 [INFO] REQUEST type=BL number=MEDUWI139645 sealine=auto url=https://tracking.searates.com/tracking?type=BL&number=MEDUWI139645&sealine=auto&api_key=***
+2026-03-09 22:21:15 [INFO] RESPONSE type=BL number=MEDUWI139645 status=200 content_type=application/json size=62
+2026-03-09 22:21:15 [INFO] API_ERROR type=BL number=MEDUWI139645 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:21:16 [INFO] REQUEST type=CT number=EITU0141511 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=EITU0141511&sealine=auto&api_key=***
+2026-03-09 22:21:17 [INFO] RESPONSE type=CT number=EITU0141511 status=200 content_type=application/json size=62
+2026-03-09 22:21:17 [INFO] API_ERROR type=CT number=EITU0141511 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:21:17 [INFO] REQUEST type=CT number=EGHU3742916 sealine=eglv url=https://tracking.searates.com/tracking?type=CT&number=EGHU3742916&sealine=eglv&api_key=***
+2026-03-09 22:21:17 [INFO] RESPONSE type=CT number=EGHU3742916 status=200 content_type=application/json size=62
+2026-03-09 22:21:17 [INFO] API_ERROR type=CT number=EGHU3742916 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:21:17 [INFO] REQUEST type=CT number=DFSU1029851 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=DFSU1029851&sealine=auto&api_key=***
+2026-03-09 22:21:18 [INFO] RESPONSE type=CT number=DFSU1029851 status=200 content_type=application/json size=62
+2026-03-09 22:21:18 [INFO] API_ERROR type=CT number=DFSU1029851 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:21:18 [INFO] REQUEST type=CT number=EITU3095791 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=EITU3095791&sealine=auto&api_key=***
+2026-03-09 22:21:18 [INFO] RESPONSE type=CT number=EITU3095791 status=200 content_type=application/json size=62
+2026-03-09 22:21:18 [INFO] API_ERROR type=CT number=EITU3095791 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:21:18 [INFO] REQUEST type=CT number=EGHU3566000 sealine=eglv url=https://tracking.searates.com/tracking?type=CT&number=EGHU3566000&sealine=eglv&api_key=***
+2026-03-09 22:21:19 [INFO] RESPONSE type=CT number=EGHU3566000 status=200 content_type=application/json size=62
+2026-03-09 22:21:19 [INFO] API_ERROR type=CT number=EGHU3566000 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:21:19 [INFO] REQUEST type=BL number=NBM6010574 sealine=auto url=https://tracking.searates.com/tracking?type=BL&number=NBM6010574&sealine=auto&api_key=***
+2026-03-09 22:21:20 [INFO] RESPONSE type=BL number=NBM6010574 status=200 content_type=application/json size=65
+2026-03-09 22:21:20 [INFO] API_ERROR type=BL number=NBM6010574 message=AUTO_CANT_DETECT_SEALINE
+2026-03-09 22:21:21 [INFO] REQUEST type=CT number=TCLU3870023 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=TCLU3870023&sealine=auto&api_key=***
+2026-03-09 22:21:22 [INFO] RESPONSE type=CT number=TCLU3870023 status=200 content_type=application/json size=62
+2026-03-09 22:21:22 [INFO] API_ERROR type=CT number=TCLU3870023 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:21:22 [INFO] REQUEST type=CT number=USHA2602152 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=USHA2602152&sealine=auto&api_key=***
+2026-03-09 22:21:22 [INFO] RESPONSE type=CT number=USHA2602152 status=200 content_type=application/json size=62
+2026-03-09 22:21:22 [INFO] API_ERROR type=CT number=USHA2602152 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:21:24 [INFO] REQUEST type=CT number=HAMU1977750 sealine=hlcu url=https://tracking.searates.com/tracking?type=CT&number=HAMU1977750&sealine=hlcu&api_key=***
+2026-03-09 22:21:24 [INFO] RESPONSE type=CT number=HAMU1977750 status=200 content_type=application/json size=62
+2026-03-09 22:21:24 [INFO] API_ERROR type=CT number=HAMU1977750 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:21:24 [INFO] REQUEST type=CT number=FCIU7562130 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=FCIU7562130&sealine=auto&api_key=***
+2026-03-09 22:21:24 [INFO] RESPONSE type=CT number=FCIU7562130 status=200 content_type=application/json size=62
+2026-03-09 22:21:24 [INFO] API_ERROR type=CT number=FCIU7562130 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:21:26 [INFO] REQUEST type=CT number=CXDU2122457 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=CXDU2122457&sealine=auto&api_key=***
+2026-03-09 22:21:26 [INFO] RESPONSE type=CT number=CXDU2122457 status=200 content_type=application/json size=62
+2026-03-09 22:21:26 [INFO] API_ERROR type=CT number=CXDU2122457 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:21:28 [INFO] REQUEST type=CT number=CAIU9130563 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=CAIU9130563&sealine=auto&api_key=***
+2026-03-09 22:21:28 [INFO] RESPONSE type=CT number=CAIU9130563 status=200 content_type=application/json size=62
+2026-03-09 22:21:28 [INFO] API_ERROR type=CT number=CAIU9130563 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:21:30 [INFO] REQUEST type=CT number=CAIU3311420 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=CAIU3311420&sealine=auto&api_key=***
+2026-03-09 22:21:30 [INFO] RESPONSE type=CT number=CAIU3311420 status=200 content_type=application/json size=62
+2026-03-09 22:21:30 [INFO] API_ERROR type=CT number=CAIU3311420 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:21:32 [INFO] REQUEST type=CT number=CAIU2685359 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=CAIU2685359&sealine=auto&api_key=***
+2026-03-09 22:21:32 [INFO] RESPONSE type=CT number=CAIU2685359 status=200 content_type=application/json size=62
+2026-03-09 22:21:32 [INFO] API_ERROR type=CT number=CAIU2685359 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:21:32 [INFO] REQUEST type=BL number=wcs0204537 sealine=auto url=https://tracking.searates.com/tracking?type=BL&number=wcs0204537&sealine=auto&api_key=***
+2026-03-09 22:21:33 [INFO] RESPONSE type=BL number=wcs0204537 status=200 content_type=application/json size=65
+2026-03-09 22:21:33 [INFO] API_ERROR type=BL number=wcs0204537 message=AUTO_CANT_DETECT_SEALINE
+2026-03-09 22:21:35 [INFO] REQUEST type=CT number=TGBU2284067 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=TGBU2284067&sealine=auto&api_key=***
+2026-03-09 22:21:35 [INFO] RESPONSE type=CT number=TGBU2284067 status=200 content_type=application/json size=62
+2026-03-09 22:21:35 [INFO] API_ERROR type=CT number=TGBU2284067 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:21:35 [INFO] REQUEST type=CT number=COSU6444901 sealine=cosu url=https://tracking.searates.com/tracking?type=CT&number=COSU6444901&sealine=cosu&api_key=***
+2026-03-09 22:21:36 [INFO] RESPONSE type=CT number=COSU6444901 status=200 content_type=application/json size=62
+2026-03-09 22:21:36 [INFO] API_ERROR type=CT number=COSU6444901 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:21:37 [INFO] REQUEST type=CT number=EGLV0016000 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=EGLV0016000&sealine=auto&api_key=***
+2026-03-09 22:21:38 [INFO] RESPONSE type=CT number=EGLV0016000 status=200 content_type=application/json size=62
+2026-03-09 22:21:38 [INFO] API_ERROR type=CT number=EGLV0016000 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:21:38 [INFO] REQUEST type=CT number=EITU0380202 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=EITU0380202&sealine=auto&api_key=***
+2026-03-09 22:21:39 [INFO] RESPONSE type=CT number=EITU0380202 status=200 content_type=application/json size=62
+2026-03-09 22:21:39 [INFO] API_ERROR type=CT number=EITU0380202 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:21:39 [INFO] REQUEST type=BL number=EGLV001600049964 sealine=auto url=https://tracking.searates.com/tracking?type=BL&number=EGLV001600049964&sealine=auto&api_key=***
+2026-03-09 22:21:39 [INFO] RESPONSE type=BL number=EGLV001600049964 status=200 content_type=application/json size=62
+2026-03-09 22:21:39 [INFO] API_ERROR type=BL number=EGLV001600049964 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:21:41 [INFO] REQUEST type=CT number=TEMU0210532 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=TEMU0210532&sealine=auto&api_key=***
+2026-03-09 22:21:42 [INFO] RESPONSE type=CT number=TEMU0210532 status=200 content_type=application/json size=62
+2026-03-09 22:21:42 [INFO] API_ERROR type=CT number=TEMU0210532 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:21:42 [INFO] REQUEST type=CT number=MJAZ2090235 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=MJAZ2090235&sealine=auto&api_key=***
+2026-03-09 22:21:42 [INFO] RESPONSE type=CT number=MJAZ2090235 status=200 content_type=application/json size=62
+2026-03-09 22:21:42 [INFO] API_ERROR type=CT number=MJAZ2090235 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:21:44 [INFO] REQUEST type=CT number=FFAU5642388 sealine=cmdu url=https://tracking.searates.com/tracking?type=CT&number=FFAU5642388&sealine=cmdu&api_key=***
+2026-03-09 22:21:44 [INFO] RESPONSE type=CT number=FFAU5642388 status=200 content_type=application/json size=62
+2026-03-09 22:21:44 [INFO] API_ERROR type=CT number=FFAU5642388 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:21:44 [INFO] REQUEST type=CT number=NBYU8295281 sealine=oney url=https://tracking.searates.com/tracking?type=CT&number=NBYU8295281&sealine=oney&api_key=***
+2026-03-09 22:21:44 [INFO] RESPONSE type=CT number=NBYU8295281 status=200 content_type=application/json size=62
+2026-03-09 22:21:44 [INFO] API_ERROR type=CT number=NBYU8295281 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:21:44 [INFO] REQUEST type=CT number=HJEA2600783 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=HJEA2600783&sealine=auto&api_key=***
+2026-03-09 22:21:45 [INFO] RESPONSE type=CT number=HJEA2600783 status=200 content_type=application/json size=62
+2026-03-09 22:21:45 [INFO] API_ERROR type=CT number=HJEA2600783 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:21:45 [INFO] REQUEST type=BL number=HSHJEA2600783 sealine=auto url=https://tracking.searates.com/tracking?type=BL&number=HSHJEA2600783&sealine=auto&api_key=***
+2026-03-09 22:21:46 [INFO] RESPONSE type=BL number=HSHJEA2600783 status=200 content_type=application/json size=65
+2026-03-09 22:21:46 [INFO] API_ERROR type=BL number=HSHJEA2600783 message=AUTO_CANT_DETECT_SEALINE
+2026-03-09 22:38:11 [INFO] REQUEST type=CT number=JASC2600747 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=JASC2600747&sealine=auto&api_key=***
+2026-03-09 22:38:12 [INFO] RESPONSE type=CT number=JASC2600747 status=200 content_type=application/json size=62
+2026-03-09 22:38:12 [INFO] API_ERROR type=CT number=JASC2600747 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:38:12 [INFO] REQUEST type=CT number=HMMU9053110 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=HMMU9053110&sealine=auto&api_key=***
+2026-03-09 22:38:12 [INFO] RESPONSE type=CT number=HMMU9053110 status=200 content_type=application/json size=62
+2026-03-09 22:38:12 [INFO] API_ERROR type=CT number=HMMU9053110 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:38:12 [INFO] REQUEST type=CT number=JASC2600747 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=JASC2600747&sealine=auto&api_key=***
+2026-03-09 22:38:13 [INFO] RESPONSE type=CT number=JASC2600747 status=200 content_type=application/json size=62
+2026-03-09 22:38:13 [INFO] API_ERROR type=CT number=JASC2600747 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:38:14 [INFO] REQUEST type=CT number=SKLU1647190 sealine=sklu url=https://tracking.searates.com/tracking?type=CT&number=SKLU1647190&sealine=sklu&api_key=***
+2026-03-09 22:38:15 [INFO] RESPONSE type=CT number=SKLU1647190 status=200 content_type=application/json size=62
+2026-03-09 22:38:15 [INFO] API_ERROR type=CT number=SKLU1647190 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:38:15 [INFO] REQUEST type=CT number=ZJEA2600942 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=ZJEA2600942&sealine=auto&api_key=***
+2026-03-09 22:38:15 [INFO] RESPONSE type=CT number=ZJEA2600942 status=200 content_type=application/json size=62
+2026-03-09 22:38:15 [INFO] API_ERROR type=CT number=ZJEA2600942 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:38:16 [INFO] REQUEST type=BL number=HSZJEA2600942 sealine=auto url=https://tracking.searates.com/tracking?type=BL&number=HSZJEA2600942&sealine=auto&api_key=***
+2026-03-09 22:38:17 [INFO] RESPONSE type=BL number=HSZJEA2600942 status=200 content_type=application/json size=65
+2026-03-09 22:38:17 [INFO] API_ERROR type=BL number=HSZJEA2600942 message=AUTO_CANT_DETECT_SEALINE
+2026-03-09 22:38:18 [INFO] REQUEST type=CT number=TCNU7349704 sealine=oney url=https://tracking.searates.com/tracking?type=CT&number=TCNU7349704&sealine=oney&api_key=***
+2026-03-09 22:38:19 [INFO] RESPONSE type=CT number=TCNU7349704 status=200 content_type=application/json size=62
+2026-03-09 22:38:19 [INFO] API_ERROR type=CT number=TCNU7349704 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:38:19 [INFO] REQUEST type=CT number=RJEA6130104 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=RJEA6130104&sealine=auto&api_key=***
+2026-03-09 22:38:19 [INFO] RESPONSE type=CT number=RJEA6130104 status=200 content_type=application/json size=62
+2026-03-09 22:38:19 [INFO] API_ERROR type=CT number=RJEA6130104 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:38:19 [INFO] REQUEST type=BL number=NOANRJEA6130104V sealine=auto url=https://tracking.searates.com/tracking?type=BL&number=NOANRJEA6130104V&sealine=auto&api_key=***
+2026-03-09 22:38:20 [INFO] RESPONSE type=BL number=NOANRJEA6130104V status=200 content_type=application/json size=65
+2026-03-09 22:38:20 [INFO] API_ERROR type=BL number=NOANRJEA6130104V message=AUTO_CANT_DETECT_SEALINE
+2026-03-09 22:38:21 [INFO] REQUEST type=CT number=HLHU8388692 sealine=hlcu url=https://tracking.searates.com/tracking?type=CT&number=HLHU8388692&sealine=hlcu&api_key=***
+2026-03-09 22:38:22 [INFO] RESPONSE type=CT number=HLHU8388692 status=200 content_type=application/json size=62
+2026-03-09 22:38:22 [INFO] API_ERROR type=CT number=HLHU8388692 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:38:22 [INFO] REQUEST type=CT number=URFL2611580 sealine=maeu url=https://tracking.searates.com/tracking?type=CT&number=URFL2611580&sealine=maeu&api_key=***
+2026-03-09 22:38:22 [INFO] RESPONSE type=CT number=URFL2611580 status=200 content_type=application/json size=62
+2026-03-09 22:38:22 [INFO] API_ERROR type=CT number=URFL2611580 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:38:22 [INFO] REQUEST type=BL number=5809JEA sealine=auto url=https://tracking.searates.com/tracking?type=BL&number=5809JEA&sealine=auto&api_key=***
+2026-03-09 22:38:23 [INFO] RESPONSE type=BL number=5809JEA status=200 content_type=application/json size=65
+2026-03-09 22:38:23 [INFO] API_ERROR type=BL number=5809JEA message=AUTO_CANT_DETECT_SEALINE
+2026-03-09 22:38:28 [INFO] REQUEST type=CT number=FANU5042052 sealine=cmdu url=https://tracking.searates.com/tracking?type=CT&number=FANU5042052&sealine=cmdu&api_key=***
+2026-03-09 22:38:28 [INFO] RESPONSE type=CT number=FANU5042052 status=200 content_type=application/json size=62
+2026-03-09 22:38:28 [INFO] API_ERROR type=CT number=FANU5042052 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:38:28 [INFO] REQUEST type=BL number=WHS2601460 sealine=auto url=https://tracking.searates.com/tracking?type=BL&number=WHS2601460&sealine=auto&api_key=***
+2026-03-09 22:38:29 [INFO] RESPONSE type=BL number=WHS2601460 status=200 content_type=application/json size=65
+2026-03-09 22:38:29 [INFO] API_ERROR type=BL number=WHS2601460 message=AUTO_CANT_DETECT_SEALINE
+2026-03-09 22:38:33 [INFO] REQUEST type=CT number=YMMU6636152 sealine=ymlu url=https://tracking.searates.com/tracking?type=CT&number=YMMU6636152&sealine=ymlu&api_key=***
+2026-03-09 22:38:34 [INFO] RESPONSE type=CT number=YMMU6636152 status=200 content_type=application/json size=62
+2026-03-09 22:38:34 [INFO] API_ERROR type=CT number=YMMU6636152 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:38:34 [INFO] REQUEST type=BL number=BNC26010837 sealine=auto url=https://tracking.searates.com/tracking?type=BL&number=BNC26010837&sealine=auto&api_key=***
+2026-03-09 22:38:35 [INFO] RESPONSE type=BL number=BNC26010837 status=200 content_type=application/json size=65
+2026-03-09 22:38:35 [INFO] API_ERROR type=BL number=BNC26010837 message=AUTO_CANT_DETECT_SEALINE
+2026-03-09 22:38:36 [INFO] REQUEST type=CT number=DPWU2107514 sealine=dpwu url=https://tracking.searates.com/tracking?type=CT&number=DPWU2107514&sealine=dpwu&api_key=***
+2026-03-09 22:38:37 [INFO] RESPONSE type=CT number=DPWU2107514 status=200 content_type=application/json size=62
+2026-03-09 22:38:37 [INFO] API_ERROR type=CT number=DPWU2107514 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:38:37 [INFO] REQUEST type=CT number=HSOH2600978 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=HSOH2600978&sealine=auto&api_key=***
+2026-03-09 22:38:37 [INFO] RESPONSE type=CT number=HSOH2600978 status=200 content_type=application/json size=62
+2026-03-09 22:38:37 [INFO] API_ERROR type=CT number=HSOH2600978 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:38:37 [INFO] REQUEST type=BL number=HSHSOH2600978 sealine=auto url=https://tracking.searates.com/tracking?type=BL&number=HSHSOH2600978&sealine=auto&api_key=***
+2026-03-09 22:38:38 [INFO] RESPONSE type=BL number=HSHSOH2600978 status=200 content_type=application/json size=65
+2026-03-09 22:38:38 [INFO] API_ERROR type=BL number=HSHSOH2600978 message=AUTO_CANT_DETECT_SEALINE
+2026-03-09 22:38:40 [INFO] REQUEST type=CT number=BSIU2785081 sealine=mscu url=https://tracking.searates.com/tracking?type=CT&number=BSIU2785081&sealine=mscu&api_key=***
+2026-03-09 22:38:40 [INFO] RESPONSE type=CT number=BSIU2785081 status=200 content_type=application/json size=62
+2026-03-09 22:38:40 [INFO] API_ERROR type=CT number=BSIU2785081 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:38:42 [INFO] REQUEST type=CT number=SGSN2602018 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=SGSN2602018&sealine=auto&api_key=***
+2026-03-09 22:38:42 [INFO] RESPONSE type=CT number=SGSN2602018 status=200 content_type=application/json size=62
+2026-03-09 22:38:42 [INFO] API_ERROR type=CT number=SGSN2602018 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:38:42 [INFO] REQUEST type=CT number=BMOU6051521 sealine=mscu url=https://tracking.searates.com/tracking?type=CT&number=BMOU6051521&sealine=mscu&api_key=***
+2026-03-09 22:38:42 [INFO] RESPONSE type=CT number=BMOU6051521 status=200 content_type=application/json size=62
+2026-03-09 22:38:42 [INFO] API_ERROR type=CT number=BMOU6051521 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:38:44 [INFO] REQUEST type=CT number=SKUW2601045 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=SKUW2601045&sealine=auto&api_key=***
+2026-03-09 22:38:44 [INFO] RESPONSE type=CT number=SKUW2601045 status=200 content_type=application/json size=62
+2026-03-09 22:38:44 [INFO] API_ERROR type=CT number=SKUW2601045 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:38:46 [INFO] REQUEST type=CT number=MSNU5181540 sealine=mscu url=https://tracking.searates.com/tracking?type=CT&number=MSNU5181540&sealine=mscu&api_key=***
+2026-03-09 22:38:46 [INFO] RESPONSE type=CT number=MSNU5181540 status=200 content_type=application/json size=62
+2026-03-09 22:38:46 [INFO] API_ERROR type=CT number=MSNU5181540 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:38:46 [INFO] REQUEST type=BL number=WHS2601636 sealine=auto url=https://tracking.searates.com/tracking?type=BL&number=WHS2601636&sealine=auto&api_key=***
+2026-03-09 22:38:47 [INFO] RESPONSE type=BL number=WHS2601636 status=200 content_type=application/json size=65
+2026-03-09 22:38:47 [INFO] API_ERROR type=BL number=WHS2601636 message=AUTO_CANT_DETECT_SEALINE
+2026-03-09 22:38:48 [INFO] REQUEST type=CT number=DHBL2600027 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=DHBL2600027&sealine=auto&api_key=***
+2026-03-09 22:38:49 [INFO] RESPONSE type=CT number=DHBL2600027 status=200 content_type=application/json size=62
+2026-03-09 22:38:49 [INFO] API_ERROR type=CT number=DHBL2600027 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:38:49 [INFO] REQUEST type=CT number=CAAU5444183 sealine=cmdu url=https://tracking.searates.com/tracking?type=CT&number=CAAU5444183&sealine=cmdu&api_key=***
+2026-03-09 22:38:49 [INFO] RESPONSE type=CT number=CAAU5444183 status=200 content_type=application/json size=62
+2026-03-09 22:38:49 [INFO] API_ERROR type=CT number=CAAU5444183 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:38:49 [INFO] REQUEST type=BL number=HDHBL2600027 sealine=auto url=https://tracking.searates.com/tracking?type=BL&number=HDHBL2600027&sealine=auto&api_key=***
+2026-03-09 22:38:50 [INFO] RESPONSE type=BL number=HDHBL2600027 status=200 content_type=application/json size=65
+2026-03-09 22:38:50 [INFO] API_ERROR type=BL number=HDHBL2600027 message=AUTO_CANT_DETECT_SEALINE
+2026-03-09 22:38:52 [INFO] REQUEST type=CT number=TGCU2433668 sealine=cmdu url=https://tracking.searates.com/tracking?type=CT&number=TGCU2433668&sealine=cmdu&api_key=***
+2026-03-09 22:38:52 [INFO] RESPONSE type=CT number=TGCU2433668 status=200 content_type=application/json size=62
+2026-03-09 22:38:52 [INFO] API_ERROR type=CT number=TGCU2433668 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:38:54 [INFO] REQUEST type=CT number=TLLU7663090 sealine=maeu url=https://tracking.searates.com/tracking?type=CT&number=TLLU7663090&sealine=maeu&api_key=***
+2026-03-09 22:38:54 [INFO] RESPONSE type=CT number=TLLU7663090 status=200 content_type=application/json size=62
+2026-03-09 22:38:54 [INFO] API_ERROR type=CT number=TLLU7663090 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:38:54 [INFO] REQUEST type=CT number=DJEA2600582 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=DJEA2600582&sealine=auto&api_key=***
+2026-03-09 22:38:54 [INFO] RESPONSE type=CT number=DJEA2600582 status=200 content_type=application/json size=62
+2026-03-09 22:38:54 [INFO] API_ERROR type=CT number=DJEA2600582 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:38:54 [INFO] REQUEST type=BL number=HQDJEA2600582 sealine=auto url=https://tracking.searates.com/tracking?type=BL&number=HQDJEA2600582&sealine=auto&api_key=***
+2026-03-09 22:38:55 [INFO] RESPONSE type=BL number=HQDJEA2600582 status=200 content_type=application/json size=65
+2026-03-09 22:38:55 [INFO] API_ERROR type=BL number=HQDJEA2600582 message=AUTO_CANT_DETECT_SEALINE
+2026-03-09 22:38:57 [INFO] REQUEST type=CT number=DJEA2600815 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=DJEA2600815&sealine=auto&api_key=***
+2026-03-09 22:38:57 [INFO] RESPONSE type=CT number=DJEA2600815 status=200 content_type=application/json size=62
+2026-03-09 22:38:57 [INFO] API_ERROR type=CT number=DJEA2600815 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:38:57 [INFO] REQUEST type=CT number=BXAU4536912 sealine=hlcu url=https://tracking.searates.com/tracking?type=CT&number=BXAU4536912&sealine=hlcu&api_key=***
+2026-03-09 22:38:58 [INFO] RESPONSE type=CT number=BXAU4536912 status=200 content_type=application/json size=62
+2026-03-09 22:38:58 [INFO] API_ERROR type=CT number=BXAU4536912 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:38:58 [INFO] REQUEST type=BL number=HQDJEA2600815 sealine=auto url=https://tracking.searates.com/tracking?type=BL&number=HQDJEA2600815&sealine=auto&api_key=***
+2026-03-09 22:38:59 [INFO] RESPONSE type=BL number=HQDJEA2600815 status=200 content_type=application/json size=65
+2026-03-09 22:38:59 [INFO] API_ERROR type=BL number=HQDJEA2600815 message=AUTO_CANT_DETECT_SEALINE
+2026-03-09 22:39:00 [INFO] REQUEST type=CT number=YMLU8569337 sealine=ymlu url=https://tracking.searates.com/tracking?type=CT&number=YMLU8569337&sealine=ymlu&api_key=***
+2026-03-09 22:39:01 [INFO] RESPONSE type=CT number=YMLU8569337 status=200 content_type=application/json size=62
+2026-03-09 22:39:01 [INFO] API_ERROR type=CT number=YMLU8569337 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:39:01 [INFO] REQUEST type=CT number=HYSF2601236 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=HYSF2601236&sealine=auto&api_key=***
+2026-03-09 22:39:01 [INFO] RESPONSE type=CT number=HYSF2601236 status=200 content_type=application/json size=62
+2026-03-09 22:39:01 [INFO] API_ERROR type=CT number=HYSF2601236 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:39:03 [INFO] REQUEST type=CT number=HYSF2601247 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=HYSF2601247&sealine=auto&api_key=***
+2026-03-09 22:39:03 [INFO] RESPONSE type=CT number=HYSF2601247 status=200 content_type=application/json size=62
+2026-03-09 22:39:03 [INFO] API_ERROR type=CT number=HYSF2601247 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:39:03 [INFO] REQUEST type=CT number=TDRU0187634 sealine=cmdu url=https://tracking.searates.com/tracking?type=CT&number=TDRU0187634&sealine=cmdu&api_key=***
+2026-03-09 22:39:04 [INFO] RESPONSE type=CT number=TDRU0187634 status=200 content_type=application/json size=62
+2026-03-09 22:39:04 [INFO] API_ERROR type=CT number=TDRU0187634 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:39:05 [INFO] REQUEST type=CT number=HYSF2602128 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=HYSF2602128&sealine=auto&api_key=***
+2026-03-09 22:39:06 [INFO] RESPONSE type=CT number=HYSF2602128 status=200 content_type=application/json size=62
+2026-03-09 22:39:06 [INFO] API_ERROR type=CT number=HYSF2602128 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:39:06 [INFO] REQUEST type=CT number=NYKU4990404 sealine=oney url=https://tracking.searates.com/tracking?type=CT&number=NYKU4990404&sealine=oney&api_key=***
+2026-03-09 22:39:06 [INFO] RESPONSE type=CT number=NYKU4990404 status=200 content_type=application/json size=62
+2026-03-09 22:39:06 [INFO] API_ERROR type=CT number=NYKU4990404 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:39:08 [INFO] REQUEST type=CT number=TDTU4051155 sealine=cmdu url=https://tracking.searates.com/tracking?type=CT&number=TDTU4051155&sealine=cmdu&api_key=***
+2026-03-09 22:39:08 [INFO] RESPONSE type=CT number=TDTU4051155 status=200 content_type=application/json size=62
+2026-03-09 22:39:08 [INFO] API_ERROR type=CT number=TDTU4051155 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:39:08 [INFO] REQUEST type=CT number=JASC2600589 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=JASC2600589&sealine=auto&api_key=***
+2026-03-09 22:39:09 [INFO] RESPONSE type=CT number=JASC2600589 status=200 content_type=application/json size=62
+2026-03-09 22:39:09 [INFO] API_ERROR type=CT number=JASC2600589 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:39:09 [INFO] REQUEST type=CT number=JASC2600589 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=JASC2600589&sealine=auto&api_key=***
+2026-03-09 22:39:09 [INFO] RESPONSE type=CT number=JASC2600589 status=200 content_type=application/json size=62
+2026-03-09 22:39:09 [INFO] API_ERROR type=CT number=JASC2600589 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:39:11 [INFO] REQUEST type=CT number=BXAU4516665 sealine=hlcu url=https://tracking.searates.com/tracking?type=CT&number=BXAU4516665&sealine=hlcu&api_key=***
+2026-03-09 22:39:11 [INFO] RESPONSE type=CT number=BXAU4516665 status=200 content_type=application/json size=62
+2026-03-09 22:39:11 [INFO] API_ERROR type=CT number=BXAU4516665 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:39:11 [INFO] REQUEST type=CT number=JASC2600590 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=JASC2600590&sealine=auto&api_key=***
+2026-03-09 22:39:12 [INFO] RESPONSE type=CT number=JASC2600590 status=200 content_type=application/json size=62
+2026-03-09 22:39:12 [INFO] API_ERROR type=CT number=JASC2600590 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:39:12 [INFO] REQUEST type=CT number=JASC2600590 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=JASC2600590&sealine=auto&api_key=***
+2026-03-09 22:39:12 [INFO] RESPONSE type=CT number=JASC2600590 status=200 content_type=application/json size=62
+2026-03-09 22:39:12 [INFO] API_ERROR type=CT number=JASC2600590 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:39:14 [INFO] REQUEST type=CT number=JASC2600747 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=JASC2600747&sealine=auto&api_key=***
+2026-03-09 22:39:14 [INFO] RESPONSE type=CT number=JASC2600747 status=200 content_type=application/json size=62
+2026-03-09 22:39:14 [INFO] API_ERROR type=CT number=JASC2600747 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:39:14 [INFO] REQUEST type=CT number=HMMU9053110 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=HMMU9053110&sealine=auto&api_key=***
+2026-03-09 22:39:14 [INFO] RESPONSE type=CT number=HMMU9053110 status=200 content_type=application/json size=62
+2026-03-09 22:39:14 [INFO] API_ERROR type=CT number=HMMU9053110 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:39:14 [INFO] REQUEST type=CT number=JASC2600747 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=JASC2600747&sealine=auto&api_key=***
+2026-03-09 22:39:15 [INFO] RESPONSE type=CT number=JASC2600747 status=200 content_type=application/json size=62
+2026-03-09 22:39:15 [INFO] API_ERROR type=CT number=JASC2600747 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:39:16 [INFO] REQUEST type=CT number=ESDU4055322 sealine=eslg url=https://tracking.searates.com/tracking?type=CT&number=ESDU4055322&sealine=eslg&api_key=***
+2026-03-09 22:39:17 [INFO] RESPONSE type=CT number=ESDU4055322 status=200 content_type=application/json size=62
+2026-03-09 22:39:17 [INFO] API_ERROR type=CT number=ESDU4055322 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:39:18 [INFO] REQUEST type=CT number=AJEA2602010 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=AJEA2602010&sealine=auto&api_key=***
+2026-03-09 22:39:19 [INFO] RESPONSE type=CT number=AJEA2602010 status=200 content_type=application/json size=62
+2026-03-09 22:39:19 [INFO] API_ERROR type=CT number=AJEA2602010 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:39:19 [INFO] REQUEST type=CT number=DPWU9078758 sealine=dpwu url=https://tracking.searates.com/tracking?type=CT&number=DPWU9078758&sealine=dpwu&api_key=***
+2026-03-09 22:39:19 [INFO] RESPONSE type=CT number=DPWU9078758 status=200 content_type=application/json size=62
+2026-03-09 22:39:19 [INFO] API_ERROR type=CT number=DPWU9078758 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:39:21 [INFO] REQUEST type=CT number=ZKUW2601312 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=ZKUW2601312&sealine=auto&api_key=***
+2026-03-09 22:39:21 [INFO] RESPONSE type=CT number=ZKUW2601312 status=200 content_type=application/json size=62
+2026-03-09 22:39:21 [INFO] API_ERROR type=CT number=ZKUW2601312 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:39:23 [INFO] REQUEST type=CT number=HKUW2600444 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=HKUW2600444&sealine=auto&api_key=***
+2026-03-09 22:39:23 [INFO] RESPONSE type=CT number=HKUW2600444 status=200 content_type=application/json size=62
+2026-03-09 22:39:23 [INFO] API_ERROR type=CT number=HKUW2600444 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:39:23 [INFO] REQUEST type=CT number=FFAU6349203 sealine=cmdu url=https://tracking.searates.com/tracking?type=CT&number=FFAU6349203&sealine=cmdu&api_key=***
+2026-03-09 22:39:24 [INFO] RESPONSE type=CT number=FFAU6349203 status=200 content_type=application/json size=62
+2026-03-09 22:39:24 [INFO] API_ERROR type=CT number=FFAU6349203 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:39:25 [INFO] REQUEST type=CT number=SJEA2602003 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=SJEA2602003&sealine=auto&api_key=***
+2026-03-09 22:39:26 [INFO] RESPONSE type=CT number=SJEA2602003 status=200 content_type=application/json size=62
+2026-03-09 22:39:26 [INFO] API_ERROR type=CT number=SJEA2602003 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:39:26 [INFO] REQUEST type=BL number=SJEA26020038 sealine=auto url=https://tracking.searates.com/tracking?type=BL&number=SJEA26020038&sealine=auto&api_key=***
+2026-03-09 22:39:27 [INFO] RESPONSE type=BL number=SJEA26020038 status=200 content_type=application/json size=65
+2026-03-09 22:39:27 [INFO] API_ERROR type=BL number=SJEA26020038 message=AUTO_CANT_DETECT_SEALINE
+2026-03-09 22:39:28 [INFO] REQUEST type=CT number=WHSU2085765 sealine=whlc url=https://tracking.searates.com/tracking?type=CT&number=WHSU2085765&sealine=whlc&api_key=***
+2026-03-09 22:39:29 [INFO] RESPONSE type=CT number=WHSU2085765 status=200 content_type=application/json size=62
+2026-03-09 22:39:29 [INFO] API_ERROR type=CT number=WHSU2085765 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:39:30 [INFO] REQUEST type=CT number=HLHU8327589 sealine=hlcu url=https://tracking.searates.com/tracking?type=CT&number=HLHU8327589&sealine=hlcu&api_key=***
+2026-03-09 22:39:31 [INFO] RESPONSE type=CT number=HLHU8327589 status=200 content_type=application/json size=62
+2026-03-09 22:39:31 [INFO] API_ERROR type=CT number=HLHU8327589 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:39:32 [INFO] REQUEST type=CT number=TXGU7350755 sealine=twcs url=https://tracking.searates.com/tracking?type=CT&number=TXGU7350755&sealine=twcs&api_key=***
+2026-03-09 22:39:33 [INFO] RESPONSE type=CT number=TXGU7350755 status=200 content_type=application/json size=62
+2026-03-09 22:39:33 [INFO] API_ERROR type=CT number=TXGU7350755 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:39:33 [INFO] REQUEST type=CT number=HAMU3497261 sealine=hlcu url=https://tracking.searates.com/tracking?type=CT&number=HAMU3497261&sealine=hlcu&api_key=***
+2026-03-09 22:39:33 [INFO] RESPONSE type=CT number=HAMU3497261 status=200 content_type=application/json size=62
+2026-03-09 22:39:33 [INFO] API_ERROR type=CT number=HAMU3497261 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:39:33 [INFO] REQUEST type=BL number=WHS2601464 sealine=auto url=https://tracking.searates.com/tracking?type=BL&number=WHS2601464&sealine=auto&api_key=***
+2026-03-09 22:39:34 [INFO] RESPONSE type=BL number=WHS2601464 status=200 content_type=application/json size=65
+2026-03-09 22:39:34 [INFO] API_ERROR type=BL number=WHS2601464 message=AUTO_CANT_DETECT_SEALINE
+2026-03-09 22:39:35 [INFO] REQUEST type=BL number=8GLV001600049875 sealine=auto url=https://tracking.searates.com/tracking?type=BL&number=8GLV001600049875&sealine=auto&api_key=***
+2026-03-09 22:39:36 [INFO] RESPONSE type=BL number=8GLV001600049875 status=200 content_type=application/json size=65
+2026-03-09 22:39:36 [INFO] API_ERROR type=BL number=8GLV001600049875 message=AUTO_CANT_DETECT_SEALINE
+2026-03-09 22:39:38 [INFO] REQUEST type=CT number=GSZX2602111 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=GSZX2602111&sealine=auto&api_key=***
+2026-03-09 22:39:38 [INFO] RESPONSE type=CT number=GSZX2602111 status=200 content_type=application/json size=62
+2026-03-09 22:39:38 [INFO] API_ERROR type=CT number=GSZX2602111 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:39:38 [INFO] REQUEST type=CT number=TGCU2306365 sealine=cmdu url=https://tracking.searates.com/tracking?type=CT&number=TGCU2306365&sealine=cmdu&api_key=***
+2026-03-09 22:39:39 [INFO] RESPONSE type=CT number=TGCU2306365 status=200 content_type=application/json size=62
+2026-03-09 22:39:39 [INFO] API_ERROR type=CT number=TGCU2306365 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:39:40 [INFO] REQUEST type=CT number=FYCU1096903 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=FYCU1096903&sealine=auto&api_key=***
+2026-03-09 22:39:41 [INFO] RESPONSE type=CT number=FYCU1096903 status=200 content_type=application/json size=62
+2026-03-09 22:39:41 [INFO] API_ERROR type=CT number=FYCU1096903 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:39:42 [INFO] REQUEST type=CT number=MRKU9910793 sealine=maeu url=https://tracking.searates.com/tracking?type=CT&number=MRKU9910793&sealine=maeu&api_key=***
+2026-03-09 22:39:43 [INFO] RESPONSE type=CT number=MRKU9910793 status=200 content_type=application/json size=62
+2026-03-09 22:39:43 [INFO] API_ERROR type=CT number=MRKU9910793 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:39:43 [INFO] REQUEST type=BL number=265184436 sealine=auto url=https://tracking.searates.com/tracking?type=BL&number=265184436&sealine=auto&api_key=***
+2026-03-09 22:39:43 [INFO] RESPONSE type=BL number=265184436 status=200 content_type=application/json size=62
+2026-03-09 22:39:43 [INFO] API_ERROR type=BL number=265184436 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:39:45 [INFO] REQUEST type=CT number=SUDU7662604 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=SUDU7662604&sealine=auto&api_key=***
+2026-03-09 22:39:45 [INFO] RESPONSE type=CT number=SUDU7662604 status=200 content_type=application/json size=62
+2026-03-09 22:39:45 [INFO] API_ERROR type=CT number=SUDU7662604 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:39:45 [INFO] REQUEST type=BL number=265685902 sealine=auto url=https://tracking.searates.com/tracking?type=BL&number=265685902&sealine=auto&api_key=***
+2026-03-09 22:39:46 [INFO] RESPONSE type=BL number=265685902 status=200 content_type=application/json size=62
+2026-03-09 22:39:46 [INFO] API_ERROR type=BL number=265685902 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:39:48 [INFO] REQUEST type=CT number=CSNU5810658 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=CSNU5810658&sealine=auto&api_key=***
+2026-03-09 22:39:48 [INFO] RESPONSE type=CT number=CSNU5810658 status=200 content_type=application/json size=62
+2026-03-09 22:39:48 [INFO] API_ERROR type=CT number=CSNU5810658 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:39:48 [INFO] REQUEST type=CT number=UREL2910590 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=UREL2910590&sealine=auto&api_key=***
+2026-03-09 22:39:49 [INFO] RESPONSE type=CT number=UREL2910590 status=200 content_type=application/json size=62
+2026-03-09 22:39:49 [INFO] API_ERROR type=CT number=UREL2910590 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:39:50 [INFO] REQUEST type=CT number=CUJK1260110 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=CUJK1260110&sealine=auto&api_key=***
+2026-03-09 22:39:51 [INFO] RESPONSE type=CT number=CUJK1260110 status=200 content_type=application/json size=62
+2026-03-09 22:39:51 [INFO] API_ERROR type=CT number=CUJK1260110 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:39:52 [INFO] REQUEST type=CT number=CUJK1260123 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=CUJK1260123&sealine=auto&api_key=***
+2026-03-09 22:39:52 [INFO] RESPONSE type=CT number=CUJK1260123 status=200 content_type=application/json size=62
+2026-03-09 22:39:52 [INFO] API_ERROR type=CT number=CUJK1260123 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:39:52 [INFO] REQUEST type=CT number=CUIK1260123 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=CUIK1260123&sealine=auto&api_key=***
+2026-03-09 22:39:53 [INFO] RESPONSE type=CT number=CUIK1260123 status=200 content_type=application/json size=62
+2026-03-09 22:39:53 [INFO] API_ERROR type=CT number=CUIK1260123 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:39:54 [INFO] REQUEST type=CT number=RKUG6424484 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=RKUG6424484&sealine=auto&api_key=***
+2026-03-09 22:39:55 [INFO] RESPONSE type=CT number=RKUG6424484 status=200 content_type=application/json size=62
+2026-03-09 22:39:55 [INFO] API_ERROR type=CT number=RKUG6424484 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:39:55 [INFO] REQUEST type=BL number=266319365 sealine=auto url=https://tracking.searates.com/tracking?type=BL&number=266319365&sealine=auto&api_key=***
+2026-03-09 22:39:55 [INFO] RESPONSE type=BL number=266319365 status=200 content_type=application/json size=62
+2026-03-09 22:39:55 [INFO] API_ERROR type=BL number=266319365 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:39:57 [INFO] REQUEST type=CT number=TGBU7911241 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=TGBU7911241&sealine=auto&api_key=***
+2026-03-09 22:39:57 [INFO] RESPONSE type=CT number=TGBU7911241 status=200 content_type=application/json size=62
+2026-03-09 22:39:57 [INFO] API_ERROR type=CT number=TGBU7911241 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:39:59 [INFO] REQUEST type=CT number=UETU6739685 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=UETU6739685&sealine=auto&api_key=***
+2026-03-09 22:39:59 [INFO] RESPONSE type=CT number=UETU6739685 status=200 content_type=application/json size=62
+2026-03-09 22:39:59 [INFO] API_ERROR type=CT number=UETU6739685 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:40:01 [INFO] REQUEST type=CT number=JKTA3570160 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=JKTA3570160&sealine=auto&api_key=***
+2026-03-09 22:40:01 [INFO] RESPONSE type=CT number=JKTA3570160 status=200 content_type=application/json size=62
+2026-03-09 22:40:01 [INFO] API_ERROR type=CT number=JKTA3570160 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:40:01 [INFO] REQUEST type=CT number=TLLU2158202 sealine=maeu url=https://tracking.searates.com/tracking?type=CT&number=TLLU2158202&sealine=maeu&api_key=***
+2026-03-09 22:40:01 [INFO] RESPONSE type=CT number=TLLU2158202 status=200 content_type=application/json size=62
+2026-03-09 22:40:01 [INFO] API_ERROR type=CT number=TLLU2158202 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:40:03 [INFO] REQUEST type=CT number=JKTA2709130 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=JKTA2709130&sealine=auto&api_key=***
+2026-03-09 22:40:03 [INFO] RESPONSE type=CT number=JKTA2709130 status=200 content_type=application/json size=62
+2026-03-09 22:40:03 [INFO] API_ERROR type=CT number=JKTA2709130 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:40:05 [INFO] REQUEST type=CT number=BSTU9128582 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=BSTU9128582&sealine=auto&api_key=***
+2026-03-09 22:40:05 [INFO] RESPONSE type=CT number=BSTU9128582 status=200 content_type=application/json size=62
+2026-03-09 22:40:05 [INFO] API_ERROR type=CT number=BSTU9128582 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:40:07 [INFO] REQUEST type=CT number=RFSU2003747 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=RFSU2003747&sealine=auto&api_key=***
+2026-03-09 22:40:07 [INFO] RESPONSE type=CT number=RFSU2003747 status=200 content_type=application/json size=62
+2026-03-09 22:40:07 [INFO] API_ERROR type=CT number=RFSU2003747 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:40:07 [INFO] REQUEST type=CT number=ENOS0193508 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=ENOS0193508&sealine=auto&api_key=***
+2026-03-09 22:40:08 [INFO] RESPONSE type=CT number=ENOS0193508 status=200 content_type=application/json size=62
+2026-03-09 22:40:08 [INFO] API_ERROR type=CT number=ENOS0193508 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:40:08 [INFO] REQUEST type=BL number=DCLMUNJEA260004 sealine=auto url=https://tracking.searates.com/tracking?type=BL&number=DCLMUNJEA260004&sealine=auto&api_key=***
+2026-03-09 22:40:08 [INFO] RESPONSE type=BL number=DCLMUNJEA260004 status=200 content_type=application/json size=65
+2026-03-09 22:40:08 [INFO] API_ERROR type=BL number=DCLMUNJEA260004 message=AUTO_CANT_DETECT_SEALINE
+2026-03-09 22:40:10 [INFO] REQUEST type=CT number=TGBU7911241 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=TGBU7911241&sealine=auto&api_key=***
+2026-03-09 22:40:10 [INFO] RESPONSE type=CT number=TGBU7911241 status=200 content_type=application/json size=62
+2026-03-09 22:40:10 [INFO] API_ERROR type=CT number=TGBU7911241 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:40:12 [INFO] REQUEST type=CT number=NSYU0132437 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=NSYU0132437&sealine=auto&api_key=***
+2026-03-09 22:40:12 [INFO] RESPONSE type=CT number=NSYU0132437 status=200 content_type=application/json size=62
+2026-03-09 22:40:12 [INFO] API_ERROR type=CT number=NSYU0132437 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:40:12 [INFO] REQUEST type=CT number=INOS3460863 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=INOS3460863&sealine=auto&api_key=***
+2026-03-09 22:40:13 [INFO] RESPONSE type=CT number=INOS3460863 status=200 content_type=application/json size=62
+2026-03-09 22:40:13 [INFO] API_ERROR type=CT number=INOS3460863 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:40:14 [INFO] REQUEST type=BL number=MEDUWI139645 sealine=auto url=https://tracking.searates.com/tracking?type=BL&number=MEDUWI139645&sealine=auto&api_key=***
+2026-03-09 22:40:15 [INFO] RESPONSE type=BL number=MEDUWI139645 status=200 content_type=application/json size=62
+2026-03-09 22:40:15 [INFO] API_ERROR type=BL number=MEDUWI139645 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:40:16 [INFO] REQUEST type=CT number=EITU0141511 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=EITU0141511&sealine=auto&api_key=***
+2026-03-09 22:40:17 [INFO] RESPONSE type=CT number=EITU0141511 status=200 content_type=application/json size=62
+2026-03-09 22:40:17 [INFO] API_ERROR type=CT number=EITU0141511 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:40:17 [INFO] REQUEST type=CT number=EGHU3742916 sealine=eglv url=https://tracking.searates.com/tracking?type=CT&number=EGHU3742916&sealine=eglv&api_key=***
+2026-03-09 22:40:17 [INFO] RESPONSE type=CT number=EGHU3742916 status=200 content_type=application/json size=62
+2026-03-09 22:40:17 [INFO] API_ERROR type=CT number=EGHU3742916 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:40:17 [INFO] REQUEST type=CT number=DFSU1029851 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=DFSU1029851&sealine=auto&api_key=***
+2026-03-09 22:40:18 [INFO] RESPONSE type=CT number=DFSU1029851 status=200 content_type=application/json size=62
+2026-03-09 22:40:18 [INFO] API_ERROR type=CT number=DFSU1029851 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:40:18 [INFO] REQUEST type=CT number=EITU3095791 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=EITU3095791&sealine=auto&api_key=***
+2026-03-09 22:40:18 [INFO] RESPONSE type=CT number=EITU3095791 status=200 content_type=application/json size=62
+2026-03-09 22:40:18 [INFO] API_ERROR type=CT number=EITU3095791 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:40:18 [INFO] REQUEST type=CT number=EGHU3566000 sealine=eglv url=https://tracking.searates.com/tracking?type=CT&number=EGHU3566000&sealine=eglv&api_key=***
+2026-03-09 22:40:19 [INFO] RESPONSE type=CT number=EGHU3566000 status=200 content_type=application/json size=62
+2026-03-09 22:40:19 [INFO] API_ERROR type=CT number=EGHU3566000 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:40:19 [INFO] REQUEST type=BL number=NBM6010574 sealine=auto url=https://tracking.searates.com/tracking?type=BL&number=NBM6010574&sealine=auto&api_key=***
+2026-03-09 22:40:19 [INFO] RESPONSE type=BL number=NBM6010574 status=200 content_type=application/json size=65
+2026-03-09 22:40:19 [INFO] API_ERROR type=BL number=NBM6010574 message=AUTO_CANT_DETECT_SEALINE
+2026-03-09 22:40:21 [INFO] REQUEST type=CT number=TCLU3870023 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=TCLU3870023&sealine=auto&api_key=***
+2026-03-09 22:40:21 [INFO] RESPONSE type=CT number=TCLU3870023 status=200 content_type=application/json size=62
+2026-03-09 22:40:21 [INFO] API_ERROR type=CT number=TCLU3870023 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:40:21 [INFO] REQUEST type=CT number=USHA2602152 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=USHA2602152&sealine=auto&api_key=***
+2026-03-09 22:40:22 [INFO] RESPONSE type=CT number=USHA2602152 status=200 content_type=application/json size=62
+2026-03-09 22:40:22 [INFO] API_ERROR type=CT number=USHA2602152 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:40:23 [INFO] REQUEST type=CT number=HAMU1977750 sealine=hlcu url=https://tracking.searates.com/tracking?type=CT&number=HAMU1977750&sealine=hlcu&api_key=***
+2026-03-09 22:40:24 [INFO] RESPONSE type=CT number=HAMU1977750 status=200 content_type=application/json size=62
+2026-03-09 22:40:24 [INFO] API_ERROR type=CT number=HAMU1977750 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:40:24 [INFO] REQUEST type=CT number=FCIU7562130 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=FCIU7562130&sealine=auto&api_key=***
+2026-03-09 22:40:24 [INFO] RESPONSE type=CT number=FCIU7562130 status=200 content_type=application/json size=62
+2026-03-09 22:40:24 [INFO] API_ERROR type=CT number=FCIU7562130 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:40:25 [INFO] REQUEST type=CT number=CXDU2122457 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=CXDU2122457&sealine=auto&api_key=***
+2026-03-09 22:40:26 [INFO] RESPONSE type=CT number=CXDU2122457 status=200 content_type=application/json size=62
+2026-03-09 22:40:26 [INFO] API_ERROR type=CT number=CXDU2122457 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:40:28 [INFO] REQUEST type=CT number=CAIU9130563 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=CAIU9130563&sealine=auto&api_key=***
+2026-03-09 22:40:28 [INFO] RESPONSE type=CT number=CAIU9130563 status=200 content_type=application/json size=62
+2026-03-09 22:40:28 [INFO] API_ERROR type=CT number=CAIU9130563 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:40:29 [INFO] REQUEST type=CT number=CAIU3311420 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=CAIU3311420&sealine=auto&api_key=***
+2026-03-09 22:40:30 [INFO] RESPONSE type=CT number=CAIU3311420 status=200 content_type=application/json size=62
+2026-03-09 22:40:30 [INFO] API_ERROR type=CT number=CAIU3311420 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:40:31 [INFO] REQUEST type=CT number=CAIU2685359 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=CAIU2685359&sealine=auto&api_key=***
+2026-03-09 22:40:32 [INFO] RESPONSE type=CT number=CAIU2685359 status=200 content_type=application/json size=62
+2026-03-09 22:40:32 [INFO] API_ERROR type=CT number=CAIU2685359 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:40:32 [INFO] REQUEST type=BL number=wcs0204537 sealine=auto url=https://tracking.searates.com/tracking?type=BL&number=wcs0204537&sealine=auto&api_key=***
+2026-03-09 22:40:32 [INFO] RESPONSE type=BL number=wcs0204537 status=200 content_type=application/json size=65
+2026-03-09 22:40:32 [INFO] API_ERROR type=BL number=wcs0204537 message=AUTO_CANT_DETECT_SEALINE
+2026-03-09 22:40:34 [INFO] REQUEST type=CT number=TGBU2284067 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=TGBU2284067&sealine=auto&api_key=***
+2026-03-09 22:40:34 [INFO] RESPONSE type=CT number=TGBU2284067 status=200 content_type=application/json size=62
+2026-03-09 22:40:34 [INFO] API_ERROR type=CT number=TGBU2284067 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:40:34 [INFO] REQUEST type=CT number=COSU6444901 sealine=cosu url=https://tracking.searates.com/tracking?type=CT&number=COSU6444901&sealine=cosu&api_key=***
+2026-03-09 22:40:35 [INFO] RESPONSE type=CT number=COSU6444901 status=200 content_type=application/json size=62
+2026-03-09 22:40:35 [INFO] API_ERROR type=CT number=COSU6444901 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:40:36 [INFO] REQUEST type=CT number=EGLV0016000 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=EGLV0016000&sealine=auto&api_key=***
+2026-03-09 22:40:37 [INFO] RESPONSE type=CT number=EGLV0016000 status=200 content_type=application/json size=62
+2026-03-09 22:40:37 [INFO] API_ERROR type=CT number=EGLV0016000 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:40:37 [INFO] REQUEST type=CT number=EITU0380202 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=EITU0380202&sealine=auto&api_key=***
+2026-03-09 22:40:37 [INFO] RESPONSE type=CT number=EITU0380202 status=200 content_type=application/json size=62
+2026-03-09 22:40:37 [INFO] API_ERROR type=CT number=EITU0380202 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:40:37 [INFO] REQUEST type=BL number=EGLV001600049964 sealine=auto url=https://tracking.searates.com/tracking?type=BL&number=EGLV001600049964&sealine=auto&api_key=***
+2026-03-09 22:40:38 [INFO] RESPONSE type=BL number=EGLV001600049964 status=200 content_type=application/json size=62
+2026-03-09 22:40:38 [INFO] API_ERROR type=BL number=EGLV001600049964 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:40:40 [INFO] REQUEST type=CT number=TEMU0210532 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=TEMU0210532&sealine=auto&api_key=***
+2026-03-09 22:40:40 [INFO] RESPONSE type=CT number=TEMU0210532 status=200 content_type=application/json size=62
+2026-03-09 22:40:40 [INFO] API_ERROR type=CT number=TEMU0210532 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:40:40 [INFO] REQUEST type=CT number=MJAZ2090235 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=MJAZ2090235&sealine=auto&api_key=***
+2026-03-09 22:40:40 [INFO] RESPONSE type=CT number=MJAZ2090235 status=200 content_type=application/json size=62
+2026-03-09 22:40:40 [INFO] API_ERROR type=CT number=MJAZ2090235 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:40:42 [INFO] REQUEST type=CT number=FFAU5642388 sealine=cmdu url=https://tracking.searates.com/tracking?type=CT&number=FFAU5642388&sealine=cmdu&api_key=***
+2026-03-09 22:40:42 [INFO] RESPONSE type=CT number=FFAU5642388 status=200 content_type=application/json size=62
+2026-03-09 22:40:42 [INFO] API_ERROR type=CT number=FFAU5642388 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:40:42 [INFO] REQUEST type=CT number=NBYU8295281 sealine=oney url=https://tracking.searates.com/tracking?type=CT&number=NBYU8295281&sealine=oney&api_key=***
+2026-03-09 22:40:42 [INFO] RESPONSE type=CT number=NBYU8295281 status=200 content_type=application/json size=62
+2026-03-09 22:40:42 [INFO] API_ERROR type=CT number=NBYU8295281 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:40:42 [INFO] REQUEST type=CT number=HJEA2600783 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=HJEA2600783&sealine=auto&api_key=***
+2026-03-09 22:40:43 [INFO] RESPONSE type=CT number=HJEA2600783 status=200 content_type=application/json size=62
+2026-03-09 22:40:43 [INFO] API_ERROR type=CT number=HJEA2600783 message=API_KEY_LIMIT_REACHED
+2026-03-09 22:40:43 [INFO] REQUEST type=BL number=HSHJEA2600783 sealine=auto url=https://tracking.searates.com/tracking?type=BL&number=HSHJEA2600783&sealine=auto&api_key=***
+2026-03-09 22:40:43 [INFO] RESPONSE type=BL number=HSHJEA2600783 status=200 content_type=application/json size=65
+2026-03-09 22:40:43 [INFO] API_ERROR type=BL number=HSHJEA2600783 message=AUTO_CANT_DETECT_SEALINE
+2026-03-09 23:03:47 [INFO] REQUEST type=CT number=SKLU1647190 sealine=sklu url=https://tracking.searates.com/tracking?type=CT&number=SKLU1647190&sealine=sklu&api_key=***
+2026-03-09 23:03:48 [INFO] RESPONSE type=CT number=SKLU1647190 status=200 content_type=application/json size=62
+2026-03-09 23:03:48 [INFO] API_ERROR type=CT number=SKLU1647190 message=API_KEY_LIMIT_REACHED
+2026-03-09 23:03:48 [INFO] REQUEST type=BL number=HSZJEA2600942 sealine=auto url=https://tracking.searates.com/tracking?type=BL&number=HSZJEA2600942&sealine=auto&api_key=***
+2026-03-09 23:03:49 [INFO] RESPONSE type=BL number=HSZJEA2600942 status=200 content_type=application/json size=65
+2026-03-09 23:03:49 [INFO] API_ERROR type=BL number=HSZJEA2600942 message=AUTO_CANT_DETECT_SEALINE
+2026-03-09 23:03:50 [INFO] REQUEST type=CT number=MRKU9910793 sealine=maeu url=https://tracking.searates.com/tracking?type=CT&number=MRKU9910793&sealine=maeu&api_key=***
+2026-03-09 23:03:51 [INFO] RESPONSE type=CT number=MRKU9910793 status=200 content_type=application/json size=62
+2026-03-09 23:03:51 [INFO] API_ERROR type=CT number=MRKU9910793 message=API_KEY_LIMIT_REACHED
+2026-03-09 23:03:51 [INFO] REQUEST type=BL number=265184436 sealine=auto url=https://tracking.searates.com/tracking?type=BL&number=265184436&sealine=auto&api_key=***
+2026-03-09 23:03:52 [INFO] RESPONSE type=BL number=265184436 status=200 content_type=application/json size=62
+2026-03-09 23:03:52 [INFO] API_ERROR type=BL number=265184436 message=API_KEY_LIMIT_REACHED
+2026-03-09 23:03:53 [INFO] REQUEST type=CT number=SUDU7662604 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=SUDU7662604&sealine=auto&api_key=***
+2026-03-09 23:03:54 [INFO] RESPONSE type=CT number=SUDU7662604 status=200 content_type=application/json size=62
+2026-03-09 23:03:54 [INFO] API_ERROR type=CT number=SUDU7662604 message=API_KEY_LIMIT_REACHED
+2026-03-09 23:03:54 [INFO] REQUEST type=BL number=265685902 sealine=auto url=https://tracking.searates.com/tracking?type=BL&number=265685902&sealine=auto&api_key=***
+2026-03-09 23:03:55 [INFO] RESPONSE type=BL number=265685902 status=200 content_type=application/json size=62
+2026-03-09 23:03:55 [INFO] API_ERROR type=BL number=265685902 message=API_KEY_LIMIT_REACHED
+2026-03-09 23:03:56 [INFO] REQUEST type=CT number=HMMU9053110 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=HMMU9053110&sealine=auto&api_key=***
+2026-03-09 23:03:56 [INFO] RESPONSE type=CT number=HMMU9053110 status=200 content_type=application/json size=62
+2026-03-09 23:03:56 [INFO] API_ERROR type=CT number=HMMU9053110 message=API_KEY_LIMIT_REACHED
+2026-03-09 23:03:56 [INFO] REQUEST type=CT number=JASC2600747 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=JASC2600747&sealine=auto&api_key=***
+2026-03-09 23:03:57 [INFO] RESPONSE type=CT number=JASC2600747 status=200 content_type=application/json size=62
+2026-03-09 23:03:57 [INFO] API_ERROR type=CT number=JASC2600747 message=API_KEY_LIMIT_REACHED
+2026-03-09 23:03:58 [INFO] REQUEST type=CT number=TCNU7349704 sealine=oney url=https://tracking.searates.com/tracking?type=CT&number=TCNU7349704&sealine=oney&api_key=***
+2026-03-09 23:03:59 [INFO] RESPONSE type=CT number=TCNU7349704 status=200 content_type=application/json size=62
+2026-03-09 23:03:59 [INFO] API_ERROR type=CT number=TCNU7349704 message=API_KEY_LIMIT_REACHED
+2026-03-09 23:03:59 [INFO] REQUEST type=BL number=NOANRJEA6130104V sealine=auto url=https://tracking.searates.com/tracking?type=BL&number=NOANRJEA6130104V&sealine=auto&api_key=***
+2026-03-09 23:03:59 [INFO] RESPONSE type=BL number=NOANRJEA6130104V status=200 content_type=application/json size=65
+2026-03-09 23:03:59 [INFO] API_ERROR type=BL number=NOANRJEA6130104V message=AUTO_CANT_DETECT_SEALINE
+2026-03-09 23:04:01 [INFO] REQUEST type=CT number=HLHU8388692 sealine=hlcu url=https://tracking.searates.com/tracking?type=CT&number=HLHU8388692&sealine=hlcu&api_key=***
+2026-03-09 23:04:01 [INFO] RESPONSE type=CT number=HLHU8388692 status=200 content_type=application/json size=62
+2026-03-09 23:04:01 [INFO] API_ERROR type=CT number=HLHU8388692 message=API_KEY_LIMIT_REACHED
+2026-03-09 23:04:01 [INFO] REQUEST type=BL number=5809JEA sealine=auto url=https://tracking.searates.com/tracking?type=BL&number=5809JEA&sealine=auto&api_key=***
+2026-03-09 23:04:02 [INFO] RESPONSE type=BL number=5809JEA status=200 content_type=application/json size=65
+2026-03-09 23:04:02 [INFO] API_ERROR type=BL number=5809JEA message=AUTO_CANT_DETECT_SEALINE
+2026-03-09 23:04:05 [INFO] REQUEST type=CT number=CSNU5810658 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=CSNU5810658&sealine=auto&api_key=***
+2026-03-09 23:04:05 [INFO] RESPONSE type=CT number=CSNU5810658 status=200 content_type=application/json size=62
+2026-03-09 23:04:05 [INFO] API_ERROR type=CT number=CSNU5810658 message=API_KEY_LIMIT_REACHED
+2026-03-09 23:04:11 [INFO] REQUEST type=BL number=266319365 sealine=auto url=https://tracking.searates.com/tracking?type=BL&number=266319365&sealine=auto&api_key=***
+2026-03-09 23:04:12 [INFO] RESPONSE type=BL number=266319365 status=200 content_type=application/json size=62
+2026-03-09 23:04:12 [INFO] API_ERROR type=BL number=266319365 message=API_KEY_LIMIT_REACHED
+2026-03-09 23:04:14 [INFO] REQUEST type=CT number=FANU5042052 sealine=cmdu url=https://tracking.searates.com/tracking?type=CT&number=FANU5042052&sealine=cmdu&api_key=***
+2026-03-09 23:04:16 [INFO] RESPONSE type=CT number=FANU5042052 status=200 content_type=application/json size=62
+2026-03-09 23:04:16 [INFO] API_ERROR type=CT number=FANU5042052 message=API_KEY_LIMIT_REACHED
+2026-03-09 23:04:16 [INFO] REQUEST type=BL number=WHS2601460 sealine=auto url=https://tracking.searates.com/tracking?type=BL&number=WHS2601460&sealine=auto&api_key=***
+2026-03-09 23:04:17 [INFO] RESPONSE type=BL number=WHS2601460 status=200 content_type=application/json size=65
+2026-03-09 23:04:17 [INFO] API_ERROR type=BL number=WHS2601460 message=AUTO_CANT_DETECT_SEALINE
+2026-03-09 23:04:19 [INFO] REQUEST type=CT number=YMMU6404537 sealine=ymlu url=https://tracking.searates.com/tracking?type=CT&number=YMMU6404537&sealine=ymlu&api_key=***
+2026-03-09 23:04:19 [INFO] RESPONSE type=CT number=YMMU6404537 status=200 content_type=application/json size=62
+2026-03-09 23:04:19 [INFO] API_ERROR type=CT number=YMMU6404537 message=API_KEY_LIMIT_REACHED
+2026-03-09 23:04:20 [INFO] REQUEST type=CT number=TGBU7911241 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=TGBU7911241&sealine=auto&api_key=***
+2026-03-09 23:04:21 [INFO] RESPONSE type=CT number=TGBU7911241 status=200 content_type=application/json size=62
+2026-03-09 23:04:21 [INFO] API_ERROR type=CT number=TGBU7911241 message=API_KEY_LIMIT_REACHED
+2026-03-09 23:04:22 [INFO] REQUEST type=CT number=UETU6739685 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=UETU6739685&sealine=auto&api_key=***
+2026-03-09 23:04:23 [INFO] RESPONSE type=CT number=UETU6739685 status=200 content_type=application/json size=62
+2026-03-09 23:04:23 [INFO] API_ERROR type=CT number=UETU6739685 message=API_KEY_LIMIT_REACHED
+2026-03-09 23:04:27 [INFO] REQUEST type=CT number=TLLU2158202 sealine=maeu url=https://tracking.searates.com/tracking?type=CT&number=TLLU2158202&sealine=maeu&api_key=***
+2026-03-09 23:04:27 [INFO] RESPONSE type=CT number=TLLU2158202 status=200 content_type=application/json size=62
+2026-03-09 23:04:27 [INFO] API_ERROR type=CT number=TLLU2158202 message=API_KEY_LIMIT_REACHED
+2026-03-09 23:04:30 [INFO] REQUEST type=CT number=YMMU6636152 sealine=ymlu url=https://tracking.searates.com/tracking?type=CT&number=YMMU6636152&sealine=ymlu&api_key=***
+2026-03-09 23:04:31 [INFO] RESPONSE type=CT number=YMMU6636152 status=200 content_type=application/json size=62
+2026-03-09 23:04:31 [INFO] API_ERROR type=CT number=YMMU6636152 message=API_KEY_LIMIT_REACHED
+2026-03-09 23:04:31 [INFO] REQUEST type=BL number=BNC26010837 sealine=auto url=https://tracking.searates.com/tracking?type=BL&number=BNC26010837&sealine=auto&api_key=***
+2026-03-09 23:04:31 [INFO] RESPONSE type=BL number=BNC26010837 status=200 content_type=application/json size=65
+2026-03-09 23:04:31 [INFO] API_ERROR type=BL number=BNC26010837 message=AUTO_CANT_DETECT_SEALINE
+2026-03-09 23:04:33 [INFO] REQUEST type=CT number=DPWU2107514 sealine=dpwu url=https://tracking.searates.com/tracking?type=CT&number=DPWU2107514&sealine=dpwu&api_key=***
+2026-03-09 23:04:33 [INFO] RESPONSE type=CT number=DPWU2107514 status=200 content_type=application/json size=62
+2026-03-09 23:04:33 [INFO] API_ERROR type=CT number=DPWU2107514 message=API_KEY_LIMIT_REACHED
+2026-03-09 23:04:33 [INFO] REQUEST type=BL number=HSHSOH2600978 sealine=auto url=https://tracking.searates.com/tracking?type=BL&number=HSHSOH2600978&sealine=auto&api_key=***
+2026-03-09 23:04:35 [INFO] RESPONSE type=BL number=HSHSOH2600978 status=200 content_type=application/json size=65
+2026-03-09 23:04:35 [INFO] API_ERROR type=BL number=HSHSOH2600978 message=AUTO_CANT_DETECT_SEALINE
+2026-03-09 23:04:36 [INFO] REQUEST type=CT number=BSIU2785081 sealine=mscu url=https://tracking.searates.com/tracking?type=CT&number=BSIU2785081&sealine=mscu&api_key=***
+2026-03-09 23:04:37 [INFO] RESPONSE type=CT number=BSIU2785081 status=200 content_type=application/json size=62
+2026-03-09 23:04:37 [INFO] API_ERROR type=CT number=BSIU2785081 message=API_KEY_LIMIT_REACHED
+2026-03-09 23:04:38 [INFO] REQUEST type=CT number=BSTU9128582 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=BSTU9128582&sealine=auto&api_key=***
+2026-03-09 23:04:38 [INFO] RESPONSE type=CT number=BSTU9128582 status=200 content_type=application/json size=62
+2026-03-09 23:04:38 [INFO] API_ERROR type=CT number=BSTU9128582 message=API_KEY_LIMIT_REACHED
+2026-03-09 23:04:40 [INFO] REQUEST type=CT number=BMOU6051521 sealine=mscu url=https://tracking.searates.com/tracking?type=CT&number=BMOU6051521&sealine=mscu&api_key=***
+2026-03-09 23:04:40 [INFO] RESPONSE type=CT number=BMOU6051521 status=200 content_type=application/json size=62
+2026-03-09 23:04:40 [INFO] API_ERROR type=CT number=BMOU6051521 message=API_KEY_LIMIT_REACHED
+2026-03-09 23:04:43 [INFO] REQUEST type=CT number=MSNU5181540 sealine=mscu url=https://tracking.searates.com/tracking?type=CT&number=MSNU5181540&sealine=mscu&api_key=***
+2026-03-09 23:04:46 [INFO] RESPONSE type=CT number=MSNU5181540 status=200 content_type=application/json size=62
+2026-03-09 23:04:46 [INFO] API_ERROR type=CT number=MSNU5181540 message=API_KEY_LIMIT_REACHED
+2026-03-09 23:04:46 [INFO] REQUEST type=BL number=WHS2601636 sealine=auto url=https://tracking.searates.com/tracking?type=BL&number=WHS2601636&sealine=auto&api_key=***
+2026-03-09 23:04:47 [INFO] RESPONSE type=BL number=WHS2601636 status=200 content_type=application/json size=65
+2026-03-09 23:04:47 [INFO] API_ERROR type=BL number=WHS2601636 message=AUTO_CANT_DETECT_SEALINE
+2026-03-09 23:04:48 [INFO] REQUEST type=CT number=CAAU5444183 sealine=cmdu url=https://tracking.searates.com/tracking?type=CT&number=CAAU5444183&sealine=cmdu&api_key=***
+2026-03-09 23:04:49 [INFO] RESPONSE type=CT number=CAAU5444183 status=200 content_type=application/json size=62
+2026-03-09 23:04:49 [INFO] API_ERROR type=CT number=CAAU5444183 message=API_KEY_LIMIT_REACHED
+2026-03-09 23:04:49 [INFO] REQUEST type=BL number=HDHBL2600027 sealine=auto url=https://tracking.searates.com/tracking?type=BL&number=HDHBL2600027&sealine=auto&api_key=***
+2026-03-09 23:04:51 [INFO] RESPONSE type=BL number=HDHBL2600027 status=200 content_type=application/json size=65
+2026-03-09 23:04:51 [INFO] API_ERROR type=BL number=HDHBL2600027 message=AUTO_CANT_DETECT_SEALINE
+2026-03-09 23:04:52 [INFO] REQUEST type=CT number=TGCU2433668 sealine=cmdu url=https://tracking.searates.com/tracking?type=CT&number=TGCU2433668&sealine=cmdu&api_key=***
+2026-03-09 23:04:53 [INFO] RESPONSE type=CT number=TGCU2433668 status=200 content_type=application/json size=62
+2026-03-09 23:04:53 [INFO] API_ERROR type=CT number=TGCU2433668 message=API_KEY_LIMIT_REACHED
+2026-03-09 23:04:54 [INFO] REQUEST type=CT number=TLLU7663090 sealine=maeu url=https://tracking.searates.com/tracking?type=CT&number=TLLU7663090&sealine=maeu&api_key=***
+2026-03-09 23:04:54 [INFO] RESPONSE type=CT number=TLLU7663090 status=200 content_type=application/json size=62
+2026-03-09 23:04:54 [INFO] API_ERROR type=CT number=TLLU7663090 message=API_KEY_LIMIT_REACHED
+2026-03-09 23:04:54 [INFO] REQUEST type=BL number=HQDJEA2600582 sealine=auto url=https://tracking.searates.com/tracking?type=BL&number=HQDJEA2600582&sealine=auto&api_key=***
+2026-03-09 23:04:55 [INFO] RESPONSE type=BL number=HQDJEA2600582 status=200 content_type=application/json size=65
+2026-03-09 23:04:55 [INFO] API_ERROR type=BL number=HQDJEA2600582 message=AUTO_CANT_DETECT_SEALINE
+2026-03-09 23:04:57 [INFO] REQUEST type=CT number=BXAU4536912 sealine=hlcu url=https://tracking.searates.com/tracking?type=CT&number=BXAU4536912&sealine=hlcu&api_key=***
+2026-03-09 23:04:57 [INFO] RESPONSE type=CT number=BXAU4536912 status=200 content_type=application/json size=62
+2026-03-09 23:04:57 [INFO] API_ERROR type=CT number=BXAU4536912 message=API_KEY_LIMIT_REACHED
+2026-03-09 23:04:57 [INFO] REQUEST type=BL number=HQDJEA2600815 sealine=auto url=https://tracking.searates.com/tracking?type=BL&number=HQDJEA2600815&sealine=auto&api_key=***
+2026-03-09 23:04:59 [INFO] RESPONSE type=BL number=HQDJEA2600815 status=200 content_type=application/json size=65
+2026-03-09 23:04:59 [INFO] API_ERROR type=BL number=HQDJEA2600815 message=AUTO_CANT_DETECT_SEALINE
+2026-03-09 23:05:00 [INFO] REQUEST type=CT number=YMLU8569337 sealine=ymlu url=https://tracking.searates.com/tracking?type=CT&number=YMLU8569337&sealine=ymlu&api_key=***
+2026-03-09 23:05:01 [INFO] RESPONSE type=CT number=YMLU8569337 status=200 content_type=application/json size=62
+2026-03-09 23:05:01 [INFO] API_ERROR type=CT number=YMLU8569337 message=API_KEY_LIMIT_REACHED
+2026-03-09 23:05:02 [INFO] REQUEST type=CT number=TDRU0187634 sealine=cmdu url=https://tracking.searates.com/tracking?type=CT&number=TDRU0187634&sealine=cmdu&api_key=***
+2026-03-09 23:05:03 [INFO] RESPONSE type=CT number=TDRU0187634 status=200 content_type=application/json size=62
+2026-03-09 23:05:03 [INFO] API_ERROR type=CT number=TDRU0187634 message=API_KEY_LIMIT_REACHED
+2026-03-09 23:05:04 [INFO] REQUEST type=CT number=NYKU4990404 sealine=oney url=https://tracking.searates.com/tracking?type=CT&number=NYKU4990404&sealine=oney&api_key=***
+2026-03-09 23:05:05 [INFO] RESPONSE type=CT number=NYKU4990404 status=200 content_type=application/json size=62
+2026-03-09 23:05:05 [INFO] API_ERROR type=CT number=NYKU4990404 message=API_KEY_LIMIT_REACHED
+2026-03-09 23:05:06 [INFO] REQUEST type=CT number=TDTU4051155 sealine=cmdu url=https://tracking.searates.com/tracking?type=CT&number=TDTU4051155&sealine=cmdu&api_key=***
+2026-03-09 23:05:07 [INFO] RESPONSE type=CT number=TDTU4051155 status=200 content_type=application/json size=62
+2026-03-09 23:05:07 [INFO] API_ERROR type=CT number=TDTU4051155 message=API_KEY_LIMIT_REACHED
+2026-03-09 23:05:07 [INFO] REQUEST type=CT number=JASC2600589 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=JASC2600589&sealine=auto&api_key=***
+2026-03-09 23:05:07 [INFO] RESPONSE type=CT number=JASC2600589 status=200 content_type=application/json size=62
+2026-03-09 23:05:07 [INFO] API_ERROR type=CT number=JASC2600589 message=API_KEY_LIMIT_REACHED
+2026-03-09 23:05:08 [INFO] REQUEST type=CT number=BXAU4516665 sealine=hlcu url=https://tracking.searates.com/tracking?type=CT&number=BXAU4516665&sealine=hlcu&api_key=***
+2026-03-09 23:05:09 [INFO] RESPONSE type=CT number=BXAU4516665 status=200 content_type=application/json size=62
+2026-03-09 23:05:09 [INFO] API_ERROR type=CT number=BXAU4516665 message=API_KEY_LIMIT_REACHED
+2026-03-09 23:05:09 [INFO] REQUEST type=CT number=JASC2600590 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=JASC2600590&sealine=auto&api_key=***
+2026-03-09 23:05:09 [INFO] RESPONSE type=CT number=JASC2600590 status=200 content_type=application/json size=62
+2026-03-09 23:05:09 [INFO] API_ERROR type=CT number=JASC2600590 message=API_KEY_LIMIT_REACHED
+2026-03-09 23:05:11 [INFO] REQUEST type=CT number=HMMU9053110 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=HMMU9053110&sealine=auto&api_key=***
+2026-03-09 23:05:11 [INFO] RESPONSE type=CT number=HMMU9053110 status=200 content_type=application/json size=62
+2026-03-09 23:05:11 [INFO] API_ERROR type=CT number=HMMU9053110 message=API_KEY_LIMIT_REACHED
+2026-03-09 23:05:11 [INFO] REQUEST type=CT number=JASC2600747 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=JASC2600747&sealine=auto&api_key=***
+2026-03-09 23:05:11 [INFO] RESPONSE type=CT number=JASC2600747 status=200 content_type=application/json size=62
+2026-03-09 23:05:11 [INFO] API_ERROR type=CT number=JASC2600747 message=API_KEY_LIMIT_REACHED
+2026-03-09 23:05:13 [INFO] REQUEST type=CT number=ESDU4055322 sealine=eslg url=https://tracking.searates.com/tracking?type=CT&number=ESDU4055322&sealine=eslg&api_key=***
+2026-03-09 23:05:13 [INFO] RESPONSE type=CT number=ESDU4055322 status=200 content_type=application/json size=62
+2026-03-09 23:05:13 [INFO] API_ERROR type=CT number=ESDU4055322 message=API_KEY_LIMIT_REACHED
+2026-03-09 23:05:15 [INFO] REQUEST type=CT number=DPWU9078758 sealine=dpwu url=https://tracking.searates.com/tracking?type=CT&number=DPWU9078758&sealine=dpwu&api_key=***
+2026-03-09 23:05:15 [INFO] RESPONSE type=CT number=DPWU9078758 status=200 content_type=application/json size=62
+2026-03-09 23:05:15 [INFO] API_ERROR type=CT number=DPWU9078758 message=API_KEY_LIMIT_REACHED
+2026-03-09 23:05:18 [INFO] REQUEST type=CT number=RFSU2003747 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=RFSU2003747&sealine=auto&api_key=***
+2026-03-09 23:05:20 [INFO] RESPONSE type=CT number=RFSU2003747 status=200 content_type=application/json size=62
+2026-03-09 23:05:20 [INFO] API_ERROR type=CT number=RFSU2003747 message=API_KEY_LIMIT_REACHED
+2026-03-09 23:05:20 [INFO] REQUEST type=BL number=DCLMUNJEA260004 sealine=auto url=https://tracking.searates.com/tracking?type=BL&number=DCLMUNJEA260004&sealine=auto&api_key=***
+2026-03-09 23:05:21 [INFO] RESPONSE type=BL number=DCLMUNJEA260004 status=200 content_type=application/json size=65
+2026-03-09 23:05:21 [INFO] API_ERROR type=BL number=DCLMUNJEA260004 message=AUTO_CANT_DETECT_SEALINE
+2026-03-09 23:05:22 [INFO] REQUEST type=CT number=TGBU7911241 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=TGBU7911241&sealine=auto&api_key=***
+2026-03-09 23:05:23 [INFO] RESPONSE type=CT number=TGBU7911241 status=200 content_type=application/json size=62
+2026-03-09 23:05:23 [INFO] API_ERROR type=CT number=TGBU7911241 message=API_KEY_LIMIT_REACHED
+2026-03-09 23:05:24 [INFO] REQUEST type=CT number=FFAU6349203 sealine=cmdu url=https://tracking.searates.com/tracking?type=CT&number=FFAU6349203&sealine=cmdu&api_key=***
+2026-03-09 23:05:24 [INFO] RESPONSE type=CT number=FFAU6349203 status=200 content_type=application/json size=62
+2026-03-09 23:05:24 [INFO] API_ERROR type=CT number=FFAU6349203 message=API_KEY_LIMIT_REACHED
+2026-03-09 23:05:26 [INFO] REQUEST type=BL number=SJEA26020038 sealine=auto url=https://tracking.searates.com/tracking?type=BL&number=SJEA26020038&sealine=auto&api_key=***
+2026-03-09 23:05:27 [INFO] RESPONSE type=BL number=SJEA26020038 status=200 content_type=application/json size=65
+2026-03-09 23:05:27 [INFO] API_ERROR type=BL number=SJEA26020038 message=AUTO_CANT_DETECT_SEALINE
+2026-03-09 23:05:28 [INFO] REQUEST type=CT number=WHSU2085765 sealine=whlc url=https://tracking.searates.com/tracking?type=CT&number=WHSU2085765&sealine=whlc&api_key=***
+2026-03-09 23:05:29 [INFO] RESPONSE type=CT number=WHSU2085765 status=200 content_type=application/json size=62
+2026-03-09 23:05:29 [INFO] API_ERROR type=CT number=WHSU2085765 message=API_KEY_LIMIT_REACHED
+2026-03-09 23:05:30 [INFO] REQUEST type=CT number=NSYU0132437 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=NSYU0132437&sealine=auto&api_key=***
+2026-03-09 23:05:30 [INFO] RESPONSE type=CT number=NSYU0132437 status=200 content_type=application/json size=62
+2026-03-09 23:05:30 [INFO] API_ERROR type=CT number=NSYU0132437 message=API_KEY_LIMIT_REACHED
+2026-03-09 23:05:30 [INFO] REQUEST type=CT number=INOS3460863 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=INOS3460863&sealine=auto&api_key=***
+2026-03-09 23:05:31 [INFO] RESPONSE type=CT number=INOS3460863 status=200 content_type=application/json size=62
+2026-03-09 23:05:31 [INFO] API_ERROR type=CT number=INOS3460863 message=API_KEY_LIMIT_REACHED
+2026-03-09 23:05:32 [INFO] REQUEST type=CT number=HLHU8327589 sealine=hlcu url=https://tracking.searates.com/tracking?type=CT&number=HLHU8327589&sealine=hlcu&api_key=***
+2026-03-09 23:05:33 [INFO] RESPONSE type=CT number=HLHU8327589 status=200 content_type=application/json size=62
+2026-03-09 23:05:33 [INFO] API_ERROR type=CT number=HLHU8327589 message=API_KEY_LIMIT_REACHED
+2026-03-09 23:05:34 [INFO] REQUEST type=CT number=TEWU7473889 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=TEWU7473889&sealine=auto&api_key=***
+2026-03-09 23:05:34 [INFO] RESPONSE type=CT number=TEWU7473889 status=200 content_type=application/json size=62
+2026-03-09 23:05:34 [INFO] API_ERROR type=CT number=TEWU7473889 message=API_KEY_LIMIT_REACHED
+2026-03-09 23:05:34 [INFO] REQUEST type=BL number=MEDUWI139645 sealine=auto url=https://tracking.searates.com/tracking?type=BL&number=MEDUWI139645&sealine=auto&api_key=***
+2026-03-09 23:05:35 [INFO] RESPONSE type=BL number=MEDUWI139645 status=200 content_type=application/json size=62
+2026-03-09 23:05:35 [INFO] API_ERROR type=BL number=MEDUWI139645 message=API_KEY_LIMIT_REACHED
+2026-03-09 23:05:37 [INFO] REQUEST type=CT number=DFSU1029851 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=DFSU1029851&sealine=auto&api_key=***
+2026-03-09 23:05:37 [INFO] RESPONSE type=CT number=DFSU1029851 status=200 content_type=application/json size=62
+2026-03-09 23:05:37 [INFO] API_ERROR type=CT number=DFSU1029851 message=API_KEY_LIMIT_REACHED
+2026-03-09 23:05:37 [INFO] REQUEST type=CT number=EGHU3566000 sealine=eglv url=https://tracking.searates.com/tracking?type=CT&number=EGHU3566000&sealine=eglv&api_key=***
+2026-03-09 23:05:37 [INFO] RESPONSE type=CT number=EGHU3566000 status=200 content_type=application/json size=62
+2026-03-09 23:05:37 [INFO] API_ERROR type=CT number=EGHU3566000 message=API_KEY_LIMIT_REACHED
+2026-03-09 23:05:37 [INFO] REQUEST type=CT number=EGHU3742916 sealine=eglv url=https://tracking.searates.com/tracking?type=CT&number=EGHU3742916&sealine=eglv&api_key=***
+2026-03-09 23:05:38 [INFO] RESPONSE type=CT number=EGHU3742916 status=200 content_type=application/json size=62
+2026-03-09 23:05:38 [INFO] API_ERROR type=CT number=EGHU3742916 message=API_KEY_LIMIT_REACHED
+2026-03-09 23:05:38 [INFO] REQUEST type=CT number=EITU0141511 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=EITU0141511&sealine=auto&api_key=***
+2026-03-09 23:05:38 [INFO] RESPONSE type=CT number=EITU0141511 status=200 content_type=application/json size=62
+2026-03-09 23:05:38 [INFO] API_ERROR type=CT number=EITU0141511 message=API_KEY_LIMIT_REACHED
+2026-03-09 23:05:38 [INFO] REQUEST type=CT number=EITU3095791 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=EITU3095791&sealine=auto&api_key=***
+2026-03-09 23:05:38 [INFO] RESPONSE type=CT number=EITU3095791 status=200 content_type=application/json size=62
+2026-03-09 23:05:38 [INFO] API_ERROR type=CT number=EITU3095791 message=API_KEY_LIMIT_REACHED
+2026-03-09 23:05:38 [INFO] REQUEST type=BL number=NBM6010574 sealine=auto url=https://tracking.searates.com/tracking?type=BL&number=NBM6010574&sealine=auto&api_key=***
+2026-03-09 23:05:39 [INFO] RESPONSE type=BL number=NBM6010574 status=200 content_type=application/json size=65
+2026-03-09 23:05:39 [INFO] API_ERROR type=BL number=NBM6010574 message=AUTO_CANT_DETECT_SEALINE
+2026-03-09 23:05:41 [INFO] REQUEST type=CT number=TXGU7350755 sealine=twcs url=https://tracking.searates.com/tracking?type=CT&number=TXGU7350755&sealine=twcs&api_key=***
+2026-03-09 23:05:41 [INFO] RESPONSE type=CT number=TXGU7350755 status=200 content_type=application/json size=62
+2026-03-09 23:05:41 [INFO] API_ERROR type=CT number=TXGU7350755 message=API_KEY_LIMIT_REACHED
+2026-03-09 23:05:41 [INFO] REQUEST type=CT number=HAMU3497261 sealine=hlcu url=https://tracking.searates.com/tracking?type=CT&number=HAMU3497261&sealine=hlcu&api_key=***
+2026-03-09 23:05:41 [INFO] RESPONSE type=CT number=HAMU3497261 status=200 content_type=application/json size=62
+2026-03-09 23:05:41 [INFO] API_ERROR type=CT number=HAMU3497261 message=API_KEY_LIMIT_REACHED
+2026-03-09 23:05:41 [INFO] REQUEST type=BL number=WHS2601464 sealine=auto url=https://tracking.searates.com/tracking?type=BL&number=WHS2601464&sealine=auto&api_key=***
+2026-03-09 23:05:42 [INFO] RESPONSE type=BL number=WHS2601464 status=200 content_type=application/json size=65
+2026-03-09 23:05:42 [INFO] API_ERROR type=BL number=WHS2601464 message=AUTO_CANT_DETECT_SEALINE
+2026-03-09 23:05:43 [INFO] REQUEST type=CT number=TCLU3870023 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=TCLU3870023&sealine=auto&api_key=***
+2026-03-09 23:05:44 [INFO] RESPONSE type=CT number=TCLU3870023 status=200 content_type=application/json size=62
+2026-03-09 23:05:44 [INFO] API_ERROR type=CT number=TCLU3870023 message=API_KEY_LIMIT_REACHED
+2026-03-09 23:05:45 [INFO] REQUEST type=CT number=FCIU7562130 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=FCIU7562130&sealine=auto&api_key=***
+2026-03-09 23:05:46 [INFO] RESPONSE type=CT number=FCIU7562130 status=200 content_type=application/json size=62
+2026-03-09 23:05:46 [INFO] API_ERROR type=CT number=FCIU7562130 message=API_KEY_LIMIT_REACHED
+2026-03-09 23:05:46 [INFO] REQUEST type=CT number=HAMU1977750 sealine=hlcu url=https://tracking.searates.com/tracking?type=CT&number=HAMU1977750&sealine=hlcu&api_key=***
+2026-03-09 23:05:46 [INFO] RESPONSE type=CT number=HAMU1977750 status=200 content_type=application/json size=62
+2026-03-09 23:05:46 [INFO] API_ERROR type=CT number=HAMU1977750 message=API_KEY_LIMIT_REACHED
+2026-03-09 23:05:48 [INFO] REQUEST type=CT number=CXDU2122457 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=CXDU2122457&sealine=auto&api_key=***
+2026-03-09 23:05:48 [INFO] RESPONSE type=CT number=CXDU2122457 status=200 content_type=application/json size=62
+2026-03-09 23:05:48 [INFO] API_ERROR type=CT number=CXDU2122457 message=API_KEY_LIMIT_REACHED
+2026-03-09 23:05:49 [INFO] REQUEST type=CT number=CAIU9130563 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=CAIU9130563&sealine=auto&api_key=***
+2026-03-09 23:05:50 [INFO] RESPONSE type=CT number=CAIU9130563 status=200 content_type=application/json size=62
+2026-03-09 23:05:50 [INFO] API_ERROR type=CT number=CAIU9130563 message=API_KEY_LIMIT_REACHED
+2026-03-09 23:05:51 [INFO] REQUEST type=CT number=CAIU3311420 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=CAIU3311420&sealine=auto&api_key=***
+2026-03-09 23:05:51 [INFO] RESPONSE type=CT number=CAIU3311420 status=200 content_type=application/json size=62
+2026-03-09 23:05:51 [INFO] API_ERROR type=CT number=CAIU3311420 message=API_KEY_LIMIT_REACHED
+2026-03-09 23:05:53 [INFO] REQUEST type=CT number=CAIU2685359 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=CAIU2685359&sealine=auto&api_key=***
+2026-03-09 23:05:53 [INFO] RESPONSE type=CT number=CAIU2685359 status=200 content_type=application/json size=62
+2026-03-09 23:05:53 [INFO] API_ERROR type=CT number=CAIU2685359 message=API_KEY_LIMIT_REACHED
+2026-03-09 23:05:53 [INFO] REQUEST type=BL number=wcs0204537 sealine=auto url=https://tracking.searates.com/tracking?type=BL&number=wcs0204537&sealine=auto&api_key=***
+2026-03-09 23:05:54 [INFO] RESPONSE type=BL number=wcs0204537 status=200 content_type=application/json size=65
+2026-03-09 23:05:54 [INFO] API_ERROR type=BL number=wcs0204537 message=AUTO_CANT_DETECT_SEALINE
+2026-03-09 23:05:55 [INFO] REQUEST type=CT number=TGBU2284067 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=TGBU2284067&sealine=auto&api_key=***
+2026-03-09 23:05:56 [INFO] RESPONSE type=CT number=TGBU2284067 status=200 content_type=application/json size=62
+2026-03-09 23:05:56 [INFO] API_ERROR type=CT number=TGBU2284067 message=API_KEY_LIMIT_REACHED
+2026-03-09 23:05:57 [INFO] REQUEST type=CT number=EITU0380202 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=EITU0380202&sealine=auto&api_key=***
+2026-03-09 23:05:58 [INFO] RESPONSE type=CT number=EITU0380202 status=200 content_type=application/json size=62
+2026-03-09 23:05:58 [INFO] API_ERROR type=CT number=EITU0380202 message=API_KEY_LIMIT_REACHED
+2026-03-09 23:05:58 [INFO] REQUEST type=BL number=EGLV001600049964 sealine=auto url=https://tracking.searates.com/tracking?type=BL&number=EGLV001600049964&sealine=auto&api_key=***
+2026-03-09 23:05:58 [INFO] RESPONSE type=BL number=EGLV001600049964 status=200 content_type=application/json size=62
+2026-03-09 23:05:58 [INFO] API_ERROR type=BL number=EGLV001600049964 message=API_KEY_LIMIT_REACHED
+2026-03-09 23:06:00 [INFO] REQUEST type=CT number=TEMU0210532 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=TEMU0210532&sealine=auto&api_key=***
+2026-03-09 23:06:00 [INFO] RESPONSE type=CT number=TEMU0210532 status=200 content_type=application/json size=62
+2026-03-09 23:06:00 [INFO] API_ERROR type=CT number=TEMU0210532 message=API_KEY_LIMIT_REACHED
+2026-03-09 23:06:02 [INFO] REQUEST type=BL number=8GLV001600049875 sealine=auto url=https://tracking.searates.com/tracking?type=BL&number=8GLV001600049875&sealine=auto&api_key=***
+2026-03-09 23:06:02 [INFO] RESPONSE type=BL number=8GLV001600049875 status=200 content_type=application/json size=65
+2026-03-09 23:06:02 [INFO] API_ERROR type=BL number=8GLV001600049875 message=AUTO_CANT_DETECT_SEALINE
+2026-03-09 23:06:04 [INFO] REQUEST type=CT number=TGCU2306365 sealine=cmdu url=https://tracking.searates.com/tracking?type=CT&number=TGCU2306365&sealine=cmdu&api_key=***
+2026-03-09 23:06:04 [INFO] RESPONSE type=CT number=TGCU2306365 status=200 content_type=application/json size=62
+2026-03-09 23:06:04 [INFO] API_ERROR type=CT number=TGCU2306365 message=API_KEY_LIMIT_REACHED
+2026-03-09 23:06:06 [INFO] REQUEST type=CT number=FYCU1096903 sealine=auto url=https://tracking.searates.com/tracking?type=CT&number=FYCU1096903&sealine=auto&api_key=***
+2026-03-09 23:06:06 [INFO] RESPONSE type=CT number=FYCU1096903 status=200 content_type=application/json size=62
+2026-03-09 23:06:06 [INFO] API_ERROR type=CT number=FYCU1096903 message=API_KEY_LIMIT_REACHED

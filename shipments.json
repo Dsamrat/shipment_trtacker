@@ -1,0 +1,3099 @@
+{
+  "lastSync": "2026-03-09T23:06:08.174190",
+  "totalFiles": 71,
+  "activeShipments": 69,
+  "archivedCount": 2,
+  "liveTracked": 0,
+  "newCount": 70,
+  "updatedCount": 0,
+  "shipments": [
+    {
+      "id": "9a07b1d7",
+      "supplier": "OLSOON MATERIALS CO.,LIMITED",
+      "goods": "ACRYLIC MIRROR SHEETS\nHS CODE",
+      "blNumber": "HSZJEA2600942",
+      "vessel": "SYDNEY BRIDGE",
+      "containers": [
+        "SKLU1647190"
+      ],
+      "containerType": "1x20GP",
+      "originPort": "Shekou",
+      "originCoords": [
+        22.49,
+        113.87
+      ],
+      "destPort": "Jebel Ali",
+      "destCoords": [
+        25.01,
+        55.06
+      ],
+      "shippedDate": "",
+      "etaDays": 14,
+      "etaDate": "",
+      "etaLive": false,
+      "weight": "12,400 KGS",
+      "volume": "",
+      "hsCode": "3920",
+      "status": "onwater",
+      "arrivedDate": null,
+      "progress": 50,
+      "vesselCoords": [
+        23.75,
+        84.465
+      ],
+      "freight": "Collect",
+      "region": "UAE",
+      "blFile": "2600942H.PDF",
+      "trackingSource": "estimated",
+      "trackingUpdated": null,
+      "lastEvent": "",
+      "lastEventDate": "",
+      "lastEventPort": "",
+      "eventHistory": [],
+      "parsedAt": "2026-03-09T22:55:44.434560"
+    },
+    {
+      "id": "fb3df8b4",
+      "supplier": "20260304163402566",
+      "goods": "cable vith logical",
+      "blNumber": "265184436",
+      "vessel": "ever for misdelive",
+      "containers": [
+        "MRKU9910793"
+      ],
+      "containerType": "1x20GP",
+      "originPort": "",
+      "originCoords": [
+        0,
+        0
+      ],
+      "destPort": "Jebel Ali",
+      "destCoords": [
+        25.01,
+        55.06
+      ],
+      "shippedDate": "",
+      "etaDays": 14,
+      "etaDate": "",
+      "etaLive": false,
+      "weight": "5,718 KGS",
+      "volume": "",
+      "hsCode": "39206100",
+      "status": "onwater",
+      "arrivedDate": null,
+      "progress": 50,
+      "vesselCoords": [
+        12.505,
+        27.53
+      ],
+      "freight": "Prepaid",
+      "region": "UAE",
+      "blFile": "20260304163402566.pdf",
+      "trackingSource": "estimated",
+      "trackingUpdated": null,
+      "lastEvent": "",
+      "lastEventDate": "",
+      "lastEventPort": "",
+      "eventHistory": [],
+      "parsedAt": "2026-03-09T23:01:45.747654"
+    },
+    {
+      "id": "ab24bac6",
+      "supplier": "on entering nto hs contrat does soon fis ov",
+      "goods": "cable with logical r\nPLOT NO",
+      "blNumber": "265685902",
+      "vessel": "BANGKOK EXPRESS",
+      "containers": [
+        "SUDU7662604"
+      ],
+      "containerType": "1x20GP",
+      "originPort": "",
+      "originCoords": [
+        0,
+        0
+      ],
+      "destPort": "Jebel Ali",
+      "destCoords": [
+        25.01,
+        55.06
+      ],
+      "shippedDate": "",
+      "etaDays": 14,
+      "etaDate": "",
+      "etaLive": false,
+      "weight": "6,036 KGS",
+      "volume": "",
+      "hsCode": "39206100",
+      "status": "onwater",
+      "arrivedDate": null,
+      "progress": 50,
+      "vesselCoords": [
+        12.505,
+        27.53
+      ],
+      "freight": "Prepaid",
+      "region": "UAE",
+      "blFile": "20260304172109919.pdf",
+      "trackingSource": "estimated",
+      "trackingUpdated": null,
+      "lastEvent": "",
+      "lastEventDate": "",
+      "lastEventPort": "",
+      "eventHistory": [],
+      "parsedAt": "2026-03-09T23:01:48.840163"
+    },
+    {
+      "id": "18f9999e",
+      "supplier": "HANGZHOU SOYANG TECHNOLOGIES CO., LTD.",
+      "goods": "TEXTILE MEDIA\nSHIPPED ON BOARD\nFEB",
+      "blNumber": "JASC2600747",
+      "vessel": "HMM DAON",
+      "containers": [
+        "HMMU9053110"
+      ],
+      "containerType": "1x45HQ",
+      "originPort": "",
+      "originCoords": [
+        0,
+        0
+      ],
+      "destPort": "Hamad",
+      "destCoords": [
+        25.38,
+        51.55
+      ],
+      "shippedDate": "",
+      "etaDays": 14,
+      "etaDate": "",
+      "etaLive": false,
+      "weight": "25,102 KGS",
+      "volume": "",
+      "hsCode": "",
+      "status": "onwater",
+      "arrivedDate": null,
+      "progress": 50,
+      "vesselCoords": [
+        12.69,
+        25.775
+      ],
+      "freight": "Collect",
+      "region": "Qatar",
+      "blFile": "254213 BL COPY.pdf",
+      "trackingSource": "estimated",
+      "trackingUpdated": null,
+      "lastEvent": "",
+      "lastEventDate": "",
+      "lastEventPort": "",
+      "eventHistory": [],
+      "parsedAt": "2026-03-09T23:01:49.789207"
+    },
+    {
+      "id": "3097b779",
+      "supplier": "SHANGHAI ESIGN INDUSTRY CO.,LTD.",
+      "goods": "FOAM BOARD\nHS",
+      "blNumber": "HSHJEA2600783",
+      "vessel": "ANTWERP BRIDGE",
+      "containers": [
+        "FFAU5642388",
+        "NBYU8295281"
+      ],
+      "containerType": "2x40HQ",
+      "originPort": "Shanghai",
+      "originCoords": [
+        31.23,
+        121.47
+      ],
+      "destPort": "Jebel Ali",
+      "destCoords": [
+        25.01,
+        55.06
+      ],
+      "shippedDate": "2026-02-14",
+      "etaDays": 22,
+      "etaDate": "2026-03-08",
+      "etaLive": false,
+      "weight": "7,876 KGS",
+      "volume": "",
+      "hsCode": "",
+      "status": "arrived",
+      "arrivedDate": "2026-03-08",
+      "progress": 100,
+      "vesselCoords": [
+        25.01,
+        55.06
+      ],
+      "freight": "Collect",
+      "region": "UAE",
+      "blFile": "2600783.PDF",
+      "trackingSource": "estimated",
+      "trackingUpdated": null,
+      "lastEvent": "",
+      "lastEventDate": "",
+      "lastEventPort": "",
+      "eventHistory": [],
+      "parsedAt": "2026-03-09T23:01:50.841279"
+    },
+    {
+      "id": "0fcf14c9",
+      "supplier": "BLUE RHINE GENERALTRADING LLC",
+      "goods": "TEXTILE MEDIA",
+      "blNumber": "NOANRJEA6130104V",
+      "vessel": "MSC ILENIA /GL604E A",
+      "containers": [
+        "TCNU7349704"
+      ],
+      "containerType": "1x20GP",
+      "originPort": "",
+      "originCoords": [
+        0,
+        0
+      ],
+      "destPort": "Jebel Ali",
+      "destCoords": [
+        25.01,
+        55.06
+      ],
+      "shippedDate": "",
+      "etaDays": 14,
+      "etaDate": "",
+      "etaLive": false,
+      "weight": "1,600 KGS",
+      "volume": "",
+      "hsCode": "5903200000",
+      "status": "onwater",
+      "arrivedDate": null,
+      "progress": 50,
+      "vesselCoords": [
+        12.505,
+        27.53
+      ],
+      "freight": "Collect",
+      "region": "UAE",
+      "blFile": "2BE26021033-20HB121443INAKI.pdf",
+      "trackingSource": "estimated",
+      "trackingUpdated": null,
+      "lastEvent": "",
+      "lastEventDate": "",
+      "lastEventPort": "",
+      "eventHistory": [],
+      "parsedAt": "2026-03-09T23:01:51.839879"
+    },
+    {
+      "id": "1add9ff9",
+      "supplier": "BILL OF LADING FCI\nCHANGZHOU HAWK DISPLAY SYSTEM CO., LTD. E",
+      "goods": "General Cargo",
+      "blNumber": "5809JEA",
+      "vessel": "—",
+      "containers": [
+        "HLHU8388692"
+      ],
+      "containerType": "1x40HQ",
+      "originPort": "",
+      "originCoords": [
+        0,
+        0
+      ],
+      "destPort": "Jebel Ali",
+      "destCoords": [
+        25.01,
+        55.06
+      ],
+      "shippedDate": "",
+      "etaDays": 14,
+      "etaDate": "",
+      "etaLive": false,
+      "weight": "1,074 KGS",
+      "volume": "",
+      "hsCode": "",
+      "status": "onwater",
+      "arrivedDate": null,
+      "progress": 50,
+      "vesselCoords": [
+        12.505,
+        27.53
+      ],
+      "freight": "Collect",
+      "region": "Qatar",
+      "blFile": "5809JEA.pdf",
+      "trackingSource": "estimated",
+      "trackingUpdated": null,
+      "lastEvent": "",
+      "lastEventDate": "",
+      "lastEventPort": "",
+      "eventHistory": [],
+      "parsedAt": "2026-03-09T23:01:52.791235"
+    },
+    {
+      "id": "1a96bc53",
+      "supplier": "OCEAN BI LL OF LADI NG B L No",
+      "goods": "ADHESIVE PAPER\nHS CODE",
+      "blNumber": "SHIPPED",
+      "vessel": "Port of loading EMAIL",
+      "containers": [],
+      "containerType": "1x40HQ",
+      "originPort": "",
+      "originCoords": [
+        0,
+        0
+      ],
+      "destPort": "Jebel Ali",
+      "destCoords": [
+        25.01,
+        55.06
+      ],
+      "shippedDate": "",
+      "etaDays": 14,
+      "etaDate": "",
+      "etaLive": false,
+      "weight": "1,503,000 KGS",
+      "volume": "",
+      "hsCode": "4811",
+      "status": "onwater",
+      "arrivedDate": null,
+      "progress": 50,
+      "vesselCoords": [
+        12.505,
+        27.53
+      ],
+      "freight": "Collect",
+      "region": "UAE",
+      "blFile": "5dea23a6-d84a-4908-9d09-9c571a387934.pdf",
+      "trackingSource": "estimated",
+      "trackingUpdated": null,
+      "lastEvent": "",
+      "lastEventDate": "",
+      "lastEventPort": "",
+      "eventHistory": [],
+      "parsedAt": "2026-03-09T23:01:53.755876"
+    },
+    {
+      "id": "53671b79",
+      "supplier": "Changzhou Youni Lighting Technology Co.,Ltd",
+      "goods": "BOARD\nCoble or\nB",
+      "blNumber": "NuMBER",
+      "vessel": "PORT OF LOADING CONTAINER NUMBERS\nCS",
+      "containers": [
+        "CSNU5810658"
+      ],
+      "containerType": "1x40HQ",
+      "originPort": "",
+      "originCoords": [
+        0,
+        0
+      ],
+      "destPort": "Jebel Ali",
+      "destCoords": [
+        25.01,
+        55.06
+      ],
+      "shippedDate": "",
+      "etaDays": 14,
+      "etaDate": "",
+      "etaLive": false,
+      "weight": "84 KGS",
+      "volume": "",
+      "hsCode": "",
+      "status": "onwater",
+      "arrivedDate": null,
+      "progress": 50,
+      "vesselCoords": [
+        12.505,
+        27.53
+      ],
+      "freight": "Prepaid",
+      "region": "Qatar",
+      "blFile": "93820001.pdf",
+      "trackingSource": "estimated",
+      "trackingUpdated": null,
+      "lastEvent": "",
+      "lastEventDate": "",
+      "lastEventPort": "",
+      "eventHistory": [],
+      "parsedAt": "2026-03-09T23:01:56.060849"
+    },
+    {
+      "id": "58581e10",
+      "supplier": "ASTARI BMOU5537530",
+      "goods": "ACRYLIC SHEETS\nSHIPMENT",
+      "blNumber": "Shipper",
+      "vessel": "NAME",
+      "containers": [],
+      "containerType": "—",
+      "originPort": "Jakarta",
+      "originCoords": [
+        -6.1,
+        106.88
+      ],
+      "destPort": "Jebel Ali",
+      "destCoords": [
+        25.01,
+        55.06
+      ],
+      "shippedDate": "",
+      "etaDays": 14,
+      "etaDate": "",
+      "etaLive": false,
+      "weight": "—",
+      "volume": "",
+      "hsCode": "39205100",
+      "status": "onwater",
+      "arrivedDate": null,
+      "progress": 50,
+      "vesselCoords": [
+        9.455,
+        80.97
+      ],
+      "freight": "Prepaid",
+      "region": "UAE",
+      "blFile": "ASTARI BMOU5537530.pdf",
+      "trackingSource": "estimated",
+      "trackingUpdated": null,
+      "lastEvent": "",
+      "lastEventDate": "",
+      "lastEventPort": "",
+      "eventHistory": [],
+      "parsedAt": "2026-03-09T23:01:58.712221"
+    },
+    {
+      "id": "85804879",
+      "supplier": "ASTARI UETU5434573",
+      "goods": "ACRYLIC SHEETS\nSHIPMENT",
+      "blNumber": "Multimodal",
+      "vessel": "NAME",
+      "containers": [],
+      "containerType": "2x40HQ",
+      "originPort": "Dubai",
+      "originCoords": [
+        25.27,
+        55.3
+      ],
+      "destPort": "Jebel Ali",
+      "destCoords": [
+        25.01,
+        55.06
+      ],
+      "shippedDate": "",
+      "etaDays": 22,
+      "etaDate": "",
+      "etaLive": false,
+      "weight": "2,997,622 KGS",
+      "volume": "",
+      "hsCode": "39205100",
+      "status": "onwater",
+      "arrivedDate": null,
+      "progress": 50,
+      "vesselCoords": [
+        25.14,
+        55.18
+      ],
+      "freight": "Prepaid",
+      "region": "Oman",
+      "blFile": "ASTARI UETU5434573.pdf",
+      "trackingSource": "estimated",
+      "trackingUpdated": null,
+      "lastEvent": "",
+      "lastEventDate": "",
+      "lastEventPort": "",
+      "eventHistory": [],
+      "parsedAt": "2026-03-09T23:02:01.409223"
+    },
+    {
+      "id": "6c41cccd",
+      "supplier": "UPM RAFLATAC OY",
+      "goods": "ADHESIVE LAMINATES",
+      "blNumber": "Shipper",
+      "vessel": "Port of Transshipment\nTAYMA EXPRESS",
+      "containers": [],
+      "containerType": "—",
+      "originPort": "",
+      "originCoords": [
+        0,
+        0
+      ],
+      "destPort": "Jebel Ali",
+      "destCoords": [
+        25.01,
+        55.06
+      ],
+      "shippedDate": "",
+      "etaDays": 14,
+      "etaDate": "",
+      "etaLive": false,
+      "weight": "—",
+      "volume": "",
+      "hsCode": "39199080",
+      "status": "onwater",
+      "arrivedDate": null,
+      "progress": 50,
+      "vesselCoords": [
+        12.505,
+        27.53
+      ],
+      "freight": "Prepaid",
+      "region": "Oman",
+      "blFile": "BAL SWB Specimen3191148470204486207.PDF",
+      "trackingSource": "estimated",
+      "trackingUpdated": null,
+      "lastEvent": "",
+      "lastEventDate": "",
+      "lastEventPort": "",
+      "eventHistory": [],
+      "parsedAt": "2026-03-09T23:02:03.890105"
+    },
+    {
+      "id": "cbd06db5",
+      "supplier": "on entering int this contract des soon hs ovn behalf and as",
+      "goods": "cable with logical\nPLOT NO",
+      "blNumber": "266319365",
+      "vessel": "AL ZUBARA",
+      "containers": [],
+      "containerType": "—",
+      "originPort": "",
+      "originCoords": [
+        0,
+        0
+      ],
+      "destPort": "Jebel Ali",
+      "destCoords": [
+        25.01,
+        55.06
+      ],
+      "shippedDate": "",
+      "etaDays": 14,
+      "etaDate": "",
+      "etaLive": false,
+      "weight": "5,064,525 KGS",
+      "volume": "",
+      "hsCode": "39206100",
+      "status": "onwater",
+      "arrivedDate": null,
+      "progress": 50,
+      "vesselCoords": [
+        12.505,
+        27.53
+      ],
+      "freight": "Prepaid",
+      "region": "UAE",
+      "blFile": "bl 266319365.pdf",
+      "trackingSource": "estimated",
+      "trackingUpdated": null,
+      "lastEvent": "",
+      "lastEventDate": "",
+      "lastEventPort": "",
+      "eventHistory": [],
+      "parsedAt": "2026-03-09T23:02:07.482591"
+    },
+    {
+      "id": "7d1590ee",
+      "supplier": "S LOAD & COUNT & SEAL S.T.C.",
+      "goods": "FOAM BOARD\nCONTAINER",
+      "blNumber": "WHS2601460",
+      "vessel": "—",
+      "containers": [
+        "FANU5042052"
+      ],
+      "containerType": "1x20GP",
+      "originPort": "",
+      "originCoords": [
+        0,
+        0
+      ],
+      "destPort": "Jebel Ali",
+      "destCoords": [
+        25.01,
+        55.06
+      ],
+      "shippedDate": "",
+      "etaDays": 14,
+      "etaDate": "",
+      "etaLive": false,
+      "weight": "4,726 KGS",
+      "volume": "",
+      "hsCode": "",
+      "status": "onwater",
+      "arrivedDate": null,
+      "progress": 50,
+      "vesselCoords": [
+        12.505,
+        27.53
+      ],
+      "freight": "Collect",
+      "region": "Kuwait",
+      "blFile": "BL COPY-ETD FEB 2.pdf",
+      "trackingSource": "estimated",
+      "trackingUpdated": null,
+      "lastEvent": "",
+      "lastEventDate": "",
+      "lastEventPort": "",
+      "eventHistory": [],
+      "parsedAt": "2026-03-09T23:02:09.044313"
+    },
+    {
+      "id": "69df9035",
+      "supplier": "JINAN MAXICAM CNC TECHNOLOGY CO., LTD.",
+      "goods": "General Cargo",
+      "blNumber": "QINGDAO",
+      "vessel": "—",
+      "containers": [
+        "YMMU6404537"
+      ],
+      "containerType": "1x40HQ",
+      "originPort": "",
+      "originCoords": [
+        0,
+        0
+      ],
+      "destPort": "Jebel Ali",
+      "destCoords": [
+        25.01,
+        55.06
+      ],
+      "shippedDate": "",
+      "etaDays": 14,
+      "etaDate": "",
+      "etaLive": false,
+      "weight": "3,900 KGS",
+      "volume": "",
+      "hsCode": "",
+      "status": "onwater",
+      "arrivedDate": null,
+      "progress": 50,
+      "vesselCoords": [
+        12.505,
+        27.53
+      ],
+      "freight": "Collect",
+      "region": "Qatar",
+      "blFile": "BL DRAFT-HYSF260126605.pdf",
+      "trackingSource": "estimated",
+      "trackingUpdated": null,
+      "lastEvent": "",
+      "lastEventDate": "",
+      "lastEventPort": "",
+      "eventHistory": [],
+      "parsedAt": "2026-03-09T23:02:10.097257"
+    },
+    {
+      "id": "ce311817",
+      "supplier": "JOHAN FREIGHT FORWARDER CO., LTD.",
+      "goods": "TEXTILE BACKLIT\nWS CODE",
+      "blNumber": "ZHEJIANG",
+      "vessel": "Port of loading\nWAN HA",
+      "containers": [
+        "TGBU7911241"
+      ],
+      "containerType": "1x20GP",
+      "originPort": "",
+      "originCoords": [
+        0,
+        0
+      ],
+      "destPort": "Jebel Ali",
+      "destCoords": [
+        25.01,
+        55.06
+      ],
+      "shippedDate": "",
+      "etaDays": 14,
+      "etaDate": "",
+      "etaLive": false,
+      "weight": "3,172 KGS",
+      "volume": "",
+      "hsCode": "",
+      "status": "onwater",
+      "arrivedDate": null,
+      "progress": 50,
+      "vesselCoords": [
+        12.505,
+        27.53
+      ],
+      "freight": "Prepaid",
+      "region": "Kuwait",
+      "blFile": "BL GLJA251032-2.pdf",
+      "trackingSource": "estimated",
+      "trackingUpdated": null,
+      "lastEvent": "",
+      "lastEventDate": "",
+      "lastEventPort": "",
+      "eventHistory": [],
+      "parsedAt": "2026-03-09T23:02:14.155658"
+    },
+    {
+      "id": "39e15254",
+      "supplier": "VOMIT TOT I ee",
+      "goods": "ACRYLIC SHEET\n\n(POLYMETHYLMETHACRYLATE)\nContainer No",
+      "blNumber": "Shipper",
+      "vessel": "G05W Port of Loading",
+      "containers": [
+        "UETU6739685"
+      ],
+      "containerType": "1x40HQ",
+      "originPort": "Shanghai",
+      "originCoords": [
+        31.23,
+        121.47
+      ],
+      "destPort": "Jebel Ali",
+      "destCoords": [
+        25.01,
+        55.06
+      ],
+      "shippedDate": "",
+      "etaDays": 22,
+      "etaDate": "",
+      "etaLive": false,
+      "weight": "26,300 KGS",
+      "volume": "",
+      "hsCode": "",
+      "status": "onwater",
+      "arrivedDate": null,
+      "progress": 50,
+      "vesselCoords": [
+        28.12,
+        88.265
+      ],
+      "freight": "Collect",
+      "region": "UAE",
+      "blFile": "BL SCANDED.pdf",
+      "trackingSource": "estimated",
+      "trackingUpdated": null,
+      "lastEvent": "",
+      "lastEventDate": "",
+      "lastEventPort": "",
+      "eventHistory": [],
+      "parsedAt": "2026-03-09T23:02:16.505940"
+    },
+    {
+      "id": "27b1326a",
+      "supplier": "and the weight, measure, quantity,",
+      "goods": "ADHESIVE PAPER\nHS",
+      "blNumber": "Shipper",
+      "vessel": "Port of loading\nMSC KANOKO",
+      "containers": [],
+      "containerType": "1x40HQ",
+      "originPort": "",
+      "originCoords": [
+        0,
+        0
+      ],
+      "destPort": "Jebel Ali",
+      "destCoords": [
+        25.01,
+        55.06
+      ],
+      "shippedDate": "",
+      "etaDays": 14,
+      "etaDate": "",
+      "etaLive": false,
+      "weight": "1,503,000 KGS",
+      "volume": "",
+      "hsCode": "",
+      "status": "onwater",
+      "arrivedDate": null,
+      "progress": 50,
+      "vesselCoords": [
+        12.505,
+        27.53
+      ],
+      "freight": "Collect",
+      "region": "UAE",
+      "blFile": "BOABSJEA01658.pdf",
+      "trackingSource": "estimated",
+      "trackingUpdated": null,
+      "lastEvent": "",
+      "lastEventDate": "",
+      "lastEventPort": "",
+      "eventHistory": [],
+      "parsedAt": "2026-03-09T23:02:17.477431"
+    },
+    {
+      "id": "988d20a0",
+      "supplier": "CHANGZHOU YOUNI LIGHTING TECHNOLOGY CO.,LTD",
+      "goods": "General Cargo",
+      "blNumber": "SHANGHAI",
+      "vessel": "—",
+      "containers": [],
+      "containerType": "—",
+      "originPort": "",
+      "originCoords": [
+        0,
+        0
+      ],
+      "destPort": "Jebel Ali",
+      "destCoords": [
+        25.01,
+        55.06
+      ],
+      "shippedDate": "",
+      "etaDays": 14,
+      "etaDate": "",
+      "etaLive": false,
+      "weight": "2,604 KGS",
+      "volume": "",
+      "hsCode": "",
+      "status": "onwater",
+      "arrivedDate": null,
+      "progress": 50,
+      "vesselCoords": [
+        12.505,
+        27.53
+      ],
+      "freight": "Collect",
+      "region": "UAE",
+      "blFile": "CD260200086_JETWAY_ORIGINAL (1).pdf",
+      "trackingSource": "estimated",
+      "trackingUpdated": null,
+      "lastEvent": "",
+      "lastEventDate": "",
+      "lastEventPort": "",
+      "eventHistory": [],
+      "parsedAt": "2026-03-09T23:02:18.862294"
+    },
+    {
+      "id": "ed88086c",
+      "supplier": "BLUE RHINE GENERAL TRADING CO. WLL i",
+      "goods": "ACRYLIC SHEETS",
+      "blNumber": "CE260091 Kuwait",
+      "vessel": "Voyage",
+      "containers": [
+        "TLLU2158202"
+      ],
+      "containerType": "1x20GP",
+      "originPort": "",
+      "originCoords": [
+        0,
+        0
+      ],
+      "destPort": "Jebel Ali",
+      "destCoords": [
+        25.01,
+        55.06
+      ],
+      "shippedDate": "",
+      "etaDays": 14,
+      "etaDate": "",
+      "etaLive": false,
+      "weight": "10,873 KGS",
+      "volume": "",
+      "hsCode": "39205119",
+      "status": "onwater",
+      "arrivedDate": null,
+      "progress": 50,
+      "vesselCoords": [
+        12.505,
+        27.53
+      ],
+      "freight": "Prepaid",
+      "region": "Kuwait",
+      "blFile": "CE260091 Kuwait.pdf",
+      "trackingSource": "estimated",
+      "trackingUpdated": null,
+      "lastEvent": "",
+      "lastEventDate": "",
+      "lastEventPort": "",
+      "eventHistory": [],
+      "parsedAt": "2026-03-09T23:02:21.187648"
+    },
+    {
+      "id": "8cfb51eb",
+      "supplier": "BLUE RHINE TRADING 1",
+      "goods": "ACRYLIC SHEETS",
+      "blNumber": "CE260092 Qatar BL",
+      "vessel": "HMM GARNET V",
+      "containers": [],
+      "containerType": "1x40HQ",
+      "originPort": "Hamad",
+      "originCoords": [
+        25.38,
+        51.55
+      ],
+      "destPort": "Jebel Ali",
+      "destCoords": [
+        25.01,
+        55.06
+      ],
+      "shippedDate": "",
+      "etaDays": 22,
+      "etaDate": "",
+      "etaLive": false,
+      "weight": "23,644 KGS",
+      "volume": "",
+      "hsCode": "39205119",
+      "status": "onwater",
+      "arrivedDate": null,
+      "progress": 50,
+      "vesselCoords": [
+        25.195,
+        53.305
+      ],
+      "freight": "Prepaid",
+      "region": "Qatar",
+      "blFile": "CE260092 Qatar BL.pdf",
+      "trackingSource": "estimated",
+      "trackingUpdated": null,
+      "lastEvent": "",
+      "lastEventDate": "",
+      "lastEventPort": "",
+      "eventHistory": [],
+      "parsedAt": "2026-03-09T23:02:23.468827"
+    },
+    {
+      "id": "ec9ab74c",
+      "supplier": "and the weight, measure, quantity, condition, contents and",
+      "goods": "ACRYLIC SHEETS\nHS CODE",
+      "blNumber": "SE2602-0711-01A-F",
+      "vessel": "N0. PORT OF DISCHARGE PLACE OF DELIV",
+      "containers": [
+        "UETU5374772"
+      ],
+      "containerType": "1x40HQ",
+      "originPort": "",
+      "originCoords": [
+        0,
+        0
+      ],
+      "destPort": "Jebel Ali",
+      "destCoords": [
+        25.01,
+        55.06
+      ],
+      "shippedDate": "2026-02-10",
+      "etaDays": 14,
+      "etaDate": "2026-02-24",
+      "etaLive": false,
+      "weight": "26,199 KGS",
+      "volume": "",
+      "hsCode": "392051",
+      "status": "arrived",
+      "arrivedDate": "2026-02-24",
+      "progress": 100,
+      "vesselCoords": [
+        25.01,
+        55.06
+      ],
+      "freight": "Collect",
+      "region": "UAE",
+      "blFile": "Draft_SE2602-0711-01A-F.PDF",
+      "trackingSource": "estimated",
+      "trackingUpdated": null,
+      "lastEvent": "",
+      "lastEventDate": "",
+      "lastEventPort": "",
+      "eventHistory": [],
+      "parsedAt": "2026-03-09T23:02:24.677137"
+    },
+    {
+      "id": "6c308e59",
+      "supplier": "BLUE RHINE TRADING FOR ADVERTISING MATERIALS WLL",
+      "goods": "ACRYLIC SHEET\nSHIPPED ON BOARD",
+      "blNumber": "BNC26010837",
+      "vessel": "—",
+      "containers": [
+        "YMMU6636152"
+      ],
+      "containerType": "1x40HQ",
+      "originPort": "",
+      "originCoords": [
+        0,
+        0
+      ],
+      "destPort": "Jebel Ali",
+      "destCoords": [
+        25.01,
+        55.06
+      ],
+      "shippedDate": "",
+      "etaDays": 14,
+      "etaDate": "",
+      "etaLive": false,
+      "weight": "26,294 KGS",
+      "volume": "",
+      "hsCode": "",
+      "status": "onwater",
+      "arrivedDate": null,
+      "progress": 50,
+      "vesselCoords": [
+        12.505,
+        27.53
+      ],
+      "freight": "Collect",
+      "region": "Qatar",
+      "blFile": "FCL提单COPY_FMS_BNC26010837.PDF",
+      "trackingSource": "estimated",
+      "trackingUpdated": null,
+      "lastEvent": "",
+      "lastEventDate": "",
+      "lastEventPort": "",
+      "eventHistory": [],
+      "parsedAt": "2026-03-09T23:02:26.130391"
+    },
+    {
+      "id": "bd894094",
+      "supplier": "SHANGHAI FLY INTERNATIONAL TRADE CO.,LTD.",
+      "goods": "General Cargo",
+      "blNumber": "HSHSOH2600978",
+      "vessel": "CELSIUS ESSEN",
+      "containers": [
+        "DPWU2107514"
+      ],
+      "containerType": "1x20GP",
+      "originPort": "Shanghai",
+      "originCoords": [
+        31.23,
+        121.47
+      ],
+      "destPort": "Sohar",
+      "destCoords": [
+        24.36,
+        56.74
+      ],
+      "shippedDate": "2026-02-24",
+      "etaDays": 22,
+      "etaDate": "2026-03-18",
+      "etaLive": false,
+      "weight": "12,631 KGS",
+      "volume": "",
+      "hsCode": "39199090",
+      "status": "onwater",
+      "arrivedDate": null,
+      "progress": 59,
+      "vesselCoords": [
+        27.1767,
+        83.2793
+      ],
+      "freight": "Collect",
+      "region": "Oman",
+      "blFile": "FLY BL.PDF",
+      "trackingSource": "estimated",
+      "trackingUpdated": null,
+      "lastEvent": "",
+      "lastEventDate": "",
+      "lastEventPort": "",
+      "eventHistory": [],
+      "parsedAt": "2026-03-09T23:02:27.148726"
+    },
+    {
+      "id": "fc0a8892",
+      "supplier": "BLUE RHINE GENERAL TRADING LLC – SULTANATE OF OMAN",
+      "goods": "ALUMINUM DISPLAY STAND\nCONTAINER",
+      "blNumber": "FTL26020308 HBL (WD)",
+      "vessel": "—",
+      "containers": [
+        "BSIU2785081"
+      ],
+      "containerType": "1x20GP",
+      "originPort": "",
+      "originCoords": [
+        0,
+        0
+      ],
+      "destPort": "Jebel Ali",
+      "destCoords": [
+        25.01,
+        55.06
+      ],
+      "shippedDate": "",
+      "etaDays": 14,
+      "etaDate": "",
+      "etaLive": false,
+      "weight": "6,531 KGS",
+      "volume": "",
+      "hsCode": "",
+      "status": "onwater",
+      "arrivedDate": null,
+      "progress": 50,
+      "vesselCoords": [
+        12.505,
+        27.53
+      ],
+      "freight": "Collect",
+      "region": "Oman",
+      "blFile": "FTL26020308 HBL (WD).pdf",
+      "trackingSource": "estimated",
+      "trackingUpdated": null,
+      "lastEvent": "",
+      "lastEventDate": "",
+      "lastEventPort": "",
+      "eventHistory": [],
+      "parsedAt": "2026-03-09T23:02:28.732894"
+    },
+    {
+      "id": "8ab24f1a",
+      "supplier": "ZHEJIANG GANGLONG NEW MATERIAL CO., LTD",
+      "goods": "PVC BANNER\nINCOTERM",
+      "blNumber": "HSHJEA2600530",
+      "vessel": "ESL SANA 02605",
+      "containers": [
+        "ESDU4254941"
+      ],
+      "containerType": "1x40HQ",
+      "originPort": "",
+      "originCoords": [
+        0,
+        0
+      ],
+      "destPort": "Jebel Ali",
+      "destCoords": [
+        25.01,
+        55.06
+      ],
+      "shippedDate": "2026-02-08",
+      "etaDays": 14,
+      "etaDate": "2026-02-22",
+      "etaLive": false,
+      "weight": "25,846 KGS",
+      "volume": "",
+      "hsCode": "59031000",
+      "status": "arrived",
+      "arrivedDate": "2026-02-22",
+      "progress": 100,
+      "vesselCoords": [
+        25.01,
+        55.06
+      ],
+      "freight": "Collect",
+      "region": "UAE",
+      "blFile": "GANGLONG.PDF",
+      "trackingSource": "estimated",
+      "trackingUpdated": null,
+      "lastEvent": "",
+      "lastEventDate": "",
+      "lastEventPort": "",
+      "eventHistory": [],
+      "parsedAt": "2026-03-09T23:02:29.816329"
+    },
+    {
+      "id": "52c19430",
+      "supplier": "u\nGREAT COMPUTER CORPORATION",
+      "goods": "General Cargo",
+      "blNumber": "NotiyPaty",
+      "vessel": "Port of loading\nESL. NHAVA SHEVA",
+      "containers": [
+        "BSTU9128582"
+      ],
+      "containerType": "1x20GP",
+      "originPort": "",
+      "originCoords": [
+        0,
+        0
+      ],
+      "destPort": "Jebel Ali",
+      "destCoords": [
+        25.01,
+        55.06
+      ],
+      "shippedDate": "",
+      "etaDays": 14,
+      "etaDate": "",
+      "etaLive": false,
+      "weight": "370 KGS",
+      "volume": "",
+      "hsCode": "",
+      "status": "onwater",
+      "arrivedDate": null,
+      "progress": 50,
+      "vesselCoords": [
+        12.505,
+        27.53
+      ],
+      "freight": "Collect",
+      "region": "Oman",
+      "blFile": "GCC.pdf",
+      "trackingSource": "estimated",
+      "trackingUpdated": null,
+      "lastEvent": "",
+      "lastEventDate": "",
+      "lastEventPort": "",
+      "eventHistory": [],
+      "parsedAt": "2026-03-09T23:02:31.737286"
+    },
+    {
+      "id": "4aab688c",
+      "supplier": "ZHEJIANG HAILIDE NEW COMPOSITE MATERIAL CO. ,\nLTD",
+      "goods": "SOLVENT MEDIA\nHS CODE",
+      "blNumber": "HSHJEA2600422",
+      "vessel": "ESL SANA 02605",
+      "containers": [
+        "ESDU4268858",
+        "TCNU4093500"
+      ],
+      "containerType": "2x40HQ",
+      "originPort": "",
+      "originCoords": [
+        0,
+        0
+      ],
+      "destPort": "Jebel Ali",
+      "destCoords": [
+        25.01,
+        55.06
+      ],
+      "shippedDate": "2026-02-08",
+      "etaDays": 14,
+      "etaDate": "2026-02-22",
+      "etaLive": false,
+      "weight": "52,400 KGS",
+      "volume": "",
+      "hsCode": "59031000",
+      "status": "arrived",
+      "arrivedDate": "2026-02-22",
+      "progress": 100,
+      "vesselCoords": [
+        25.01,
+        55.06
+      ],
+      "freight": "Collect",
+      "region": "UAE",
+      "blFile": "HAILIDE.PDF",
+      "trackingSource": "estimated",
+      "trackingUpdated": null,
+      "lastEvent": "",
+      "lastEventDate": "",
+      "lastEventPort": "",
+      "eventHistory": [],
+      "parsedAt": "2026-03-09T23:02:32.720640"
+    },
+    {
+      "id": "59b7e68c",
+      "supplier": "Load and Count",
+      "goods": "PVC SELF ADHESIVE VINYL\nCONTAINER SEALS TYPE WEIGHT V",
+      "blNumber": "HANKER MA25-241",
+      "vessel": "—",
+      "containers": [
+        "ESDU1301021"
+      ],
+      "containerType": "1x20GP",
+      "originPort": "",
+      "originCoords": [
+        0,
+        0
+      ],
+      "destPort": "Jebel Ali",
+      "destCoords": [
+        25.01,
+        55.06
+      ],
+      "shippedDate": "2026-02-08",
+      "etaDays": 14,
+      "etaDate": "2026-02-22",
+      "etaLive": false,
+      "weight": "15,792 KGS",
+      "volume": "",
+      "hsCode": "",
+      "status": "arrived",
+      "arrivedDate": "2026-02-22",
+      "progress": 100,
+      "vesselCoords": [
+        25.01,
+        55.06
+      ],
+      "freight": "Collect",
+      "region": "Oman",
+      "blFile": "HANKER MA25-241.pdf",
+      "trackingSource": "estimated",
+      "trackingUpdated": null,
+      "lastEvent": "",
+      "lastEventDate": "",
+      "lastEventPort": "",
+      "eventHistory": [],
+      "parsedAt": "2026-03-09T23:02:34.002536"
+    },
+    {
+      "id": "83ab892d",
+      "supplier": "and the weight, measure,",
+      "goods": "General Cargo",
+      "blNumber": "JIANGSU",
+      "vessel": "otherwise stated below",
+      "containers": [
+        "BMOU6051521"
+      ],
+      "containerType": "1x40HQ",
+      "originPort": "",
+      "originCoords": [
+        0,
+        0
+      ],
+      "destPort": "Jebel Ali",
+      "destCoords": [
+        25.01,
+        55.06
+      ],
+      "shippedDate": "",
+      "etaDays": 14,
+      "etaDate": "",
+      "etaLive": false,
+      "weight": "8,300 KGS",
+      "volume": "",
+      "hsCode": "",
+      "status": "onwater",
+      "arrivedDate": null,
+      "progress": 50,
+      "vesselCoords": [
+        12.505,
+        27.53
+      ],
+      "freight": "Prepaid",
+      "region": "UAE",
+      "blFile": "HBL COPY_YSGSN260201899.pdf",
+      "trackingSource": "estimated",
+      "trackingUpdated": null,
+      "lastEvent": "",
+      "lastEventDate": "",
+      "lastEventPort": "",
+      "eventHistory": [],
+      "parsedAt": "2026-03-09T23:02:35.160168"
+    },
+    {
+      "id": "a32887ff",
+      "supplier": "HUIZHOU FABULOUS MATERIALS TECHNOLOGY CO., LTD BOSKUW2601045",
+      "goods": "ACRYLIC MIRROR SHEETS\nMADE IN CHINA HS CODE",
+      "blNumber": "EMIRATES",
+      "vessel": "—",
+      "containers": [],
+      "containerType": "—",
+      "originPort": "",
+      "originCoords": [
+        0,
+        0
+      ],
+      "destPort": "Jebel Ali",
+      "destCoords": [
+        25.01,
+        55.06
+      ],
+      "shippedDate": "",
+      "etaDays": 14,
+      "etaDate": "",
+      "etaLive": false,
+      "weight": "—",
+      "volume": "",
+      "hsCode": "3920510000",
+      "status": "onwater",
+      "arrivedDate": null,
+      "progress": 50,
+      "vesselCoords": [
+        12.505,
+        27.53
+      ],
+      "freight": "Collect",
+      "region": "Kuwait",
+      "blFile": "HBL-BOSKUW26010453(1).pdf",
+      "trackingSource": "estimated",
+      "trackingUpdated": null,
+      "lastEvent": "",
+      "lastEventDate": "",
+      "lastEventPort": "",
+      "eventHistory": [],
+      "parsedAt": "2026-03-09T23:02:36.203506"
+    },
+    {
+      "id": "f6b787fe",
+      "supplier": "S LOAD & COUNT & SEAL S.T.C.",
+      "goods": "MACHINERY TECHNOLOGY CO",
+      "blNumber": "WHS2601636",
+      "vessel": "MSC MARIACRISTINA/FK605AQIN",
+      "containers": [
+        "MSNU5181540"
+      ],
+      "containerType": "1x20GP",
+      "originPort": "",
+      "originCoords": [
+        0,
+        0
+      ],
+      "destPort": "Jebel Ali",
+      "destCoords": [
+        25.01,
+        55.06
+      ],
+      "shippedDate": "",
+      "etaDays": 14,
+      "etaDate": "",
+      "etaLive": false,
+      "weight": "—",
+      "volume": "",
+      "hsCode": "",
+      "status": "onwater",
+      "arrivedDate": null,
+      "progress": 50,
+      "vesselCoords": [
+        12.505,
+        27.53
+      ],
+      "freight": "Collect",
+      "region": "Kuwait",
+      "blFile": "HBL-WHS2601636.pdf",
+      "trackingSource": "estimated",
+      "trackingUpdated": null,
+      "lastEvent": "",
+      "lastEventDate": "",
+      "lastEventPort": "",
+      "eventHistory": [],
+      "parsedAt": "2026-03-09T23:02:37.212295"
+    },
+    {
+      "id": "78d35d82",
+      "supplier": "NANTONG WEIDUO DISPLAY EQUIPMENT MANUFACTURE CO.,LTD.",
+      "goods": "EQUIPMENT MANUFACTURE CO",
+      "blNumber": "HDHBL2600027",
+      "vessel": "—",
+      "containers": [
+        "CAAU5444183"
+      ],
+      "containerType": "1x40HQ",
+      "originPort": "",
+      "originCoords": [
+        0,
+        0
+      ],
+      "destPort": "Jebel Ali",
+      "destCoords": [
+        25.01,
+        55.06
+      ],
+      "shippedDate": "",
+      "etaDays": 14,
+      "etaDate": "",
+      "etaLive": false,
+      "weight": "18,004 KGS",
+      "volume": "",
+      "hsCode": "",
+      "status": "onwater",
+      "arrivedDate": null,
+      "progress": 50,
+      "vesselCoords": [
+        12.505,
+        27.53
+      ],
+      "freight": "Collect",
+      "region": "UAE",
+      "blFile": "HDHBL2600027.pdf",
+      "trackingSource": "estimated",
+      "trackingUpdated": null,
+      "lastEvent": "",
+      "lastEventDate": "",
+      "lastEventPort": "",
+      "eventHistory": [],
+      "parsedAt": "2026-03-09T23:02:38.455799"
+    },
+    {
+      "id": "751f885b",
+      "supplier": "Consigned to order of",
+      "goods": "laminates\nHS-Code",
+      "blNumber": "issued",
+      "vessel": "Port of loading\nPort of discharge Pl",
+      "containers": [
+        "TGCU2433668"
+      ],
+      "containerType": "1x20GP",
+      "originPort": "Hamburg",
+      "originCoords": [
+        53.55,
+        9.97
+      ],
+      "destPort": "Jebel Ali",
+      "destCoords": [
+        25.01,
+        55.06
+      ],
+      "shippedDate": "",
+      "etaDays": 22,
+      "etaDate": "",
+      "etaLive": false,
+      "weight": "5,240 KGS",
+      "volume": "",
+      "hsCode": "",
+      "status": "onwater",
+      "arrivedDate": null,
+      "progress": 50,
+      "vesselCoords": [
+        39.28,
+        32.515
+      ],
+      "freight": "Collect",
+      "region": "Oman",
+      "blFile": "house-bl-combined-copy-HAM126000116.pdf",
+      "trackingSource": "estimated",
+      "trackingUpdated": null,
+      "lastEvent": "",
+      "lastEventDate": "",
+      "lastEventPort": "",
+      "eventHistory": [],
+      "parsedAt": "2026-03-09T23:02:39.439426"
+    },
+    {
+      "id": "b2cccfe1",
+      "supplier": "ZIBO DINGTIAN PLASTICS CO.,LTD",
+      "goods": "PLASTICS CO",
+      "blNumber": "HQDJEA2600582",
+      "vessel": "VUNG TAU EXPRESS",
+      "containers": [
+        "TLLU7663090"
+      ],
+      "containerType": "1x40HQ",
+      "originPort": "Qingdao",
+      "originCoords": [
+        36.07,
+        120.38
+      ],
+      "destPort": "Jebel Ali",
+      "destCoords": [
+        25.01,
+        55.06
+      ],
+      "shippedDate": "",
+      "etaDays": 22,
+      "etaDate": "",
+      "etaLive": false,
+      "weight": "26,500 KGS",
+      "volume": "",
+      "hsCode": "39211200",
+      "status": "onwater",
+      "arrivedDate": null,
+      "progress": 50,
+      "vesselCoords": [
+        30.54,
+        87.72
+      ],
+      "freight": "Collect",
+      "region": "UAE",
+      "blFile": "HQDJEA2600582   HBL1.PDF",
+      "trackingSource": "estimated",
+      "trackingUpdated": null,
+      "lastEvent": "",
+      "lastEventDate": "",
+      "lastEventPort": "",
+      "eventHistory": [],
+      "parsedAt": "2026-03-09T23:02:40.844114"
+    },
+    {
+      "id": "740fc797",
+      "supplier": "ZIBO DINGTIAN PLASTICS CO.,LTD",
+      "goods": "PLASTICS CO",
+      "blNumber": "HQDJEA2600815",
+      "vessel": "—",
+      "containers": [
+        "BXAU4536912"
+      ],
+      "containerType": "1x40HQ",
+      "originPort": "",
+      "originCoords": [
+        0,
+        0
+      ],
+      "destPort": "Jebel Ali",
+      "destCoords": [
+        25.01,
+        55.06
+      ],
+      "shippedDate": "",
+      "etaDays": 14,
+      "etaDate": "",
+      "etaLive": false,
+      "weight": "22,500 KGS",
+      "volume": "",
+      "hsCode": "",
+      "status": "onwater",
+      "arrivedDate": null,
+      "progress": 50,
+      "vesselCoords": [
+        12.505,
+        27.53
+      ],
+      "freight": "Collect",
+      "region": "UAE",
+      "blFile": "HQDJEA2600815  HBL.PDF",
+      "trackingSource": "estimated",
+      "trackingUpdated": null,
+      "lastEvent": "",
+      "lastEventDate": "",
+      "lastEventPort": "",
+      "eventHistory": [],
+      "parsedAt": "2026-03-09T23:02:42.404284"
+    },
+    {
+      "id": "9253a467",
+      "supplier": "ZIBO DINGTIAN PLASTICS CO.,LTD",
+      "goods": "PLASTICS CO",
+      "blNumber": "QINGDAO",
+      "vessel": "—",
+      "containers": [
+        "YMLU8569337"
+      ],
+      "containerType": "1x40HQ",
+      "originPort": "",
+      "originCoords": [
+        0,
+        0
+      ],
+      "destPort": "Jebel Ali",
+      "destCoords": [
+        25.01,
+        55.06
+      ],
+      "shippedDate": "",
+      "etaDays": 14,
+      "etaDate": "",
+      "etaLive": false,
+      "weight": "27,800 KGS",
+      "volume": "",
+      "hsCode": "",
+      "status": "onwater",
+      "arrivedDate": null,
+      "progress": 50,
+      "vesselCoords": [
+        12.505,
+        27.53
+      ],
+      "freight": "Prepaid",
+      "region": "Qatar",
+      "blFile": "HYSF260123673 Draft.pdf",
+      "trackingSource": "estimated",
+      "trackingUpdated": null,
+      "lastEvent": "",
+      "lastEventDate": "",
+      "lastEventPort": "",
+      "eventHistory": [],
+      "parsedAt": "2026-03-09T23:02:44.197194"
+    },
+    {
+      "id": "3a00129f",
+      "supplier": "SHANGHAI HANKER INDUSTRIAL CO.,LTD NO. 158 DONGHAI",
+      "goods": "PVC SELF ADHESIVE VINY",
+      "blNumber": "SHANGHAI",
+      "vessel": "—",
+      "containers": [
+        "TDRU0187634"
+      ],
+      "containerType": "1x40HQ",
+      "originPort": "",
+      "originCoords": [
+        0,
+        0
+      ],
+      "destPort": "Jebel Ali",
+      "destCoords": [
+        25.01,
+        55.06
+      ],
+      "shippedDate": "",
+      "etaDays": 14,
+      "etaDate": "",
+      "etaLive": false,
+      "weight": "25,617 KGS",
+      "volume": "",
+      "hsCode": "",
+      "status": "onwater",
+      "arrivedDate": null,
+      "progress": 50,
+      "vesselCoords": [
+        12.505,
+        27.53
+      ],
+      "freight": "Collect",
+      "region": "Qatar",
+      "blFile": "HYSF260124769 COPY.pdf",
+      "trackingSource": "estimated",
+      "trackingUpdated": null,
+      "lastEvent": "",
+      "lastEventDate": "",
+      "lastEventPort": "",
+      "eventHistory": [],
+      "parsedAt": "2026-03-09T23:02:45.220540"
+    },
+    {
+      "id": "e72f1c8a",
+      "supplier": "ZIBO DINGTIAN PLASTICS CO.,LTD",
+      "goods": "PLASTICS CO",
+      "blNumber": "QINGDAO",
+      "vessel": "—",
+      "containers": [
+        "NYKU4990404"
+      ],
+      "containerType": "1x40HQ",
+      "originPort": "",
+      "originCoords": [
+        0,
+        0
+      ],
+      "destPort": "Jebel Ali",
+      "destCoords": [
+        25.01,
+        55.06
+      ],
+      "shippedDate": "",
+      "etaDays": 14,
+      "etaDate": "",
+      "etaLive": false,
+      "weight": "24,500 KGS",
+      "volume": "",
+      "hsCode": "",
+      "status": "onwater",
+      "arrivedDate": null,
+      "progress": 50,
+      "vesselCoords": [
+        12.505,
+        27.53
+      ],
+      "freight": "Collect",
+      "region": "Qatar",
+      "blFile": "HYSF260212863 COPY.pdf",
+      "trackingSource": "estimated",
+      "trackingUpdated": null,
+      "lastEvent": "",
+      "lastEventDate": "",
+      "lastEventPort": "",
+      "eventHistory": [],
+      "parsedAt": "2026-03-09T23:02:46.348104"
+    },
+    {
+      "id": "4e9bfe1c",
+      "supplier": "SHANGHAI FLY INTERNATIONAL TRADE CO.,LTD.",
+      "goods": "PAPER\nSHIPPED ON BOARD\nFREIGHT COLLECT\nCONTAINER",
+      "blNumber": "JASC2600589",
+      "vessel": "—",
+      "containers": [
+        "TDTU4051155"
+      ],
+      "containerType": "1x40HQ",
+      "originPort": "",
+      "originCoords": [
+        0,
+        0
+      ],
+      "destPort": "Jebel Ali",
+      "destCoords": [
+        25.01,
+        55.06
+      ],
+      "shippedDate": "",
+      "etaDays": 14,
+      "etaDate": "",
+      "etaLive": false,
+      "weight": "18,048 KGS",
+      "volume": "",
+      "hsCode": "",
+      "status": "onwater",
+      "arrivedDate": null,
+      "progress": 50,
+      "vesselCoords": [
+        12.505,
+        27.53
+      ],
+      "freight": "Collect",
+      "region": "Qatar",
+      "blFile": "JASC2600589-宇宏永立提单.pdf",
+      "trackingSource": "estimated",
+      "trackingUpdated": null,
+      "lastEvent": "",
+      "lastEventDate": "",
+      "lastEventPort": "",
+      "eventHistory": [],
+      "parsedAt": "2026-03-09T23:02:48.268571"
+    },
+    {
+      "id": "6d8378c5",
+      "supplier": "ZHEJIANG HUASHUAITE NEW MATERIAL TECHNOLOGY\nCO.,LTD",
+      "goods": "ACRYLIC SHEET\n(POLYMETHYLMETHACRYLATE)\nHS CODE",
+      "blNumber": "JASC2600590",
+      "vessel": "—",
+      "containers": [
+        "BXAU4516665"
+      ],
+      "containerType": "1x40HQ",
+      "originPort": "",
+      "originCoords": [
+        0,
+        0
+      ],
+      "destPort": "Jebel Ali",
+      "destCoords": [
+        25.01,
+        55.06
+      ],
+      "shippedDate": "",
+      "etaDays": 14,
+      "etaDate": "",
+      "etaLive": false,
+      "weight": "25,800 KGS",
+      "volume": "",
+      "hsCode": "3920510000",
+      "status": "onwater",
+      "arrivedDate": null,
+      "progress": 50,
+      "vesselCoords": [
+        12.505,
+        27.53
+      ],
+      "freight": "Collect",
+      "region": "Qatar",
+      "blFile": "JASC2600590-宇宏永立提单.pdf-OBD.pdf",
+      "trackingSource": "estimated",
+      "trackingUpdated": null,
+      "lastEvent": "",
+      "lastEventDate": "",
+      "lastEventPort": "",
+      "eventHistory": [],
+      "parsedAt": "2026-03-09T23:02:49.989582"
+    },
+    {
+      "id": "4e6b60cb",
+      "supplier": "HANGZHOU SOYANG TECHNOLOGIES CO., LTD.",
+      "goods": "TEXTILE MEDIA\nSHIPPED ON BOARD\nFREIGHT COLLECT\nCONTAINER",
+      "blNumber": "JASC2600747",
+      "vessel": "HMM DAON",
+      "containers": [
+        "HMMU9053110"
+      ],
+      "containerType": "1x45HQ",
+      "originPort": "",
+      "originCoords": [
+        0,
+        0
+      ],
+      "destPort": "Hamad",
+      "destCoords": [
+        25.38,
+        51.55
+      ],
+      "shippedDate": "",
+      "etaDays": 14,
+      "etaDate": "",
+      "etaLive": false,
+      "weight": "25,102 KGS",
+      "volume": "",
+      "hsCode": "",
+      "status": "onwater",
+      "arrivedDate": null,
+      "progress": 50,
+      "vesselCoords": [
+        12.69,
+        25.775
+      ],
+      "freight": "Collect",
+      "region": "Qatar",
+      "blFile": "JASC2600747-宇宏永立提单.pdf",
+      "trackingSource": "estimated",
+      "trackingUpdated": null,
+      "lastEvent": "",
+      "lastEventDate": "",
+      "lastEventPort": "",
+      "eventHistory": [],
+      "parsedAt": "2026-03-09T23:02:51.632625"
+    },
+    {
+      "id": "aa3fb3b5",
+      "supplier": "HANGZHOU SOYANG TECHNOLOGIES CO., LTD. WEST 19TH JHN26010395",
+      "goods": "TEXTILE MEDIA\nHS CODE",
+      "blNumber": "SHANGHAI",
+      "vessel": "ESL NHAVA SHEVA",
+      "containers": [
+        "ESDU4055322"
+      ],
+      "containerType": "1x40HQ",
+      "originPort": "",
+      "originCoords": [
+        0,
+        0
+      ],
+      "destPort": "Jebel Ali",
+      "destCoords": [
+        25.01,
+        55.06
+      ],
+      "shippedDate": "",
+      "etaDays": 14,
+      "etaDate": "",
+      "etaLive": false,
+      "weight": "3,611 KGS",
+      "volume": "",
+      "hsCode": "59031000",
+      "status": "onwater",
+      "arrivedDate": null,
+      "progress": 50,
+      "vesselCoords": [
+        12.505,
+        27.53
+      ],
+      "freight": "Collect",
+      "region": "Kuwait",
+      "blFile": "JHN26010395 copy新.pdf",
+      "trackingSource": "estimated",
+      "trackingUpdated": null,
+      "lastEvent": "",
+      "lastEventDate": "",
+      "lastEventPort": "",
+      "eventHistory": [],
+      "parsedAt": "2026-03-09T23:02:52.642753"
+    },
+    {
+      "id": "e80d136f",
+      "supplier": "MTD No. NON NEGOTIABLE",
+      "goods": "PLASTIC PARK",
+      "blNumber": "undertakes",
+      "vessel": "FOR DELIVERY PLEASE CONTACT\nEVERLAST",
+      "containers": [
+        "DPWU9078758"
+      ],
+      "containerType": "1x40HQ",
+      "originPort": "",
+      "originCoords": [
+        0,
+        0
+      ],
+      "destPort": "Jebel Ali",
+      "destCoords": [
+        25.01,
+        55.06
+      ],
+      "shippedDate": "",
+      "etaDays": 14,
+      "etaDate": "",
+      "etaLive": false,
+      "weight": "21,422 KGS",
+      "volume": "",
+      "hsCode": "",
+      "status": "onwater",
+      "arrivedDate": null,
+      "progress": 50,
+      "vesselCoords": [
+        12.505,
+        27.53
+      ],
+      "freight": "Prepaid",
+      "region": "UAE",
+      "blFile": "JI  BL -KJSNSAJEA260201066 (3).pdf",
+      "trackingSource": "estimated",
+      "trackingUpdated": null,
+      "lastEvent": "",
+      "lastEventDate": "",
+      "lastEventPort": "",
+      "eventHistory": [],
+      "parsedAt": "2026-03-09T23:02:53.590351"
+    },
+    {
+      "id": "bd931132",
+      "supplier": "NC LED GLOBAL CO., LTD. SZKUW26013122",
+      "goods": "General Cargo",
+      "blNumber": "SHENZHEN",
+      "vessel": "—",
+      "containers": [],
+      "containerType": "—",
+      "originPort": "",
+      "originCoords": [
+        0,
+        0
+      ],
+      "destPort": "Jebel Ali",
+      "destCoords": [
+        25.01,
+        55.06
+      ],
+      "shippedDate": "",
+      "etaDays": 14,
+      "etaDate": "",
+      "etaLive": false,
+      "weight": "—",
+      "volume": "",
+      "hsCode": "",
+      "status": "onwater",
+      "arrivedDate": null,
+      "progress": 50,
+      "vesselCoords": [
+        12.505,
+        27.53
+      ],
+      "freight": "Collect",
+      "region": "Kuwait",
+      "blFile": "LBRK251215-2O_Check-BL_NCG.pdf",
+      "trackingSource": "estimated",
+      "trackingUpdated": null,
+      "lastEvent": "",
+      "lastEventDate": "",
+      "lastEventPort": "",
+      "eventHistory": [],
+      "parsedAt": "2026-03-09T23:02:54.637257"
+    },
+    {
+      "id": "7143b19b",
+      "supplier": "MG ACRYPLAST INDUSTRIES PRIVATE LIMITED SEAWAY BL |DCLMUNJEA",
+      "goods": "cable)",
+      "blNumber": "DCLMUNJEA260004",
+      "vessel": "Number finonanow BOX",
+      "containers": [
+        "RFSU2003747"
+      ],
+      "containerType": "1x20GP",
+      "originPort": "",
+      "originCoords": [
+        0,
+        0
+      ],
+      "destPort": "Jebel Ali",
+      "destCoords": [
+        25.01,
+        55.06
+      ],
+      "shippedDate": "",
+      "etaDays": 14,
+      "etaDate": "",
+      "etaLive": false,
+      "weight": "10,390 KGS",
+      "volume": "",
+      "hsCode": "39206100",
+      "status": "onwater",
+      "arrivedDate": null,
+      "progress": 50,
+      "vesselCoords": [
+        12.505,
+        27.53
+      ],
+      "freight": "Prepaid",
+      "region": "UAE",
+      "blFile": "MG ACRYPLAST.pdf",
+      "trackingSource": "estimated",
+      "trackingUpdated": null,
+      "lastEvent": "",
+      "lastEventDate": "",
+      "lastEventPort": "",
+      "eventHistory": [],
+      "parsedAt": "2026-03-09T23:02:57.257511"
+    },
+    {
+      "id": "a2c7d690",
+      "supplier": "ZIBO DINGTIAN PLASTICS CO.,LTD",
+      "goods": "PLASTICS CO",
+      "blNumber": "QDAE26020071",
+      "vessel": "CMA CGM ALASKA 0MDG1W QI",
+      "containers": [
+        "OOCU6061452"
+      ],
+      "containerType": "1x40HQ",
+      "originPort": "",
+      "originCoords": [
+        0,
+        0
+      ],
+      "destPort": "Jebel Ali",
+      "destCoords": [
+        25.01,
+        55.06
+      ],
+      "shippedDate": "2026-02-13",
+      "etaDays": 14,
+      "etaDate": "2026-02-27",
+      "etaLive": false,
+      "weight": "26,000 KGS",
+      "volume": "",
+      "hsCode": "",
+      "status": "arrived",
+      "arrivedDate": "2026-02-27",
+      "progress": 100,
+      "vesselCoords": [
+        25.01,
+        55.06
+      ],
+      "freight": "Collect",
+      "region": "Qatar",
+      "blFile": "QDAE26020071.PDF",
+      "trackingSource": "estimated",
+      "trackingUpdated": null,
+      "lastEvent": "",
+      "lastEventDate": "",
+      "lastEventPort": "",
+      "eventHistory": [],
+      "parsedAt": "2026-03-09T23:02:58.258101"
+    },
+    {
+      "id": "574b67df",
+      "supplier": "shinee aS\nDAOMING OPTICSECHEMICAL CO LTD",
+      "goods": "CHEMICAL CO LTD\nNO",
+      "blNumber": "S376-2509 BL",
+      "vessel": "Port of loading\nWAN HAI AO7 Wot",
+      "containers": [
+        "TGBU7911241"
+      ],
+      "containerType": "1x40HQ",
+      "originPort": "",
+      "originCoords": [
+        0,
+        0
+      ],
+      "destPort": "Jebel Ali",
+      "destCoords": [
+        25.01,
+        55.06
+      ],
+      "shippedDate": "",
+      "etaDays": 14,
+      "etaDate": "",
+      "etaLive": false,
+      "weight": "1,180 KGS",
+      "volume": "",
+      "hsCode": "",
+      "status": "onwater",
+      "arrivedDate": null,
+      "progress": 50,
+      "vesselCoords": [
+        12.505,
+        27.53
+      ],
+      "freight": "Prepaid",
+      "region": "Kuwait",
+      "blFile": "S376-2509 BL.pdf",
+      "trackingSource": "estimated",
+      "trackingUpdated": null,
+      "lastEvent": "",
+      "lastEventDate": "",
+      "lastEventPort": "",
+      "eventHistory": [],
+      "parsedAt": "2026-03-09T23:03:01.047022"
+    },
+    {
+      "id": "650592eb",
+      "supplier": "SHANGHAI FLY INTERNATIONAL TRADE CO.,LTD. Xo: in",
+      "goods": "cable Tarif",
+      "blNumber": "Pareet",
+      "vessel": "KOTA PLUMBAGO o012w\nPort of Loading",
+      "containers": [],
+      "containerType": "1x40HQ",
+      "originPort": "",
+      "originCoords": [
+        0,
+        0
+      ],
+      "destPort": "Jebel Ali",
+      "destCoords": [
+        25.01,
+        55.06
+      ],
+      "shippedDate": "2026-02-10",
+      "etaDays": 14,
+      "etaDate": "2026-02-24",
+      "etaLive": false,
+      "weight": "—",
+      "volume": "",
+      "hsCode": "",
+      "status": "arrived",
+      "arrivedDate": "2026-02-24",
+      "progress": 100,
+      "vesselCoords": [
+        25.01,
+        55.06
+      ],
+      "freight": "Prepaid",
+      "region": "Kuwait",
+      "blFile": "SHACB26007237.pdf",
+      "trackingSource": "estimated",
+      "trackingUpdated": null,
+      "lastEvent": "",
+      "lastEventDate": "",
+      "lastEventPort": "",
+      "eventHistory": [],
+      "parsedAt": "2026-03-09T23:03:03.870979"
+    },
+    {
+      "id": "fbf44649",
+      "supplier": "BLUE RHINE GENERAL TRADING CO. WLL",
+      "goods": "General Cargo",
+      "blNumber": "SHANGHAI",
+      "vessel": "—",
+      "containers": [
+        "FFAU6349203"
+      ],
+      "containerType": "1x40HQ",
+      "originPort": "",
+      "originCoords": [
+        0,
+        0
+      ],
+      "destPort": "Jebel Ali",
+      "destCoords": [
+        25.01,
+        55.06
+      ],
+      "shippedDate": "",
+      "etaDays": 14,
+      "etaDate": "",
+      "etaLive": false,
+      "weight": "—",
+      "volume": "",
+      "hsCode": "39206200",
+      "status": "onwater",
+      "arrivedDate": null,
+      "progress": 50,
+      "vesselCoords": [
+        12.505,
+        27.53
+      ],
+      "freight": "Collect",
+      "region": "Kuwait",
+      "blFile": "SHKUW26004448.pdf",
+      "trackingSource": "estimated",
+      "trackingUpdated": null,
+      "lastEvent": "",
+      "lastEventDate": "",
+      "lastEventPort": "",
+      "eventHistory": [],
+      "parsedAt": "2026-03-09T23:03:04.946442"
+    },
+    {
+      "id": "b00e62ee",
+      "supplier": "BLUE RHINE GENERAL TRADING CO. WLL",
+      "goods": "General Cargo",
+      "blNumber": "SJEA26020038",
+      "vessel": "ESL BUSAN 02606",
+      "containers": [],
+      "containerType": "—",
+      "originPort": "",
+      "originCoords": [
+        0,
+        0
+      ],
+      "destPort": "Jebel Ali",
+      "destCoords": [
+        25.01,
+        55.06
+      ],
+      "shippedDate": "",
+      "etaDays": 14,
+      "etaDate": "",
+      "etaLive": false,
+      "weight": "—",
+      "volume": "",
+      "hsCode": "",
+      "status": "onwater",
+      "arrivedDate": null,
+      "progress": 50,
+      "vesselCoords": [
+        12.505,
+        27.53
+      ],
+      "freight": "Collect",
+      "region": "Kuwait",
+      "blFile": "SJEA26020038.pdf",
+      "trackingSource": "estimated",
+      "trackingUpdated": null,
+      "lastEvent": "",
+      "lastEventDate": "",
+      "lastEventPort": "",
+      "eventHistory": [],
+      "parsedAt": "2026-03-09T23:03:06.116301"
+    },
+    {
+      "id": "8a40aa3f",
+      "supplier": "Load and Count",
+      "goods": "PVC BANNERS AND FLEX\nHS",
+      "blNumber": "telex release-GLJA25",
+      "vessel": "—",
+      "containers": [
+        "WHSU2085765"
+      ],
+      "containerType": "1x20GP",
+      "originPort": "",
+      "originCoords": [
+        0,
+        0
+      ],
+      "destPort": "Jebel Ali",
+      "destCoords": [
+        25.01,
+        55.06
+      ],
+      "shippedDate": "2026-02-27",
+      "etaDays": 14,
+      "etaDate": "2026-03-13",
+      "etaLive": false,
+      "weight": "19,230 KGS",
+      "volume": "",
+      "hsCode": "",
+      "status": "onwater",
+      "arrivedDate": null,
+      "progress": 71,
+      "vesselCoords": [
+        17.7571,
+        39.0926
+      ],
+      "freight": "Collect",
+      "region": "Oman",
+      "blFile": "telex release-GLJA251124.pdf",
+      "trackingSource": "estimated",
+      "trackingUpdated": null,
+      "lastEvent": "",
+      "lastEventDate": "",
+      "lastEventPort": "",
+      "eventHistory": [],
+      "parsedAt": "2026-03-09T23:03:07.208126"
+    },
+    {
+      "id": "05d9b493",
+      "supplier": "BLUE RHINE GENERAL TRADING LLC. -",
+      "goods": "SOLVENT MEDIA SHEETS SELF ADHESIVE VEINS\nSZ",
+      "blNumber": "ORIGINAL",
+      "vessel": "and Voyage No me Port of loading\nANT",
+      "containers": [
+        "NSYU0132437",
+        "INOS3460863"
+      ],
+      "containerType": "2x20GP",
+      "originPort": "Shanghai",
+      "originCoords": [
+        31.23,
+        121.47
+      ],
+      "destPort": "Jebel Ali",
+      "destCoords": [
+        25.01,
+        55.06
+      ],
+      "shippedDate": "",
+      "etaDays": 22,
+      "etaDate": "",
+      "etaLive": false,
+      "weight": "3,810 KGS",
+      "volume": "",
+      "hsCode": "",
+      "status": "onwater",
+      "arrivedDate": null,
+      "progress": 50,
+      "vesselCoords": [
+        28.12,
+        88.265
+      ],
+      "freight": "Prepaid",
+      "region": "Bahrain",
+      "blFile": "TK.pdf",
+      "trackingSource": "estimated",
+      "trackingUpdated": null,
+      "lastEvent": "",
+      "lastEventDate": "",
+      "lastEventPort": "",
+      "eventHistory": [],
+      "parsedAt": "2026-03-09T23:03:09.626413"
+    },
+    {
+      "id": "b9eabdff",
+      "supplier": "CHANGZHOU YOUNI LIGHTING TECHNOLOGY CO.,LTD NO.600-1 JHN2602",
+      "goods": "General Cargo",
+      "blNumber": "SHANGHAI",
+      "vessel": "—",
+      "containers": [
+        "HLHU8327589"
+      ],
+      "containerType": "1x40HQ",
+      "originPort": "",
+      "originCoords": [
+        0,
+        0
+      ],
+      "destPort": "Jebel Ali",
+      "destCoords": [
+        25.01,
+        55.06
+      ],
+      "shippedDate": "",
+      "etaDays": 14,
+      "etaDate": "",
+      "etaLive": false,
+      "weight": "1,167 KGS",
+      "volume": "",
+      "hsCode": "",
+      "status": "onwater",
+      "arrivedDate": null,
+      "progress": 50,
+      "vesselCoords": [
+        12.505,
+        27.53
+      ],
+      "freight": "Collect",
+      "region": "Oman",
+      "blFile": "TTL BL.pdf",
+      "trackingSource": "estimated",
+      "trackingUpdated": null,
+      "lastEvent": "",
+      "lastEventDate": "",
+      "lastEventPort": "",
+      "eventHistory": [],
+      "parsedAt": "2026-03-09T23:03:10.616440"
+    },
+    {
+      "id": "7347f2d0",
+      "supplier": "WENZHOU 2514M BL",
+      "goods": "ALUMINIUM COMPOSITE PANEL Bzmooonge",
+      "blNumber": "MEDUWI139645",
+      "vessel": "QIHE - 26207N ey XOX",
+      "containers": [
+        "TEWU7473889"
+      ],
+      "containerType": "1x20GP",
+      "originPort": "",
+      "originCoords": [
+        0,
+        0
+      ],
+      "destPort": "Jebel Ali",
+      "destCoords": [
+        25.01,
+        55.06
+      ],
+      "shippedDate": "",
+      "etaDays": 14,
+      "etaDate": "",
+      "etaLive": false,
+      "weight": "23,790,000 KGS",
+      "volume": "",
+      "hsCode": "",
+      "status": "onwater",
+      "arrivedDate": null,
+      "progress": 50,
+      "vesselCoords": [
+        12.505,
+        27.53
+      ],
+      "freight": "Prepaid",
+      "region": "Oman",
+      "blFile": "WENZHOU 2514M BL.pdf",
+      "trackingSource": "estimated",
+      "trackingUpdated": null,
+      "lastEvent": "",
+      "lastEventDate": "",
+      "lastEventPort": "",
+      "eventHistory": [],
+      "parsedAt": "2026-03-09T23:03:13.361881"
+    },
+    {
+      "id": "22e9f4cd",
+      "supplier": "WENZHOU JIXIANG COMPOSITE PANEL CO.,LTD",
+      "goods": "PANEL CO",
+      "blNumber": "NBM6010574",
+      "vessel": "and orsaeN Fon atioad",
+      "containers": [
+        "DFSU1029851",
+        "EGHU3566000",
+        "EGHU3742916",
+        "EITU0141511",
+        "EITU3095791"
+      ],
+      "containerType": "6x20GP",
+      "originPort": "",
+      "originCoords": [
+        0,
+        0
+      ],
+      "destPort": "Jebel Ali",
+      "destCoords": [
+        25.01,
+        55.06
+      ],
+      "shippedDate": "",
+      "etaDays": 14,
+      "etaDate": "",
+      "etaLive": false,
+      "weight": "24,550,000 KGS",
+      "volume": "",
+      "hsCode": "76061100",
+      "status": "onwater",
+      "arrivedDate": null,
+      "progress": 50,
+      "vesselCoords": [
+        12.505,
+        27.53
+      ],
+      "freight": "Prepaid",
+      "region": "UAE",
+      "blFile": "WENZHOU.pdf",
+      "trackingSource": "estimated",
+      "trackingUpdated": null,
+      "lastEvent": "",
+      "lastEventDate": "",
+      "lastEventPort": "",
+      "eventHistory": [],
+      "parsedAt": "2026-03-09T23:03:15.748489"
+    },
+    {
+      "id": "bda56e1a",
+      "supplier": "S LOAD & COUNT & SEAL S.T.C.",
+      "goods": "ACRYLIC SHEET\nCONTAINER",
+      "blNumber": "WHS2601464",
+      "vessel": "—",
+      "containers": [
+        "TXGU7350755",
+        "HAMU3497261"
+      ],
+      "containerType": "2x20GP",
+      "originPort": "",
+      "originCoords": [
+        0,
+        0
+      ],
+      "destPort": "Jebel Ali",
+      "destCoords": [
+        25.01,
+        55.06
+      ],
+      "shippedDate": "",
+      "etaDays": 14,
+      "etaDate": "",
+      "etaLive": false,
+      "weight": "52,605 KGS",
+      "volume": "",
+      "hsCode": "",
+      "status": "onwater",
+      "arrivedDate": null,
+      "progress": 50,
+      "vesselCoords": [
+        12.505,
+        27.53
+      ],
+      "freight": "Collect",
+      "region": "Kuwait",
+      "blFile": "WHS2601464 HBL.pdf",
+      "trackingSource": "estimated",
+      "trackingUpdated": null,
+      "lastEvent": "",
+      "lastEventDate": "",
+      "lastEventPort": "",
+      "eventHistory": [],
+      "parsedAt": "2026-03-09T23:03:16.692758"
+    },
+    {
+      "id": "2bd1aca8",
+      "supplier": "BLUE RHINE GENERAL TRADING LLC lpermitted herein andsubject",
+      "goods": "General Cargo",
+      "blNumber": "Shiener",
+      "vessel": "Voy.No. 605W Port of Loading\nSEASPAN",
+      "containers": [
+        "TCLU3870023"
+      ],
+      "containerType": "1x20GP",
+      "originPort": "Shanghai",
+      "originCoords": [
+        31.23,
+        121.47
+      ],
+      "destPort": "Jebel Ali",
+      "destCoords": [
+        25.01,
+        55.06
+      ],
+      "shippedDate": "",
+      "etaDays": 22,
+      "etaDate": "",
+      "etaLive": false,
+      "weight": "11,659 KGS",
+      "volume": "",
+      "hsCode": "3919909090",
+      "status": "onwater",
+      "arrivedDate": null,
+      "progress": 50,
+      "vesselCoords": [
+        28.12,
+        88.265
+      ],
+      "freight": "Collect",
+      "region": "UAE",
+      "blFile": "WLC51223383.pdf",
+      "trackingSource": "estimated",
+      "trackingUpdated": null,
+      "lastEvent": "",
+      "lastEventDate": "",
+      "lastEventPort": "",
+      "eventHistory": [],
+      "parsedAt": "2026-03-09T23:03:18.620466"
+    },
+    {
+      "id": "e7609a28",
+      "supplier": "LAAT ana",
+      "goods": "ACRYLIC SHEET\n(POLYMETHYLMETHACRYLATE)\nContainer No",
+      "blNumber": "WLC60125847 BL SCAND",
+      "vessel": "G0SW Port of Loading\nSEASPAN GANGES",
+      "containers": [
+        "FCIU7562130",
+        "HAMU1977750"
+      ],
+      "containerType": "2x40HQ",
+      "originPort": "Shanghai",
+      "originCoords": [
+        31.23,
+        121.47
+      ],
+      "destPort": "Jebel Ali",
+      "destCoords": [
+        25.01,
+        55.06
+      ],
+      "shippedDate": "",
+      "etaDays": 22,
+      "etaDate": "",
+      "etaLive": false,
+      "weight": "26,200 KGS",
+      "volume": "",
+      "hsCode": "",
+      "status": "onwater",
+      "arrivedDate": null,
+      "progress": 50,
+      "vesselCoords": [
+        28.12,
+        88.265
+      ],
+      "freight": "Collect",
+      "region": "UAE",
+      "blFile": "WLC60125847 BL SCANDED.pdf",
+      "trackingSource": "estimated",
+      "trackingUpdated": null,
+      "lastEvent": "",
+      "lastEventDate": "",
+      "lastEventPort": "",
+      "eventHistory": [],
+      "parsedAt": "2026-03-09T23:03:20.582711"
+    },
+    {
+      "id": "5463b0d4",
+      "supplier": "IATA oat",
+      "goods": "ACRYLIC SHEET\nHS",
+      "blNumber": "SHANGHAI",
+      "vessel": "Voy.No. 603W Port of Loading\nNANSHA",
+      "containers": [
+        "CXDU2122457"
+      ],
+      "containerType": "1x40HQ",
+      "originPort": "Shanghai",
+      "originCoords": [
+        31.23,
+        121.47
+      ],
+      "destPort": "Jebel Ali",
+      "destCoords": [
+        25.01,
+        55.06
+      ],
+      "shippedDate": "",
+      "etaDays": 22,
+      "etaDate": "",
+      "etaLive": false,
+      "weight": "26,295 KGS",
+      "volume": "",
+      "hsCode": "",
+      "status": "onwater",
+      "arrivedDate": null,
+      "progress": 50,
+      "vesselCoords": [
+        28.12,
+        88.265
+      ],
+      "freight": "Collect",
+      "region": "UAE",
+      "blFile": "WLC60201620.pdf",
+      "trackingSource": "estimated",
+      "trackingUpdated": null,
+      "lastEvent": "",
+      "lastEventDate": "",
+      "lastEventPort": "",
+      "eventHistory": [],
+      "parsedAt": "2026-03-09T23:03:22.965074"
+    },
+    {
+      "id": "80c788cb",
+      "supplier": "TTT os",
+      "goods": "SOLVENT MEDIA\nHS CODE",
+      "blNumber": "Shipper",
+      "vessel": "Voy.No. 605W Port of Loading\nSEASPAN",
+      "containers": [
+        "CAIU9130563"
+      ],
+      "containerType": "1x40HQ",
+      "originPort": "Shanghai",
+      "originCoords": [
+        31.23,
+        121.47
+      ],
+      "destPort": "Jebel Ali",
+      "destCoords": [
+        25.01,
+        55.06
+      ],
+      "shippedDate": "",
+      "etaDays": 22,
+      "etaDate": "",
+      "etaLive": false,
+      "weight": "25,600 KGS",
+      "volume": "",
+      "hsCode": "59031000",
+      "status": "onwater",
+      "arrivedDate": null,
+      "progress": 50,
+      "vesselCoords": [
+        28.12,
+        88.265
+      ],
+      "freight": "Collect",
+      "region": "UAE",
+      "blFile": "WLC60203324.pdf",
+      "trackingSource": "estimated",
+      "trackingUpdated": null,
+      "lastEvent": "",
+      "lastEventDate": "",
+      "lastEventPort": "",
+      "eventHistory": [],
+      "parsedAt": "2026-03-09T23:03:25.010731"
+    },
+    {
+      "id": "ca135115",
+      "supplier": "Sys O\nPeasy WORLDWIDE LOGISTICS CO.,LTD.",
+      "goods": "General Cargo",
+      "blNumber": "SHANGHAI",
+      "vessel": "G05W Port of Loading\nSEASPAN GANGES",
+      "containers": [
+        "CAIU3311420"
+      ],
+      "containerType": "1x20GP",
+      "originPort": "Shanghai",
+      "originCoords": [
+        31.23,
+        121.47
+      ],
+      "destPort": "Jebel Ali",
+      "destCoords": [
+        25.01,
+        55.06
+      ],
+      "shippedDate": "",
+      "etaDays": 22,
+      "etaDate": "",
+      "etaLive": false,
+      "weight": "16 KGS",
+      "volume": "",
+      "hsCode": "3919909090",
+      "status": "onwater",
+      "arrivedDate": null,
+      "progress": 50,
+      "vesselCoords": [
+        28.12,
+        88.265
+      ],
+      "freight": "Collect",
+      "region": "UAE",
+      "blFile": "WLC60204175.pdf",
+      "trackingSource": "estimated",
+      "trackingUpdated": null,
+      "lastEvent": "",
+      "lastEventDate": "",
+      "lastEventPort": "",
+      "eventHistory": [],
+      "parsedAt": "2026-03-09T23:03:27.075747"
+    },
+    {
+      "id": "2056e5e7",
+      "supplier": "S O OGISTICS CO.,LTD\nress RLDWIDE LOGISTI LTD.",
+      "goods": "General Cargo",
+      "blNumber": "wcs0204537",
+      "vessel": "Voy.No. 605W Port of Loading\nSEASPAN",
+      "containers": [
+        "CAIU2685359"
+      ],
+      "containerType": "1x20GP",
+      "originPort": "Shanghai",
+      "originCoords": [
+        31.23,
+        121.47
+      ],
+      "destPort": "Jebel Ali",
+      "destCoords": [
+        25.01,
+        55.06
+      ],
+      "shippedDate": "",
+      "etaDays": 22,
+      "etaDate": "",
+      "etaLive": false,
+      "weight": "11,229 KGS",
+      "volume": "",
+      "hsCode": "3919909090",
+      "status": "onwater",
+      "arrivedDate": null,
+      "progress": 50,
+      "vesselCoords": [
+        28.12,
+        88.265
+      ],
+      "freight": "Collect",
+      "region": "UAE",
+      "blFile": "WLC60204537.pdf",
+      "trackingSource": "estimated",
+      "trackingUpdated": null,
+      "lastEvent": "",
+      "lastEventDate": "",
+      "lastEventPort": "",
+      "eventHistory": [],
+      "parsedAt": "2026-03-09T23:03:29.559601"
+    },
+    {
+      "id": "2a92fdcd",
+      "supplier": "YEAR LONG INDUSTRIAL CO., LTD 6444901330 C0SU6444901330",
+      "goods": "ACRYLIC SHEETS",
+      "blNumber": "Contract",
+      "vessel": "EVER LIVEN Voyage",
+      "containers": [
+        "TGBU2284067"
+      ],
+      "containerType": "1x20GP",
+      "originPort": "",
+      "originCoords": [
+        0,
+        0
+      ],
+      "destPort": "Jebel Ali",
+      "destCoords": [
+        25.01,
+        55.06
+      ],
+      "shippedDate": "",
+      "etaDays": 14,
+      "etaDate": "",
+      "etaLive": false,
+      "weight": "19,285 KGS",
+      "volume": "",
+      "hsCode": "",
+      "status": "onwater",
+      "arrivedDate": null,
+      "progress": 50,
+      "vesselCoords": [
+        12.505,
+        27.53
+      ],
+      "freight": "Prepaid",
+      "region": "UAE",
+      "blFile": "YL BL - COSU6444901330.pdf",
+      "trackingSource": "estimated",
+      "trackingUpdated": null,
+      "lastEvent": "",
+      "lastEventDate": "",
+      "lastEventPort": "",
+      "eventHistory": [],
+      "parsedAt": "2026-03-09T23:03:34.850962"
+    },
+    {
+      "id": "8ba9513e",
+      "supplier": "YEAR LONG INDUSTRIAL CO., LTD ae",
+      "goods": "ACRYLIC SHEETS\nDUBAI\nc",
+      "blNumber": "EGLV001600049964",
+      "vessel": "No.",
+      "containers": [
+        "EITU0380202"
+      ],
+      "containerType": "1x20GP",
+      "originPort": "",
+      "originCoords": [
+        0,
+        0
+      ],
+      "destPort": "Jebel Ali",
+      "destCoords": [
+        25.01,
+        55.06
+      ],
+      "shippedDate": "",
+      "etaDays": 14,
+      "etaDate": "",
+      "etaLive": false,
+      "weight": "17,652 KGS",
+      "volume": "",
+      "hsCode": "",
+      "status": "onwater",
+      "arrivedDate": null,
+      "progress": 50,
+      "vesselCoords": [
+        12.505,
+        27.53
+      ],
+      "freight": "Prepaid",
+      "region": "UAE",
+      "blFile": "YL BL - EGLV001600049964.pdf",
+      "trackingSource": "estimated",
+      "trackingUpdated": null,
+      "lastEvent": "",
+      "lastEventDate": "",
+      "lastEventPort": "",
+      "eventHistory": [],
+      "parsedAt": "2026-03-09T23:03:39.192180"
+    },
+    {
+      "id": "24015a9a",
+      "supplier": "YEAR LONG INDUSTRIAL CO., LTD |",
+      "goods": "ACRYLIC SHEETS FREIGHT PREPAID\nSOHAR",
+      "blNumber": "Shipper",
+      "vessel": "eas",
+      "containers": [
+        "TEMU0210532"
+      ],
+      "containerType": "1x20GP",
+      "originPort": "",
+      "originCoords": [
+        0,
+        0
+      ],
+      "destPort": "Sohar",
+      "destCoords": [
+        24.36,
+        56.74
+      ],
+      "shippedDate": "",
+      "etaDays": 14,
+      "etaDate": "",
+      "etaLive": false,
+      "weight": "16,986 KGS",
+      "volume": "",
+      "hsCode": "39205100",
+      "status": "onwater",
+      "arrivedDate": null,
+      "progress": 50,
+      "vesselCoords": [
+        12.18,
+        28.37
+      ],
+      "freight": "Prepaid",
+      "region": "Oman",
+      "blFile": "YL BL.pdf",
+      "trackingSource": "estimated",
+      "trackingUpdated": null,
+      "lastEvent": "",
+      "lastEventDate": "",
+      "lastEventPort": "",
+      "eventHistory": [],
+      "parsedAt": "2026-03-09T23:03:42.154796"
+    },
+    {
+      "id": "3df1a918",
+      "supplier": "R. O. C.\nIIARINE CORPOP,ATION (TAIWAII)",
+      "goods": "ACRYLIC SHEETS\nBAITRJAIN",
+      "blNumber": "8GLV001600049875",
+      "vessel": "No.",
+      "containers": [],
+      "containerType": "—",
+      "originPort": "",
+      "originCoords": [
+        0,
+        0
+      ],
+      "destPort": "Jebel Ali",
+      "destCoords": [
+        25.01,
+        55.06
+      ],
+      "shippedDate": "",
+      "etaDays": 14,
+      "etaDate": "",
+      "etaLive": false,
+      "weight": "—",
+      "volume": "",
+      "hsCode": "",
+      "status": "onwater",
+      "arrivedDate": null,
+      "progress": 50,
+      "vesselCoords": [
+        12.505,
+        27.53
+      ],
+      "freight": "Collect",
+      "region": "Bahrain",
+      "blFile": "YY0382 BL.pdf",
+      "trackingSource": "estimated",
+      "trackingUpdated": null,
+      "lastEvent": "",
+      "lastEventDate": "",
+      "lastEventPort": "",
+      "eventHistory": [],
+      "parsedAt": "2026-03-09T23:03:43.829228"
+    },
+    {
+      "id": "9d2c4fcb",
+      "supplier": "and the weight,measure,quantity",
+      "goods": "PLASTICS CO",
+      "blNumber": "Zibo - Bahrain",
+      "vessel": "Vessel KMTC DAMMAM Date 2026",
+      "containers": [
+        "TGCU2306365"
+      ],
+      "containerType": "1x20GP",
+      "originPort": "",
+      "originCoords": [
+        0,
+        0
+      ],
+      "destPort": "Jebel Ali",
+      "destCoords": [
+        25.01,
+        55.06
+      ],
+      "shippedDate": "",
+      "etaDays": 14,
+      "etaDate": "",
+      "etaLive": false,
+      "weight": "11,700 KGS",
+      "volume": "",
+      "hsCode": "39211290",
+      "status": "onwater",
+      "arrivedDate": null,
+      "progress": 50,
+      "vesselCoords": [
+        12.505,
+        27.53
+      ],
+      "freight": "Prepaid",
+      "region": "Bahrain",
+      "blFile": "Zibo - Bahrain.pdf",
+      "trackingSource": "estimated",
+      "trackingUpdated": null,
+      "lastEvent": "",
+      "lastEventDate": "",
+      "lastEventPort": "",
+      "eventHistory": [],
+      "parsedAt": "2026-03-09T23:03:45.000024"
+    },
+    {
+      "id": "528eddd1",
+      "supplier": "Load and Count",
+      "goods": "PLASTICS CO",
+      "blNumber": "ZIBO BL BL2544",
+      "vessel": "—",
+      "containers": [
+        "FYCU1096903"
+      ],
+      "containerType": "1x40HQ",
+      "originPort": "",
+      "originCoords": [
+        0,
+        0
+      ],
+      "destPort": "Jebel Ali",
+      "destCoords": [
+        25.01,
+        55.06
+      ],
+      "shippedDate": "",
+      "etaDays": 14,
+      "etaDate": "",
+      "etaLive": false,
+      "weight": "24,700 KGS",
+      "volume": "",
+      "hsCode": "",
+      "status": "onwater",
+      "arrivedDate": null,
+      "progress": 50,
+      "vesselCoords": [
+        12.505,
+        27.53
+      ],
+      "freight": "Collect",
+      "region": "Oman",
+      "blFile": "ZIBO BL BL2544.PDF",
+      "trackingSource": "estimated",
+      "trackingUpdated": null,
+      "lastEvent": "",
+      "lastEventDate": "",
+      "lastEventPort": "",
+      "eventHistory": [],
+      "parsedAt": "2026-03-09T23:03:46.130096"
+    }
+  ]
+}

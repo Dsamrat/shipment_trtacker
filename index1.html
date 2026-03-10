@@ -1,0 +1,645 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Blue Rhine — Sea Freight Shipment Tracker</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --dhl-yellow:#FFCC00;--dhl-red:#D40511;--brand-navy:#0B1F3F;
+  --brand-blue:#1A3E6F;--brand-light:#F4F6FA;--brand-dark:#0D1B2A;
+  --card-bg:#FFFFFF;--text:#1E293B;--text-light:#64748B;
+  --success:#10B981;--warning:#F59E0B;--danger:#EF4444;--info:#3B82F6;
+  --border:#E2E8F0;--radius:12px;--shadow:0 2px 12px rgba(0,0,0,.08);
+}
+html{font-size:14px}
+body{font-family:'Segoe UI',system-ui,-apple-system,sans-serif;background:var(--brand-light);color:var(--text);overflow-x:hidden}
+
+/* ── Topbar ─────────────────────────────────── */
+.topbar{background:linear-gradient(135deg,var(--brand-navy),var(--brand-blue));color:#fff;display:flex;align-items:center;justify-content:space-between;padding:0 24px;height:60px;position:sticky;top:0;z-index:1000;box-shadow:0 2px 16px rgba(0,0,0,.25)}
+.topbar .logo-area{display:flex;align-items:center;gap:12px}
+.topbar .logo-box{width:40px;height:40px;border-radius:8px;background:var(--dhl-yellow);display:flex;align-items:center;justify-content:center}
+.topbar .brand-text{font-size:1.15rem;font-weight:700;letter-spacing:.3px}
+.topbar .brand-text b{color:var(--dhl-yellow)}
+.topbar .subtitle{font-size:.65rem;opacity:.55;margin-top:1px}
+.topbar .nav-right{display:flex;align-items:center;gap:10px;font-size:.8rem}
+
+/* ── Refresh Button ─────────────────────────── */
+.refresh-btn{display:flex;align-items:center;gap:7px;background:linear-gradient(135deg,#10B981,#059669);color:#fff;border:none;padding:7px 18px;border-radius:20px;font-weight:700;font-size:.8rem;cursor:pointer;transition:.25s;box-shadow:0 2px 10px rgba(16,185,129,.35)}
+.refresh-btn:hover{transform:translateY(-1px);box-shadow:0 4px 16px rgba(16,185,129,.5)}
+.refresh-btn:active{transform:scale(.97)}
+.refresh-btn .ri{display:inline-flex;transition:transform .6s}
+.refresh-btn.spinning .ri{animation:spin .8s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+/* ── Sync Status ────────────────────────────── */
+.sync-status{display:flex;align-items:center;gap:6px;font-size:.7rem;color:rgba(255,255,255,.65);padding:4px 10px;border-radius:14px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.1)}
+.sync-dot{width:7px;height:7px;border-radius:50%;flex-shrink:0}
+.sync-dot.on{background:#10B981;box-shadow:0 0 6px rgba(16,185,129,.6);animation:pulse 2s infinite}
+.sync-dot.off{background:#F59E0B}
+.dhl-badge{background:var(--dhl-yellow);color:var(--dhl-red);font-weight:900;padding:3px 9px;border-radius:4px;font-size:.7rem;letter-spacing:1px}
+
+/* ── Region Bar ─────────────────────────────── */
+.region-bar{display:flex;align-items:center;gap:10px;padding:14px 24px;background:#fff;border-bottom:1px solid var(--border);box-shadow:0 1px 4px rgba(0,0,0,.04)}
+.region-bar .label{font-size:.78rem;font-weight:700;color:var(--brand-navy);margin-right:4px}
+.region-btn{padding:6px 18px;border-radius:20px;font-size:.76rem;font-weight:700;border:2px solid var(--border);background:#fff;cursor:pointer;transition:.15s;white-space:nowrap;position:relative}
+.region-btn:hover{border-color:var(--brand-blue);color:var(--brand-blue)}
+.region-btn.active{background:var(--brand-navy);color:#fff;border-color:var(--brand-navy)}
+.region-btn .count{display:inline-block;background:rgba(0,0,0,.12);padding:1px 7px;border-radius:10px;font-size:.65rem;margin-left:5px}
+.region-btn.active .count{background:rgba(255,255,255,.25)}
+
+/* ── KPI Strip ──────────────────────────────── */
+.kpi-strip{display:grid;grid-template-columns:repeat(6,1fr);gap:14px;padding:16px 24px}
+.kpi-card{background:var(--card-bg);border-radius:var(--radius);padding:16px 18px;box-shadow:var(--shadow);display:flex;align-items:center;gap:12px;border-left:4px solid var(--brand-blue);transition:.2s}
+.kpi-card:hover{transform:translateY(-2px)}
+.kpi-card.updating{opacity:.5;transform:scale(.97)}
+.kpi-icon{width:42px;height:42px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:1.3rem;flex-shrink:0}
+.kpi-value{font-size:1.6rem;font-weight:800;line-height:1.1}
+.kpi-label{font-size:.7rem;color:var(--text-light);font-weight:500;text-transform:uppercase;letter-spacing:.5px;margin-top:2px}
+
+/* ── Main Grid ──────────────────────────────── */
+.main-grid{display:grid;grid-template-columns:330px 1fr;gap:0;padding:0 24px 16px;height:52vh;min-height:460px}
+
+/* ── Sidebar ────────────────────────────────── */
+.sidebar{background:var(--card-bg);border-radius:var(--radius) 0 0 var(--radius);box-shadow:var(--shadow);display:flex;flex-direction:column;overflow:hidden;border-right:1px solid var(--border)}
+.sidebar-header{padding:14px 16px 10px;border-bottom:1px solid var(--border)}
+.sidebar-header h3{font-size:.95rem;font-weight:700;margin-bottom:8px;display:flex;align-items:center;gap:6px}
+.filter-row{display:flex;gap:6px;flex-wrap:wrap}
+.filter-btn{padding:3px 10px;border-radius:14px;font-size:.68rem;font-weight:600;border:1.5px solid var(--border);background:#fff;cursor:pointer;transition:.15s;white-space:nowrap}
+.filter-btn:hover,.filter-btn.active{background:var(--brand-navy);color:#fff;border-color:var(--brand-navy)}
+.search-box{width:100%;padding:7px 11px;border:1.5px solid var(--border);border-radius:8px;font-size:.8rem;margin-top:8px;outline:none;transition:.2s}
+.search-box:focus{border-color:var(--brand-blue);box-shadow:0 0 0 3px rgba(26,62,111,.1)}
+.shipment-list{flex:1;overflow-y:auto;padding:6px}
+.shipment-list::-webkit-scrollbar{width:4px}
+.shipment-list::-webkit-scrollbar-thumb{background:#CBD5E1;border-radius:4px}
+
+/* ── Ship Card ──────────────────────────────── */
+.ship-card{background:#fff;border:1.5px solid var(--border);border-radius:10px;padding:12px 14px;margin-bottom:6px;cursor:pointer;transition:.2s;position:relative;animation:slideIn .3s ease}
+.ship-card:hover{border-color:var(--brand-blue);box-shadow:0 3px 12px rgba(26,62,111,.1)}
+.ship-card.active{border-color:var(--brand-blue);background:rgba(26,62,111,.03)}
+.ship-card.expiring{opacity:.5;border-style:dashed}
+.card-top{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:5px}
+.supplier-name{font-weight:700;font-size:.84rem;color:var(--brand-navy);line-height:1.2}
+.bl-num{font-size:.65rem;color:var(--text-light);font-family:monospace;margin-top:1px}
+.status-badge{padding:2px 9px;border-radius:10px;font-size:.62rem;font-weight:700;white-space:nowrap;text-transform:uppercase;letter-spacing:.3px;flex-shrink:0}
+.status-onwater{background:#DBEAFE;color:#1E40AF}
+.status-nearing{background:#FEF3C7;color:#92400E}
+.status-arrived{background:#D1FAE5;color:#065F46}
+.status-delayed{background:#FEE2E2;color:#991B1B}
+.route-line{display:flex;align-items:center;gap:5px;margin:6px 0;font-size:.72rem;color:var(--text-light)}
+.route-line .dot{width:6px;height:6px;border-radius:50%;flex-shrink:0}
+.route-line .line{flex:1;height:2px;background:linear-gradient(90deg,var(--info),var(--success));border-radius:2px;position:relative}
+.route-line .line .pdot{position:absolute;top:-3px;width:8px;height:8px;border-radius:50%;background:var(--dhl-red);border:2px solid #fff;box-shadow:0 0 4px rgba(0,0,0,.3)}
+.card-details{display:grid;grid-template-columns:1fr 1fr;gap:3px;font-size:.68rem;color:var(--text-light)}
+.card-details .di{display:flex;align-items:center;gap:3px}
+.card-details .di strong{color:var(--text);font-weight:600}
+.card-meta{margin-top:6px;padding-top:5px;border-top:1px dashed var(--border);font-size:.65rem;color:var(--text-light);display:flex;align-items:center;gap:4px}
+.card-meta .cd{font-weight:700;color:var(--text)}
+.region-tag{display:inline-block;padding:1px 6px;border-radius:6px;font-size:.58rem;font-weight:700;text-transform:uppercase;letter-spacing:.3px;margin-left:auto}
+.region-tag.uae{background:#DBEAFE;color:#1E40AF}
+.region-tag.qatar{background:#F3E8FF;color:#7C3AED}
+.region-tag.kuwait{background:#FEF3C7;color:#92400E}
+.region-tag.bahrain{background:#FCE7F3;color:#BE185D}
+.region-tag.oman{background:#D1FAE5;color:#065F46}
+
+/* ── Tracking Source Tags ──────────────────── */
+.tracking-tag{display:inline-block;padding:1px 6px;border-radius:6px;font-size:.56rem;font-weight:800;text-transform:uppercase;letter-spacing:.4px;margin-left:4px}
+.tracking-tag.live{background:#10B981;color:#fff;box-shadow:0 0 6px rgba(16,185,129,.4);animation:pulse 2s infinite}
+.tracking-tag.est{background:#E2E8F0;color:#94A3B8}
+
+/* ── Map ────────────────────────────────────── */
+.map-area{border-radius:0 var(--radius) var(--radius) 0;overflow:hidden;box-shadow:var(--shadow);position:relative}
+#mapContainer{width:100%;height:100%;min-height:460px;z-index:1}
+.map-legend{position:absolute;bottom:14px;left:14px;z-index:999;background:rgba(255,255,255,.94);border-radius:10px;padding:10px 14px;box-shadow:0 2px 12px rgba(0,0,0,.15);font-size:.68rem;backdrop-filter:blur(8px)}
+.map-legend h4{font-size:.74rem;margin-bottom:6px;color:var(--brand-navy)}
+.legend-item{display:flex;align-items:center;gap:7px;margin-bottom:3px}
+.legend-dot{width:10px;height:10px;border-radius:50%;flex-shrink:0}
+
+/* ── Detail Panel ───────────────────────────── */
+.detail-panel{position:absolute;top:10px;right:10px;z-index:999;width:310px;background:rgba(255,255,255,.97);border-radius:12px;padding:18px;box-shadow:0 8px 32px rgba(0,0,0,.18);display:none;backdrop-filter:blur(12px);max-height:calc(100% - 20px);overflow-y:auto}
+.detail-panel.show{display:block}
+.detail-panel .close-btn{position:absolute;top:8px;right:10px;background:none;border:none;font-size:1.1rem;cursor:pointer;color:var(--text-light)}
+.detail-panel h3{font-size:.95rem;font-weight:800;color:var(--brand-navy);margin-bottom:3px;padding-right:24px}
+.detail-bl{font-size:.68rem;color:var(--text-light);font-family:monospace;margin-bottom:12px}
+.detail-row{display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid var(--border);font-size:.76rem}
+.detail-row:last-child{border-bottom:none}
+.detail-row .lbl{color:var(--text-light);font-weight:500}
+.detail-row .val{font-weight:700;color:var(--text);text-align:right;max-width:55%}
+.progress-section{margin-top:12px}
+.progress-bar{height:7px;background:#E2E8F0;border-radius:4px;overflow:hidden;margin-top:5px}
+.progress-fill{height:100%;border-radius:4px;transition:.4s}
+
+/* ── News Strip ─────────────────────────────── */
+.news-strip{margin:0 24px 16px;background:var(--card-bg);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden}
+.news-header{background:linear-gradient(135deg,var(--brand-navy),var(--brand-blue));color:#fff;padding:10px 18px;font-weight:700;font-size:.85rem;display:flex;align-items:center;justify-content:space-between}
+.news-header .badge{background:var(--dhl-yellow);color:var(--brand-navy);padding:2px 9px;border-radius:10px;font-size:.65rem;font-weight:800}
+.news-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:0}
+.news-item{padding:12px 16px;border-right:1px solid var(--border);transition:.15s;cursor:pointer}
+.news-item:last-child{border-right:none}
+.news-item:hover{background:rgba(26,62,111,.03)}
+.news-tag{display:inline-block;padding:2px 7px;border-radius:5px;font-size:.58rem;font-weight:700;text-transform:uppercase;letter-spacing:.4px;margin-bottom:5px}
+.tag-port{background:#DBEAFE;color:#1E40AF}
+.tag-liner{background:#FEF3C7;color:#92400E}
+.tag-disruption{background:#FEE2E2;color:#991B1B}
+.tag-update{background:#D1FAE5;color:#065F46}
+.news-title{font-weight:700;font-size:.78rem;line-height:1.3;margin-bottom:3px}
+.news-desc{font-size:.68rem;color:var(--text-light);line-height:1.4}
+.news-time{font-size:.62rem;color:#94A3B8;margin-top:5px}
+
+/* ── Toast ──────────────────────────────────── */
+.toast{position:fixed;top:74px;right:24px;z-index:2000;background:#fff;border-radius:10px;padding:12px 18px;box-shadow:0 8px 32px rgba(0,0,0,.18);border-left:4px solid var(--success);transform:translateX(120%);transition:transform .4s cubic-bezier(.2,.8,.2,1);max-width:340px;display:flex;align-items:flex-start;gap:10px}
+.toast.show{transform:translateX(0)}
+.toast-icon{font-size:1.2rem;flex-shrink:0}
+.toast-title{font-weight:700;font-size:.8rem;color:var(--brand-navy)}
+.toast-msg{font-size:.7rem;color:var(--text-light);margin-top:1px;line-height:1.3}
+
+/* ── Animations ─────────────────────────────── */
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.5}}
+.pulse{animation:pulse 2s infinite}
+@keyframes slideIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
+
+/* ── Responsive ─────────────────────────────── */
+@media(max-width:1200px){.kpi-strip{grid-template-columns:repeat(3,1fr)}.news-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:900px){.main-grid{grid-template-columns:1fr;height:auto}.map-area{height:380px;border-radius:var(--radius)}.sidebar{border-radius:var(--radius);margin-bottom:12px}.kpi-strip{grid-template-columns:repeat(2,1fr)}.region-bar{flex-wrap:wrap}}
+
+/* ── Leaflet Custom ─────────────────────────── */
+.vessel-marker{background:var(--dhl-red);width:12px;height:12px;border-radius:50%;border:2.5px solid #fff;box-shadow:0 0 8px rgba(212,5,17,.5);position:relative}
+.vessel-marker::after{content:'';position:absolute;inset:-5px;border-radius:50%;border:2px solid var(--dhl-red);opacity:.4;animation:pulse 2s infinite}
+.vessel-marker.live-tracked{background:#10B981;box-shadow:0 0 12px rgba(16,185,129,.7)}
+.vessel-marker.live-tracked::after{border-color:#10B981}
+.vessel-marker.dim-fallback{background:#94A3B8;box-shadow:0 0 4px rgba(148,163,184,.4);border-color:#e2e8f0}
+.vessel-marker.dim-fallback::after{display:none}
+.vessel-label{background:rgba(212,5,17,.9);color:#fff;padding:2px 7px;border-radius:5px;font-size:10px;font-weight:700;white-space:nowrap;box-shadow:0 2px 8px rgba(0,0,0,.2);border:none}
+.port-label{background:rgba(11,31,63,.85);color:#fff;padding:2px 6px;border-radius:4px;font-size:9px;font-weight:600;white-space:nowrap;box-shadow:0 1px 6px rgba(0,0,0,.15);border:none}
+.empty-state{text-align:center;padding:40px 20px;color:var(--text-light)}
+.empty-state .icon{font-size:2rem;margin-bottom:6px}
+</style>
+</head>
+<body>
+
+<!-- ═══ TOPBAR ═══ -->
+<div class="topbar">
+  <div class="logo-area">
+    <div class="logo-box"><svg width="28" height="28" viewBox="0 0 28 28"><rect width="28" height="28" rx="4" fill="#FFCC00"/><text x="14" y="19" text-anchor="middle" font-size="8.5" font-weight="900" fill="#D40511">BR</text></svg></div>
+    <div><div class="brand-text"><b>Blue Rhine</b> Shipment Tracker</div><div class="subtitle">Sea Freight Visibility Dashboard</div></div>
+  </div>
+  <div class="nav-right">
+    <div class="sync-status"><span class="sync-dot on" id="syncDot"></span><span id="syncLabel">Auto-Sync ON</span><span id="lastSync" style="opacity:.5">—</span></div>
+    <button class="refresh-btn" id="refreshBtn" onclick="manualRefresh()"><span class="ri" id="refreshIcon">&#x21BB;</span> Refresh</button>
+    <div class="dhl-badge">POWERED BY BR</div>
+  </div>
+</div>
+
+<!-- ═══ REGION BAR ═══ -->
+<div class="region-bar" id="regionBar"></div>
+
+<!-- ═══ TOAST ═══ -->
+<div class="toast" id="toast"><span class="toast-icon" id="toastIcon"></span><div><div class="toast-title" id="toastTitle"></div><div class="toast-msg" id="toastMsg"></div></div></div>
+
+<!-- ═══ KPI STRIP ═══ -->
+<div class="kpi-strip" id="kpiStrip"></div>
+
+<!-- ═══ MAIN ═══ -->
+<div class="main-grid">
+  <div class="sidebar">
+    <div class="sidebar-header">
+      <h3>&#x1F6A2; Active Shipments <span id="shipCount" style="font-size:.72rem;color:var(--text-light);font-weight:400"></span></h3>
+      <div class="filter-row" id="filterRow"></div>
+      <input type="text" class="search-box" id="searchBox" placeholder="Search supplier, B/L, vessel, goods..." oninput="applyFilters()">
+    </div>
+    <div class="shipment-list" id="shipmentList"></div>
+  </div>
+  <div class="map-area">
+    <div id="mapContainer"></div>
+    <div class="detail-panel" id="detailPanel"><button class="close-btn" onclick="closeDetail()">&#x2715;</button><div id="detailContent"></div></div>
+    <div class="map-legend"><h4>Legend</h4><div class="legend-item"><div class="legend-dot" style="background:var(--dhl-red)"></div> Vessel</div><div class="legend-item"><div class="legend-dot" style="background:var(--brand-blue)"></div> Origin Port</div><div class="legend-item"><div class="legend-dot" style="background:var(--success)"></div> Destination</div><div class="legend-item"><div style="width:20px;height:2px;background:linear-gradient(90deg,var(--info),var(--success));border-radius:2px"></div> Route</div></div>
+  </div>
+</div>
+
+<!-- ═══ NEWS ═══ -->
+<div class="news-strip">
+  <div class="news-header"><span>&#x1F4E1; Maritime News &amp; Port Alerts</span><span class="badge">LIVE</span></div>
+  <div class="news-grid" id="newsGrid"></div>
+</div>
+
+<script>
+// ════════════════════════════════════════════════
+// CONFIGURATION
+// ════════════════════════════════════════════════
+var DATA_URL = "shipments.json";   // Same folder — works on any host
+var SYNC_INTERVAL = 60000;         // Auto-refresh every 60s
+var EXPIRY_DAYS = 20;
+
+var allShipments = [];
+var visibleShipments = [];
+var activeRegion = "All";
+var activeStatus = "all";
+var map, vesselMarkers = {}, routeLines = {}, portMarkersList = [];
+var selectedId = null;
+var syncTimer = null;
+var isServerHosted = false; // Will be set to true if XHR fetch succeeds
+
+var STATUS_LABELS = {onwater:"On Water",nearing:"Nearing Destination",arrived:"Arrived",delayed:"Delayed"};
+var STATUS_COLORS = {onwater:"#3B82F6",nearing:"#F59E0B",arrived:"#10B981",delayed:"#EF4444"};
+var REGION_COLORS = {UAE:"uae",Qatar:"qatar",Kuwait:"kuwait",Bahrain:"bahrain",Oman:"oman"};
+
+var NEWS = [
+  {tag:"Port",cls:"tag-port",title:"Jebel Ali Port - Congestion Advisory",desc:"Moderate congestion reported at Jebel Ali with avg. 1.5 day berthing delays for container vessels this week.",time:"2 hours ago"},
+  {tag:"Liner",cls:"tag-liner",title:"ESL Shipping - Schedule Update",desc:"ESL SANA 02605W voyage updated: revised ETA Jebel Ali March 2. All containers on track.",time:"5 hours ago"},
+  {tag:"Disruption",cls:"tag-disruption",title:"Red Sea Situation - Ongoing",desc:"Houthi attacks continue affecting Suez-bound traffic. Some carriers re-routing via Cape of Good Hope.",time:"8 hours ago"},
+  {tag:"Update",cls:"tag-update",title:"WAN HAI - Arrival Confirmed",desc:"WAN HAI A17 successfully discharged at Jebel Ali. Container WHSU6876580 cleared for customs.",time:"1 day ago"}
+];
+
+
+// ════════════════════════════════════════════════
+// LOAD DATA (embedded first, then live fetch as upgrade)
+// ════════════════════════════════════════════════
+function loadData(data, callback) {
+  allShipments = data.shipments || [];
+  computeFields();
+  if (callback) callback(data);
+}
+
+function fetchData(callback) {
+  var xhr = new XMLHttpRequest();
+  xhr.open("GET", DATA_URL + "?t=" + Date.now(), true);
+  xhr.timeout = 8000;
+  xhr.onreadystatechange = function() {
+    if (xhr.readyState === 4) {
+      if (xhr.status === 200) {
+        try {
+          var data = JSON.parse(xhr.responseText);
+          loadData(data, callback);
+        } catch(e) {
+          console.error("shipments.json parse error:", e);
+          showNoDataState("Invalid JSON in shipments.json — check the file.");
+        }
+      } else {
+        console.warn("shipments.json not available (HTTP " + xhr.status + ").");
+        showNoDataState("shipments.json not found. Run bl_sync.py first, then serve via local web server.");
+      }
+    }
+  };
+  xhr.ontimeout = function() {
+    showNoDataState("Fetch timed out. Ensure shipments.json is in same folder and you are running a local server.");
+  };
+  try { xhr.send(); } catch(e) {
+    showNoDataState("Cannot fetch via file:// protocol. Run:  python -m http.server 8080  then open http://localhost:8080");
+  }
+}
+
+function showNoDataState(reason) {
+  allShipments = [];
+  renderRegionBar();
+  applyFilters();
+  document.getElementById("lastSync").textContent = "No data";
+  document.getElementById("syncDot").className = "sync-dot off";
+  document.getElementById("syncLabel").textContent = "Waiting for data";
+  showToast("\u26a0\ufe0f", "No Shipment Data", reason, 9000);
+}
+
+
+function computeFields() {
+  var now = new Date();
+  allShipments.forEach(function(s) {
+    if (!s.shippedDate) return;
+    var shipped = new Date(s.shippedDate);
+    s.etaDate = new Date(shipped.getTime() + s.etaDays * 86400000);
+    s.daysInTransit = Math.floor((now - shipped) / 86400000);
+    s.daysToEta = Math.max(0, Math.floor((s.etaDate - now) / 86400000));
+    if (s.status !== "arrived") {
+      s.progress = Math.min(98, Math.max(0, Math.round((s.daysInTransit / s.etaDays) * 100)));
+    }
+    s.etaFormatted = s.etaDate.toLocaleDateString("en-GB",{day:"2-digit",month:"short",year:"numeric"});
+    s.shippedFormatted = shipped.toLocaleDateString("en-GB",{day:"2-digit",month:"short",year:"numeric"});
+    if (s.arrivedDate) {
+      var arr = new Date(s.arrivedDate);
+      s.arrivedFormatted = arr.toLocaleDateString("en-GB",{day:"2-digit",month:"short",year:"numeric"});
+      s._daysSinceArrival = Math.floor((now - arr) / 86400000);
+      s._isExpiring = s._daysSinceArrival >= 15;
+    }
+  });
+}
+
+// ════════════════════════════════════════════════
+// REGION BAR
+// ════════════════════════════════════════════════
+function renderRegionBar() {
+  var counts = {All: allShipments.length};
+  allShipments.forEach(function(s) { counts[s.region] = (counts[s.region]||0) + 1; });
+  var regions = ["All","UAE","Qatar","Kuwait","Bahrain","Oman"];
+  var html = '<span class="label">Region:</span>';
+  regions.forEach(function(r) {
+    if (r !== "All" && !counts[r]) return;
+    var c = counts[r] || 0;
+    var act = activeRegion === r ? " active" : "";
+    html += '<button class="region-btn' + act + '" onclick="setRegion(\'' + r + '\',this)">' + r + '<span class="count">' + c + '</span></button>';
+  });
+  document.getElementById("regionBar").innerHTML = html;
+}
+
+function setRegion(r, el) {
+  activeRegion = r;
+  document.querySelectorAll(".region-btn").forEach(function(b){b.classList.remove("active")});
+  if(el) el.classList.add("active");
+  applyFilters();
+  renderRegionBar();
+}
+
+// ════════════════════════════════════════════════
+// KPIs
+// ════════════════════════════════════════════════
+function renderKPIs(list) {
+  var total=list.length, onw=0, near=0, arr=0, ctrs=0, wt=0, liveCount=0;
+  list.forEach(function(s){
+    if(s.status==="onwater")onw++;if(s.status==="nearing")near++;if(s.status==="arrived")arr++;
+    ctrs+=(s.containers||[]).length||1;
+    var w=parseFloat((s.weight||"0").replace(/,/g,""));if(!isNaN(w))wt+=w;
+    if(s.trackingSource==="live")liveCount++;
+  });
+  var kpis=[
+    {i:"\u{1F4E6}",v:total,l:"Active Shipments",c:"var(--brand-blue)",bg:"#EBF5FF"},
+    {i:"\u{1F6A2}",v:onw,l:"On Water",c:"var(--info)",bg:"#DBEAFE"},
+    {i:"\u23F3",v:near,l:"Nearing Port",c:"var(--warning)",bg:"#FEF3C7"},
+    {i:"\u2705",v:arr,l:"Arrived (<20d)",c:"var(--success)",bg:"#D1FAE5"},
+    {i:"\u{1F4E1}",v:liveCount,l:"Live Tracked",c:"#10B981",bg:"#D1FAE5"},
+    {i:"\u{1F4D0}",v:ctrs,l:"Containers",c:"#8B5CF6",bg:"#EDE9FE"}
+  ];
+  document.getElementById("kpiStrip").innerHTML = kpis.map(function(k){
+    return '<div class="kpi-card" style="border-left-color:'+k.c+'"><div class="kpi-icon" style="background:'+k.bg+'">'+k.i+'</div><div><div class="kpi-value" style="color:'+k.c+'">'+k.v+'</div><div class="kpi-label">'+k.l+'</div></div></div>';
+  }).join("");
+}
+
+// ════════════════════════════════════════════════
+// STATUS FILTERS
+// ════════════════════════════════════════════════
+function renderStatusFilters(list) {
+  var html = '<button class="filter-btn'+(activeStatus==="all"?" active":"")+'" onclick="setStatus(\'all\',this)">All</button>';
+  ["onwater","nearing","arrived"].forEach(function(st){
+    if(list.some(function(s){return s.status===st}))
+      html+='<button class="filter-btn'+(activeStatus===st?" active":"")+'" onclick="setStatus(\''+st+'\',this)">'+STATUS_LABELS[st]+'</button>';
+  });
+  document.getElementById("filterRow").innerHTML=html;
+}
+
+function setStatus(s,el){activeStatus=s;document.querySelectorAll(".filter-btn").forEach(function(b){b.classList.remove("active")});if(el)el.classList.add("active");applyFilters();}
+
+// ════════════════════════════════════════════════
+// MASTER FILTER
+// ════════════════════════════════════════════════
+function applyFilters() {
+  var q = document.getElementById("searchBox").value.toLowerCase();
+  var list = allShipments;
+  // Region
+  if (activeRegion !== "All") list = list.filter(function(s){return s.region===activeRegion});
+  // Status
+  if (activeStatus !== "all") list = list.filter(function(s){return s.status===activeStatus});
+  // Search
+  if (q) list = list.filter(function(s){
+    return (s.supplier||"").toLowerCase().indexOf(q)>=0||(s.blNumber||"").toLowerCase().indexOf(q)>=0||
+           (s.vessel||"").toLowerCase().indexOf(q)>=0||(s.goods||"").toLowerCase().indexOf(q)>=0||
+           (s.originPort||"").toLowerCase().indexOf(q)>=0||(s.destPort||"").toLowerCase().indexOf(q)>=0;
+  });
+  visibleShipments = list;
+  renderKPIs(list);
+  renderStatusFilters(list);
+  renderShipmentList(list);
+  if(map) renderMapMarkers(list);
+  document.getElementById("shipCount").textContent="("+list.length+" of "+allShipments.length+")";
+}
+
+// ════════════════════════════════════════════════
+// SHIPMENT LIST
+// ════════════════════════════════════════════════
+function renderShipmentList(list) {
+  var el = document.getElementById("shipmentList");
+  if(!list.length){el.innerHTML='<div class="empty-state"><div class="icon">\u{1F6A2}</div><div style="font-weight:600">No shipments match</div><div style="font-size:.76rem;margin-top:3px">Adjust filters or search.</div></div>';return;}
+  el.innerHTML = list.map(function(s){
+    var exp = s._isExpiring?" expiring":"";
+    var rc = REGION_COLORS[s.region]||"uae";
+    var isLive = s.trackingSource==="live";
+    var trackTag = isLive?'<span class="tracking-tag live">LIVE</span>':'<span class="tracking-tag est">EST</span>';
+    var meta = "";
+    if(s.status==="arrived"&&s._daysSinceArrival!=null){
+      var rem=EXPIRY_DAYS-s._daysSinceArrival;
+      meta='<div class="card-meta">\u2705 Arrived '+(s.arrivedFormatted||"")+'<span class="cd">('+rem+'d to archive)</span><span class="region-tag '+rc+'">'+s.region+'</span></div>';
+    } else if(s.daysToEta>0){
+      meta='<div class="card-meta">\u{1F551} <span class="cd">'+s.daysToEta+'d to destination</span><span class="region-tag '+rc+'">'+s.region+'</span></div>';
+    } else {
+      meta='<div class="card-meta"><span class="region-tag '+rc+'">'+s.region+'</span></div>';
+    }
+    return '<div class="ship-card'+exp+'" data-id="'+s.id+'" onclick="selectShipment(\''+s.id+'\')">' +
+      '<div class="card-top"><div><div class="supplier-name">'+s.supplier+'</div><div class="bl-num">B/L: '+s.blNumber+'</div></div>' +
+      '<span class="status-badge status-'+s.status+'">'+(STATUS_LABELS[s.status]||s.status)+'</span>'+trackTag+'</div>' +
+      '<div class="route-line"><span class="dot" style="background:var(--info)"></span><span style="font-size:.66rem">'+s.originPort+'</span>' +
+      '<div class="line"><div class="pdot" style="left:'+Math.min(95,s.progress)+'%"></div></div>' +
+      '<span style="font-size:.66rem">'+s.destPort+'</span><span class="dot" style="background:var(--success)"></span></div>' +
+      '<div class="card-details">' +
+      '<div class="di">\u{1F6A2} <strong>'+(s.vessel||"—").split(" ").slice(0,2).join(" ")+'</strong></div>' +
+      '<div class="di">\u{1F4E6} <strong>'+(s.containerType||"—")+'</strong></div>' +
+      '<div class="di">\u{1F4C5} <strong>'+(s.shippedFormatted||"—")+'</strong></div>' +
+      '<div class="di">\u{1F3AF} <strong>'+(s.status==="arrived"?"Delivered":(s.etaFormatted||"—"))+'</strong></div>' +
+      '</div>'+meta+'</div>';
+  }).join("");
+}
+
+// ════════════════════════════════════════════════
+// MAP
+// ════════════════════════════════════════════════
+function clearMapLayers(){
+  Object.values(vesselMarkers).forEach(function(m){map.removeLayer(m)});
+  Object.values(routeLines).forEach(function(l){map.removeLayer(l)});
+  portMarkersList.forEach(function(m){map.removeLayer(m)});
+  vesselMarkers={};routeLines={};portMarkersList=[];
+}
+
+function initMap(){
+  map=L.map("mapContainer",{center:[20,65],zoom:3,minZoom:2,maxZoom:14,zoomControl:true,scrollWheelZoom:true});
+  L.tileLayer("https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png",{attribution:"\u00a9 OpenStreetMap \u00a9 CARTO",subdomains:"abcd",maxZoom:19}).addTo(map);
+  setTimeout(function(){map.invalidateSize()},250);
+  renderMapMarkers(visibleShipments);
+}
+
+function renderMapMarkers(list){
+  if(!map)return;clearMapLayers();
+  list.forEach(function(s){
+    var hasOrigin = s.originCoords && s.originCoords[0] && s.originCoords[0]!==0;
+    var hasDest   = s.destCoords   && s.destCoords[0]   && s.destCoords[0]!==0;
+    var hasVessel = s.vesselCoords && s.vesselCoords[0]  && s.vesselCoords[0]!==0;
+
+    // Draw route line only when both ends are known
+    if(hasOrigin && hasDest){
+      var route=curvedRoute(s.originCoords,s.destCoords);
+      var pl=L.polyline(route,{color:STATUS_COLORS[s.status]||"#3B82F6",weight:2,opacity:.5,dashArray:s.status==="arrived"?null:"7 5",smoothFactor:1.5}).addTo(map);
+      routeLines[s.id]=pl;
+      var om=L.circleMarker(s.originCoords,{radius:4,fillColor:"#3B82F6",fillOpacity:.85,color:"#fff",weight:1.5}).addTo(map).bindTooltip(s.originPort||"Origin",{className:"port-label",direction:"top",offset:[0,-6]});
+      portMarkersList.push(om);
+    }
+
+    // Always draw destination marker if known
+    if(hasDest){
+      var dm=L.circleMarker(s.destCoords,{radius:5,fillColor:"#10B981",fillOpacity:.85,color:"#fff",weight:1.5}).addTo(map).bindTooltip(s.destPort||"Destination",{className:"port-label",direction:"top",offset:[0,-6]});
+      portMarkersList.push(dm);
+    }
+
+    // Always draw vessel dot if coords exist
+    // Fallback: if vesselCoords missing but dest known, show dim dot at dest
+    var vcoords = hasVessel ? s.vesselCoords : (hasDest ? s.destCoords : null);
+    var isDimFallback = !hasVessel && hasDest;
+    if(vcoords){
+      var isLive   = s.trackingSource==="live";
+      var isArrived= s.status==="arrived";
+      var markerClass="vessel-marker"+(isArrived||isDimFallback?"":" pulse")+(isLive&&!isDimFallback?" live-tracked":"")+(isDimFallback?" dim-fallback":"");
+      var vi=L.divIcon({className:markerClass,iconSize:isDimFallback?[8,8]:[12,12],iconAnchor:isDimFallback?[4,4]:[6,6]});
+      var tooltipSrc=isDimFallback?'<span style="color:#94A3B8">[no GPS]</span>':(isLive?'<span style="color:#10B981;font-weight:800">[LIVE]</span>':'<span style="color:#94A3B8">[EST]</span>');
+      var mk=L.marker(vcoords,{icon:vi}).addTo(map).bindTooltip("<strong>"+(s.vessel||"—")+"</strong>"+tooltipSrc+"<br>"+s.supplier+"<br>"+(s.goods||"—"),{className:"vessel-label",direction:"top",offset:[0,-10]});
+      mk.on("click",(function(sid){return function(){selectShipment(sid)};})(s.id));
+      vesselMarkers[s.id]=mk;
+    }
+  });
+}
+
+function curvedRoute(a,b){var pts=[];for(var i=0;i<=50;i++){var t=i/50;pts.push([a[0]+(b[0]-a[0])*t+Math.sin(t*Math.PI)*-4,a[1]+(b[1]-a[1])*t]);}return pts;}
+
+// ════════════════════════════════════════════════
+// DETAIL PANEL
+// ════════════════════════════════════════════════
+function selectShipment(id){
+  selectedId=id;var s=allShipments.find(function(x){return x.id===id});if(!s)return;
+  document.querySelectorAll(".ship-card").forEach(function(c){c.classList.remove("active")});
+  var card=document.querySelector('.ship-card[data-id="'+id+'"]');if(card)card.classList.add("active");
+  Object.keys(routeLines).forEach(function(k){routeLines[k].setStyle({weight:k===id?4:2,opacity:k===id?1:.3})});
+  if(s.vesselCoords&&s.vesselCoords[0])map.flyTo(s.vesselCoords,5,{duration:1});
+  var pc=s.status==="arrived"?"var(--success)":s.status==="nearing"?"var(--warning)":"var(--info)";
+  var arc="";
+  if(s.status==="arrived"&&s._daysSinceArrival!=null){var r=EXPIRY_DAYS-s._daysSinceArrival;arc='<div class="detail-row"><span class="lbl">Auto-Archive In</span><span class="val" style="color:'+(r<=5?"var(--danger)":"var(--warning)")+'">'+r+' days</span></div>';}
+  document.getElementById("detailContent").innerHTML=
+    '<h3>'+s.supplier+'</h3><div class="detail-bl">B/L: '+s.blNumber+'</div>'+
+    '<span class="status-badge status-'+s.status+'" style="display:inline-block;margin-bottom:12px">'+
+    (STATUS_LABELS[s.status]||s.status)+'</span> <span class="region-tag '+(REGION_COLORS[s.region]||"uae")+'" style="font-size:.7rem;padding:3px 8px">'+s.region+'</span>'+
+    '<div class="detail-row"><span class="lbl">Goods</span><span class="val">'+s.goods+'</span></div>'+
+    '<div class="detail-row"><span class="lbl">Vessel</span><span class="val">'+(s.vessel||"—")+'</span></div>'+
+    '<div class="detail-row"><span class="lbl">Origin</span><span class="val">'+s.originPort+'</span></div>'+
+    '<div class="detail-row"><span class="lbl">Destination</span><span class="val">'+s.destPort+'</span></div>'+
+    '<div class="detail-row"><span class="lbl">Shipped</span><span class="val">'+(s.shippedFormatted||"—")+'</span></div>'+
+    '<div class="detail-row"><span class="lbl">ETA</span><span class="val">'+(s.status==="arrived"?"Delivered":(s.etaFormatted||"—"))+'</span></div>'+
+    (s.status==="arrived"&&s.arrivedFormatted?'<div class="detail-row"><span class="lbl">Arrived</span><span class="val">'+s.arrivedFormatted+'</span></div>':"")+
+    '<div class="detail-row"><span class="lbl">Transit</span><span class="val">'+(s.daysInTransit||"—")+' days</span></div>'+
+    '<div class="detail-row"><span class="lbl">Containers</span><span class="val">'+(s.containerType||"—")+'</span></div>'+
+    (s.containers&&s.containers.length?'<div class="detail-row"><span class="lbl">CNTR No.</span><span class="val" style="font-size:.66rem;font-family:monospace">'+s.containers.join(", ")+'</span></div>':"")+
+    '<div class="detail-row"><span class="lbl">Weight</span><span class="val">'+(s.weight||"—")+'</span></div>'+
+    '<div class="detail-row"><span class="lbl">HS Code</span><span class="val">'+(s.hsCode||"—")+'</span></div>'+
+    '<div class="detail-row"><span class="lbl">Freight</span><span class="val">'+(s.freight||"—")+'</span></div>'+
+    '<div class="detail-row"><span class="lbl">B/L File</span><span class="val" style="font-size:.66rem">'+(s.blFile||"—")+'</span></div>'+
+    '<div class="detail-row"><span class="lbl">Tracking</span><span class="val">'+(s.trackingSource==="live"?'<span style="color:#10B981;font-weight:800">LIVE GPS</span>':'<span style="color:#94A3B8">Estimated</span>')+'</span></div>'+
+    (s.trackingUpdated?'<div class="detail-row"><span class="lbl">Last Update</span><span class="val" style="font-size:.66rem">'+new Date(s.trackingUpdated).toLocaleString("en-GB",{day:"2-digit",month:"short",hour:"2-digit",minute:"2-digit"})+'</span></div>':"")+
+    (s.vesselIMO?'<div class="detail-row"><span class="lbl">IMO</span><span class="val" style="font-family:monospace">'+s.vesselIMO+'</span></div>':"")+
+    arc+
+    '<div class="progress-section"><div style="display:flex;justify-content:space-between;font-size:.72rem;font-weight:600"><span>Transit</span><span style="color:'+pc+'">'+s.progress+'%</span></div><div class="progress-bar"><div class="progress-fill" style="width:'+s.progress+'%;background:'+pc+'"></div></div></div>'+
+    (s.eventHistory&&s.eventHistory.length?'<div style="margin-top:12px;border-top:1px solid var(--border);padding-top:8px"><div style="font-size:.74rem;font-weight:700;color:var(--brand-navy);margin-bottom:6px">Event History</div>'+s.eventHistory.map(function(e){return '<div style="font-size:.66rem;color:var(--text-light);padding:3px 0;border-bottom:1px dotted var(--border)"><strong>'+e.description+'</strong>'+(e.location?' — '+e.location:'')+(e.date?' <span style="opacity:.5">'+e.date+'</span>':'')+'</div>'}).join("")+'</div>':"");
+  document.getElementById("detailPanel").classList.add("show");
+}
+
+function closeDetail(){
+  document.getElementById("detailPanel").classList.remove("show");selectedId=null;
+  document.querySelectorAll(".ship-card").forEach(function(c){c.classList.remove("active")});
+  Object.values(routeLines).forEach(function(l){l.setStyle({weight:2,opacity:.5})});
+  map.flyTo([20,65],3,{duration:1});
+}
+
+// ════════════════════════════════════════════════
+// NEWS
+// ════════════════════════════════════════════════
+function renderNews(){
+  document.getElementById("newsGrid").innerHTML=NEWS.map(function(n){
+    return '<div class="news-item"><span class="news-tag '+n.cls+'">'+n.tag+'</span><div class="news-title">'+n.title+'</div><div class="news-desc">'+n.desc+'</div><div class="news-time">'+n.time+'</div></div>';
+  }).join("");
+}
+
+// ════════════════════════════════════════════════
+// TOAST
+// ════════════════════════════════════════════════
+function showToast(icon,title,msg,dur){
+  document.getElementById("toastIcon").textContent=icon;
+  document.getElementById("toastTitle").textContent=title;
+  document.getElementById("toastMsg").textContent=msg;
+  var t=document.getElementById("toast");t.classList.add("show");
+  setTimeout(function(){t.classList.remove("show")},dur||4000);
+}
+
+// ════════════════════════════════════════════════
+// REFRESH & AUTO-SYNC
+// ════════════════════════════════════════════════
+function manualRefresh(){
+  var btn=document.getElementById("refreshBtn");btn.classList.add("spinning");btn.disabled=true;
+  document.querySelectorAll(".kpi-card").forEach(function(c){c.classList.add("updating")});
+  document.getElementById("syncLabel").textContent="Syncing...";
+  document.getElementById("syncDot").className="sync-dot off";
+  fetchData(function(data){
+    setTimeout(function(){
+      renderRegionBar();applyFilters();
+      btn.classList.remove("spinning");btn.disabled=false;
+      document.querySelectorAll(".kpi-card").forEach(function(c){c.classList.remove("updating")});
+      document.getElementById("syncDot").className="sync-dot on";
+      document.getElementById("syncLabel").textContent="Auto-Sync ON";
+      document.getElementById("lastSync").textContent="Last: "+new Date().toLocaleTimeString("en-GB",{hour:"2-digit",minute:"2-digit"});
+      var msg=allShipments.length+" shipments loaded.";
+      if(data && data.archivedCount) msg+=" "+data.archivedCount+" archived.";
+      if(data && data.liveTracked)   msg+=" "+data.liveTracked+" live tracked.";
+      showToast("\u2705","Refresh Complete",msg,4000);
+    },600);
+  });
+}
+
+function autoSync(){
+  fetchData(function(){
+    renderRegionBar();applyFilters();
+    document.getElementById("lastSync").textContent="Last: "+new Date().toLocaleTimeString("en-GB",{hour:"2-digit",minute:"2-digit"});
+  });
+}
+
+// ════════════════════════════════════════════════
+// INIT — data loaded exclusively from shipments.json
+// ════════════════════════════════════════════════
+document.addEventListener("DOMContentLoaded", function() {
+
+  // Empty state while fetch runs
+  allShipments = [];
+  renderRegionBar();
+  applyFilters();
+
+  // Init Leaflet map
+  if (typeof L !== "undefined") { initMap(); }
+  else {
+    document.getElementById("mapContainer").innerHTML =
+      '<div style="display:flex;align-items:center;justify-content:center;height:100%;color:#64748B">Loading map... ensure internet access.</div>';
+    var ck = setInterval(function() {
+      if (typeof L !== "undefined") { clearInterval(ck); initMap(); }
+    }, 500);
+  }
+
+  renderNews();
+
+  // Fetch shipments.json — only real data, no demo fallback
+  fetchData(function(data) {
+    renderRegionBar();
+    applyFilters();
+    document.getElementById("lastSync").textContent =
+      "Last: " + new Date().toLocaleTimeString("en-GB", {hour:"2-digit", minute:"2-digit"});
+    document.getElementById("syncDot").className = "sync-dot on";
+    document.getElementById("syncLabel").textContent = "Auto-Sync ON";
+    var msg = allShipments.length + " active shipment" + (allShipments.length !== 1 ? "s" : "");
+    if (data && data.archivedCount) msg += " | " + data.archivedCount + " archived";
+    if (data && data.liveTracked)   msg += " | " + data.liveTracked + " live tracked";
+    setTimeout(function() { showToast("\u{1F6A2}", "Dashboard Ready", msg, 5000); }, 400);
+  });
+
+  // Auto-sync every 60s
+  syncTimer = setInterval(autoSync, SYNC_INTERVAL);
+});
+</script>
+</body>
+</html>
